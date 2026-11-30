@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-29T22:09:55.669350+00:00",
+  "generated_at": "2026-11-30T13:57:24.342057+00:00",
   "status": "review_required",
   "candidates": [
     {
@@ -1929,15 +1929,49 @@
       "source_url": "https://github.com/ai-for-developers/how-to-vibe-code/blob/067be78b8171618854f27c4825de02fc74a277e7/README.md",
       "license": null,
       "status": "pending_review"
+    },
+    {
+      "id": "gh-25e3d51527fc",
+      "title": "getting-started.md",
+      "category": "prompt-engineering",
+      "tags": [
+        "github",
+        "review"
+      ],
+      "prompt": "Thirteen commands, and the moment each one belongs to. Both names run the same\ncode, so use whichever your project has.\n\n| Every day | | |\n|---|---|---|\n| `sloppy` | `sloppy scan` | Analyse the project and rank what is worth reading first |\n| `sloppy:diff` | `sloppy diff` | Report what a change introduced, against a git revision |\n| `sloppy:review` | `sloppy review` | The same change, ordered by risk rather than by file |\n| `sloppy:baseline` | `sloppy baseline` | Accept what is already there, so only new findings fail |\n| `sloppy:watch` | `sloppy watch` | Keep the score on screen, redrawing as files change |\n| `sloppy:architecture` | `sloppy architecture` | Which role each class plays and why; `graph`, `place`, `init`, `import` and `prompt` draw, place and write the architecture |\n| `sloppy:help` | `sloppy guide` | This list |\n| **In a pipeline** | | |\n| `sloppy:ci` | `sloppy ci` | Analyse a change the way the surrounding CI system reports it |\n| `sloppy:fix` | `sloppy fix` | Hand the fixable findings to Rector, then format with Pint |\n| `sloppy:health` | `sloppy health` | The score and what is dragging it down, from a cached snapshot |\n| **For agents** | | |\n| `sloppy:rules` | `sloppy rules` | Write this project's rules into `CLAUDE.md`, `AGENTS.md` and friends |\n| `sloppy:agents` | `sloppy agents install` | Hook Sloppy into Claude Code, so it checks every edit and every finish; `agents uninstall` takes the hooks out again |\n| `sloppy:mcp` | `sloppy mcp` | Serve seven tools over MCP: scan, diff, rules, health, architecture, place and architecture prompt |\n\nFor one command's options, `sloppy help <command>` or\n`php artisan sloppy:<command> --help`.\n\n## Scan a project",
+      "quality_score": 8,
+      "source": "GitHub",
+      "source_id": "github",
+      "source_repository": "Heyosseus/sloppy",
+      "source_url": "https://github.com/Heyosseus/sloppy/blob/07bb67c9e2462b8660077fca95d17530039847b8/docs/getting-started.md",
+      "license": null,
+      "status": "pending_review"
+    },
+    {
+      "id": "gh-5a6a9de90c1e",
+      "title": "configuration.md",
+      "category": "prompt-engineering",
+      "tags": [
+        "github",
+        "review"
+      ],
+      "prompt": "- **`init`** reads the packages in `composer.json` (`nwidart/laravel-modules`,\n  `lorisleiva/laravel-actions`), the namespaces classes cluster in (`Domain`,\n  `Infrastructure`, `Ports`, `Modules\\*`) and the words class names end in. It\n  picks the closest preset, adds a role for every family of three or more\n  classes the preset leaves out (`*Data`, `*Job`), covers the analysed paths\n  once nearly every class has a role, and asks about namespaces it could not\n  place rather than guessing.\n- **`import`** turns deptrac layers into roles, collectors into matchers and\n  the ruleset into `may_depend_on` allow lists. Collectors with no equivalent,\n  and regular expressions no glob can express, are named in the file's\n  comments instead of being guessed at.\n- **`prompt`** prints the profile format, what the code shows and the draft\n  `init` would write, for any agent to turn your `ARCHITECTURE.md` into a\n  profile. The MCP server offers it as `sloppy_architecture_prompt`. Sloppy\n  itself never calls a model: what the agent writes is a file like any other,\n  validated and reviewed.\n\n#### Intended abstractions\n\n`'intended_abstraction' => true` on a role tells `SL301`, `SL302` and `SL303`\nthat interfaces and wrappers in that role are the design: a port with one\nadapter is a port, not indirection. The `hexagonal` and `service-repository`\npresets set it on their ports, adapters and repositories.",
+      "quality_score": 8,
+      "source": "GitHub",
+      "source_id": "github",
+      "source_repository": "Heyosseus/sloppy",
+      "source_url": "https://github.com/Heyosseus/sloppy/blob/07bb67c9e2462b8660077fca95d17530039847b8/docs/configuration.md",
+      "license": null,
+      "status": "pending_review"
     }
   ],
   "error": "HTTP Error 429: Too Many Requests",
   "added_this_run": 0,
   "last_strategy": "declared_repositories_with_fixed_source_files",
   "last_themes": [
-    "\"coding prompt\"",
-    "Midjourney prompts",
-    "Flux prompts"
+    "\"architecture prompt\"",
+    "Gemini prompts",
+    "ChatGPT prompts"
   ],
   "last_sources": []
 }
