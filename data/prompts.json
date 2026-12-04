@@ -5783,7 +5783,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-3e1458fb343e",
@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -172137,15 +172137,854 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6f98e314-c314-4c6d-996b-dce367ff61da/original=true/6f98e314-c314-4c6d-996b-dce367ff61da.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-151094756",
+      "title": "Civitai prompt 151094756",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "[Technique] high contrast color palette. Ribbons, lace, pearls, embroidery, crochet, and delicate line art, an intricate digital illustration. signed with a subtle script font, in a subtle color, \"WildAyeEye\" in the lower right corner,\n[Style] Art Nouveau-style curves, digital illustration, soft painterly rendering, polished semi-realistic, mysterious, melancholic, bohemian chic, fantastical, poetic violence, A highly detailed rendering that captures both the emotional expression and anatomical accuracy of the scene..\n\nmasterpiece, best quality, amazing quality, ultra-detailed, very aesthetic, newest, cowboy shot, clean lines, coherent face, @semireal_aest, @nnai-anime, flat anime style, digital illustration, soft painterly rendering, polished semi-realistic anime, soft lighting, warm lighting, natural light, soft and natural feel, gentle golden rim light on hair, warm highlights on skin, 1girl, solo, light skin, \n[Body] slender body, medium breasts, soft breasts, narrow waist, moderate hips, pale skin, soft natural curves, deep cleavage\n[Face] soft round face, full soft cheeks, small delicate nose, heavy light freckles across nose and cheeks, smooth dewy skin, slight smile, freckles\n[Hair] long red hair, glossy texture\n[Eyes] pale green eyes, looking at viewer, long eyelashes\n[Makeup] natural, light lipstick, defined brows\n[Outfit] vintage pin-up dress, red polka dots on white, deep neckline, short hem, lace trim, stockings, high heels\n[Accessoires] none or minimal jewelry\n, standing pin-up pose, hand tugging down shoulder of dress, revealing shoulder, strap slip, hips cocked to the side, weight on one leg, slight smile, sexy expression, dark soft bokeh background with warm light particles, shallow depth of field, intimate atmosphere, warm golden lighting",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151094756",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/55988dc3-569b-4547-ab7b-ad2a0503b9a0/original=true/55988dc3-569b-4547-ab7b-ad2a0503b9a0.jpeg",
+      "model": "SD1/toonBabes_v10",
+      "model_version_ids": [
+        80748,
+        87153,
+        3121642,
+        3154408,
+        3346108
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 333070523,
+      "negative_prompt": "<weight[1.2]:worst quality>, <weight[1.2]:low quality>, <weight[1.2]:normal quality>, lowres, sfw, bad anatomy, bad hands, signature, watermarks, ugly, imperfect eyes, skewed eyes, unnatural face, unnatural body, error, extra limb, missing limbs",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993173+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2d9cc654325f22902771401a979f5f01fac379503aeb7e72d3c31b51926f45d2",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151094756 fashion ai-image-prompts [technique] high contrast color palette. ribbons, lace, pearls, embroidery, crochet, and delicate line art, an intricate digital illustration. signed with a subtle script font, in a subtle color, \"wildayeeye\" in the lower right corner, [style] art nouveau-style curves, digital illustration, soft painterly rendering, polished semi-realistic, mysterious, melancholic, bohemian chic, fantastical, poetic violence, a highly detailed rendering that captures both the emotional expression and anatomical accuracy of the scene.. masterpiece, best quality, amazing quality, ultra-detailed, very aesthetic, newest, cowboy shot, clean lines, coherent face, @semireal_aest, @nnai-anime, flat anime style, digital illustration, soft painterly rendering, polished semi-realistic anime, soft lighting, warm lighting, natural light, soft and natural feel, gentle golden rim light on hair, warm highlights on skin, 1girl, solo, light skin, [body] slender body, medium breasts, soft breasts, narrow waist, moderate hips, pale skin, soft natural curves, deep cleavage [face] soft round face, full soft cheeks, small delicate nose, heavy light freckles across nose and cheeks, smooth dewy skin, slight smile, freckles [hair] long red hair, glossy texture [eyes] pale green eyes, looking at viewer, long eyelashes [makeup] natural, light lipstick, defined brows [outfit] vintage pin-up dress, red polka dots on white, deep neckline, short hem, lace trim, stockings, high heels [accessoires] none or minimal jewelry , standing pin-up pose, hand tugging down shoulder of dress, revealing shoulder, strap slip, hips cocked to the side, weight on one leg, slight smile, sexy expression, dark soft bokeh background with warm light particles, shallow depth of field, intimate atmosphere, warm golden lighting civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151094756",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/55988dc3-569b-4547-ab7b-ad2a0503b9a0/original=true/55988dc3-569b-4547-ab7b-ad2a0503b9a0.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095752",
+      "title": "Civitai prompt 151095752",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "SDXL"
+      ],
+      "prompt": "masterpiece, best quality,amazing quality,(official anime artwork),(light particles),(source_anime),(anime coloring),(1girl),solo,(depth of field),(solo focus),8K,HDR,(ultra high res),(highres),(full body),(lens flare),smile,blush,(open mouth),(Kawasaki Sakura),(bangs),(light brown hair),(short hair),(orange eyes),(short twintails),(hair between eyes),(necklace),(collarbone),(jewelry),(red cardigan),(open cardigan),(light blue shirt),(puffy sleeves),(green skirt),(frilled skirt),(white socks),(ankle socks),(blue footwear),(ballet flat),(outdoor),(hurried expression),(walking briskly on the sidewalk while taking a bite of her breakfast pastry),(morning commuters around her),(soft daylight),",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095752",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6d60b18b-3564-432f-ad61-e473ee30e848/original=true/6d60b18b-3564-432f-ad61-e473ee30e848.jpeg",
+      "model": "urn:air:sdxl:checkpoint:civitai:827184@2883731",
+      "model_version_ids": [
+        2875838,
+        2883731,
+        3432055
+      ],
+      "width": 1344,
+      "height": 1728,
+      "seed": 665831832,
+      "negative_prompt": "3D character, realistic, photo realistic, 3D game, 3D, cropped, watermark, username, signature, bad artist, bad background, ugly, jpeg artifacts, squares, faded, blurred, lowres, low quality, monochrome, simple background, greyscale, artist name, bad face composition, too many fingers, ((negative_hand)), (worst quality, bad quality:1.2), bad anatomy, sketch, old, oldest, poorly drawn face, morbid, deformed, disfigured, mutilated, malformed, missing body part, error, malformed hands, bad feet, fused legs, broken legs, not in perspective, plain pose, plain figure, water, navel,teeth",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993204+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "14d0762a1c3b4ac57091b59af5f5187fb2ce28b764ff2375b40fdb3f2b6e4928",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [
+        "SDXL"
+      ],
+      "search_text": "civitai prompt 151095752 image ai-image-prompts masterpiece, best quality,amazing quality,(official anime artwork),(light particles),(source_anime),(anime coloring),(1girl),solo,(depth of field),(solo focus),8k,hdr,(ultra high res),(highres),(full body),(lens flare),smile,blush,(open mouth),(kawasaki sakura),(bangs),(light brown hair),(short hair),(orange eyes),(short twintails),(hair between eyes),(necklace),(collarbone),(jewelry),(red cardigan),(open cardigan),(light blue shirt),(puffy sleeves),(green skirt),(frilled skirt),(white socks),(ankle socks),(blue footwear),(ballet flat),(outdoor),(hurried expression),(walking briskly on the sidewalk while taking a bite of her breakfast pastry),(morning commuters around her),(soft daylight), civitai ai-image imported api sdxl sdxl",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095752",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6d60b18b-3564-432f-ad61-e473ee30e848/original=true/6d60b18b-3564-432f-ad61-e473ee30e848.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095784",
+      "title": "Civitai prompt 151095784",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A photorealistic medium shot captured at eye-level with a shallow depth of field, featuring soft diffused daylight filtering through trees. \n\nIn the center foreground, an early twenties East Asian woman sits upright on a weathered wooden bench, facing forward with her body angled slightly to her right and head turned toward the camera. She has very fair porcelain-white skin, dark brown hair styled in a low ponytail with loose strands framing her oval face, and soft natural makeup featuring matte coral lips. Her eyes gaze directly at the lens with a gentle closed-mouth smile. She wears a white short-sleeved cheongsam made of smooth fabric, adorned with small silver floral embroidery on the right chest, paired with a thin gold bracelet on her left wrist. Her hands are clasped gently in her lap, fingers relaxed and interlocked.\n\nThe setting is an outdoor wooden deck or walkway surrounded by lush green foliage and overhanging tree branches that create a soft, blurred background of dappled light and leaves. \n\nBright natural daylight comes from above and slightly behind the subject through the canopy, creating gentle highlights on her hair and shoulders while maintaining even, low-contrast lighting across her face with no harsh shadows. The composition is centered and balanced, utilizing a Japanese magazine cream color palette with high-key tones and soft greens in the background.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095784",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/09dbc128-3fca-4c36-b8c0-932b2a5f5c39/original=true/09dbc128-3fca-4c36-b8c0-932b2a5f5c39.jpeg",
+      "model": "moss\\Moody-Moss-Mix-V7.1_00001__clean-int8_convrot",
+      "model_version_ids": [],
+      "width": 864,
+      "height": 1536,
+      "seed": 830010,
+      "negative_prompt": "worst quality,bad anatomy,watermark,jpeg artifact,deformed hands,extra fingers,missing fingers,fused fingers,mutated hands, malformed limbs,extra arms,extra legs,missing limbs,twisted limbs,dislocated joints,broken anatomy,bad proportions, elongated neck,distorted face,asymmetric eyes,crossed eyes,extra head,color  banding,waxy skin,plastic skin,cluttered composition,cropped subject,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993227+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "506a180fe3b053325a21d9562350a283d5b8be741b0fd71506a6e720196f1ff6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095784 image ai-image-prompts a photorealistic medium shot captured at eye-level with a shallow depth of field, featuring soft diffused daylight filtering through trees. in the center foreground, an early twenties east asian woman sits upright on a weathered wooden bench, facing forward with her body angled slightly to her right and head turned toward the camera. she has very fair porcelain-white skin, dark brown hair styled in a low ponytail with loose strands framing her oval face, and soft natural makeup featuring matte coral lips. her eyes gaze directly at the lens with a gentle closed-mouth smile. she wears a white short-sleeved cheongsam made of smooth fabric, adorned with small silver floral embroidery on the right chest, paired with a thin gold bracelet on her left wrist. her hands are clasped gently in her lap, fingers relaxed and interlocked. the setting is an outdoor wooden deck or walkway surrounded by lush green foliage and overhanging tree branches that create a soft, blurred background of dappled light and leaves. bright natural daylight comes from above and slightly behind the subject through the canopy, creating gentle highlights on her hair and shoulders while maintaining even, low-contrast lighting across her face with no harsh shadows. the composition is centered and balanced, utilizing a japanese magazine cream color palette with high-key tones and soft greens in the background. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095784",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/09dbc128-3fca-4c36-b8c0-932b2a5f5c39/original=true/09dbc128-3fca-4c36-b8c0-932b2a5f5c39.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095769",
+      "title": "Civitai prompt 151095769",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, detailed background, anime coloring, retro artstyle, 1990s (style), 1girl, medium breasts, and fair skin, shikinami asuka langley\\(neon genesis evangelion\\), brown hair, long hair, straight hair, blue eyes, hair ornament, eyelashes, ultra-detailed-eyes, sitting beside a warm fireplace, holding a large ceramic mug filled with steaming hot tea, wearing a cozy oversized crimson red knitted sweater, soft black winter leggings, fluffy white socks, wrapped in a thick cream-colored blanket, chocolate cookies on a small wooden table, warm golden fireplace light illuminating her face, snowy winter scenery visible through the window, peaceful cozy atmosphere, soft cinematic lighting, detailed knitted textures, from side.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095769",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/57b7d6f9-291b-4aab-80d0-a1704537900f/original=true/57b7d6f9-291b-4aab-80d0-a1704537900f.jpeg",
+      "model_version_ids": [
+        1881740
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 97338208,
+      "negative_prompt": "(Sword, rapier, weapon:1.2),3D,blurry,bad quality,worst quality,worst detail,sketch,comic, jpeg artifacts, patreon logo, patreon username, web address, signature, watermark, logo, artist name, censored",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993240+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "dfa483a09a65036bdb51dc3a16b674a2664fb43d4e2718e5c66907002e8d4049",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095769 image ai-image-prompts masterpiece, best quality, detailed background, anime coloring, retro artstyle, 1990s (style), 1girl, medium breasts, and fair skin, shikinami asuka langley\\(neon genesis evangelion\\), brown hair, long hair, straight hair, blue eyes, hair ornament, eyelashes, ultra-detailed-eyes, sitting beside a warm fireplace, holding a large ceramic mug filled with steaming hot tea, wearing a cozy oversized crimson red knitted sweater, soft black winter leggings, fluffy white socks, wrapped in a thick cream-colored blanket, chocolate cookies on a small wooden table, warm golden fireplace light illuminating her face, snowy winter scenery visible through the window, peaceful cozy atmosphere, soft cinematic lighting, detailed knitted textures, from side. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095769",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/57b7d6f9-291b-4aab-80d0-a1704537900f/original=true/57b7d6f9-291b-4aab-80d0-a1704537900f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095755",
+      "title": "Civitai prompt 151095755",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, highly detailed, sharp focus, 1girl, knight, silver armor, holding sword with both hands, metal sword hilt, cotton-candy sword blade, dramatic low angle, hero pose, battlefield, dramatic lighting, cinematic composition",
+      "quality_score": 8.8,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095755",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/24f8e262-c35c-491f-ab74-2bee5ebcb46e/original=true/24f8e262-c35c-491f-ab74-2bee5ebcb46e.jpeg",
+      "model_version_ids": [
+        354657,
+        643883
+      ],
+      "width": 1216,
+      "height": 832,
+      "seed": 1312091222,
+      "negative_prompt": "nsfw, blurry, malformed body, jpeg artifacts, low quality, deformed hands, extra limbs, watermark, text, bad anatomy, disfigured, mutated hands",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993248+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6384504d2e70c1dd289df89a1bc43fbc3f2cba5e53f2ba86ae7be3d203e74500",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095755 image ai-image-prompts masterpiece, best quality, highly detailed, sharp focus, 1girl, knight, silver armor, holding sword with both hands, metal sword hilt, cotton-candy sword blade, dramatic low angle, hero pose, battlefield, dramatic lighting, cinematic composition civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095755",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/24f8e262-c35c-491f-ab74-2bee5ebcb46e/original=true/24f8e262-c35c-491f-ab74-2bee5ebcb46e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095580",
+      "title": "Civitai prompt 151095580",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Subject and Action\nA detailed full-body portrait of Stitch from Lilo and Stitch, depicted in a dynamic, ready-to-fight ninja stance. The character has his signature blue alien form but is modified with six arms instead of two. Each pair of arms is engaged in a different combat action: the upper pair holds a pair of nunchucks, the middle pair wields a pair of sais, and the lower pair grips a pair of shurikens. The character wears a traditional black ninja suit with a red tight-fitting headband wrapped around his forehead, leaving his eyes and ears visible, and on nice wide human-shaped feet prominent in the scene he has a pair of ankle sandals. His posture is low and athletic, conveying agility and focus.\nSetting and Composition\nThe character is centered in the frame against a dark, minimalist background that allows the intricate details of the character and weapons to stand out. The composition is vertical, emphasizing the height of the character and the spread of the six arms. The angle is slightly low, looking up at the character to enhance the sense of power and presence.\nLighting and Atmosphere\nThe scene is lit with dramatic, cinematic rim lighting that highlights the contours of Stitch's body and the metallic sheen of the weapons. The light source is positioned behind and to the side, creating deep shadows and high contrast. The atmosphere is tense and mysterious, with a cool color temperature that contrasts with Stitch's blue skin.\nMaterial and Texture Detail\nThe ninja suit is made of a matte, slightly textured fabric that absorbs light, contrasting with the smooth, glossy skin of Stitch. The headband is a rough, woven cotton material. The weapons are made of polished metal with visible reflections and sharp edges. The gladiator sandals are ankle-high with flat soles, open toes, and thick, intricately woven leather straps that cover the feet and lower calves. The straps are detailed with small, decorative knots and patterns, adding a layer of complexity to the character's design.\nAesthetic and Style Reference\nThe image has a high-fidelity, photorealistic 3D render style, reminiscent of a high-budget animated feature film. The textures are realistic, with attention to the material properties of the fabric, skin, and metal. The overall mood is intense and heroic, capturing the essence of a ninja warrior in a modern, stylized context.\ngldsandals, knee-high gladiator sandals, flat sole, open toe, thick straps, more intricate",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095580",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cf43106f-94df-4b32-8178-edf2688fdca4/original=true/cf43106f-94df-4b32-8178-edf2688fdca4.jpeg",
+      "model_version_ids": [
+        3139241,
+        3255409
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1634527943,
+      "negative_prompt": "worst quality, bad quality, lowres, low quality, bad anatomy, bad hands, bad feet, bad legs, fused legs, fused hands, fused body part, bad artist, bad background, cropped, watermark, username, signature, logo, writing, not in perspective, error, jpeg artefacts, squares, blurry image, plain pose, shiny skin, shiny clothing, overexposure, teeth, peace sign, ugly, breasts, female, feminization, teenager, fusion, multiple fusion, bad male anatomy, bad female anatomy, bad explicit, signature, patreon logo, artifacts",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993277+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9631a6e4f90924442a3ad0b0c4338f9881ba4fe2b7a3e9f5b64579f8e1c3bb4a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151095580 photography ai-image-prompts subject and action a detailed full-body portrait of stitch from lilo and stitch, depicted in a dynamic, ready-to-fight ninja stance. the character has his signature blue alien form but is modified with six arms instead of two. each pair of arms is engaged in a different combat action: the upper pair holds a pair of nunchucks, the middle pair wields a pair of sais, and the lower pair grips a pair of shurikens. the character wears a traditional black ninja suit with a red tight-fitting headband wrapped around his forehead, leaving his eyes and ears visible, and on nice wide human-shaped feet prominent in the scene he has a pair of ankle sandals. his posture is low and athletic, conveying agility and focus. setting and composition the character is centered in the frame against a dark, minimalist background that allows the intricate details of the character and weapons to stand out. the composition is vertical, emphasizing the height of the character and the spread of the six arms. the angle is slightly low, looking up at the character to enhance the sense of power and presence. lighting and atmosphere the scene is lit with dramatic, cinematic rim lighting that highlights the contours of stitch's body and the metallic sheen of the weapons. the light source is positioned behind and to the side, creating deep shadows and high contrast. the atmosphere is tense and mysterious, with a cool color temperature that contrasts with stitch's blue skin. material and texture detail the ninja suit is made of a matte, slightly textured fabric that absorbs light, contrasting with the smooth, glossy skin of stitch. the headband is a rough, woven cotton material. the weapons are made of polished metal with visible reflections and sharp edges. the gladiator sandals are ankle-high with flat soles, open toes, and thick, intricately woven leather straps that cover the feet and lower calves. the straps are detailed with small, decorative knots and patterns, adding a layer of complexity to the character's design. aesthetic and style reference the image has a high-fidelity, photorealistic 3d render style, reminiscent of a high-budget animated feature film. the textures are realistic, with attention to the material properties of the fabric, skin, and metal. the overall mood is intense and heroic, capturing the essence of a ninja warrior in a modern, stylized context. gldsandals, knee-high gladiator sandals, flat sole, open toe, thick straps, more intricate civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095580",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cf43106f-94df-4b32-8178-edf2688fdca4/original=true/cf43106f-94df-4b32-8178-edf2688fdca4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095521",
+      "title": "Civitai prompt 151095521",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "character: samus_aran\n1girl, solo, cockpit, spaceship interior, pilot, sitting in cockpit seat, holding flight stick, both hands on controls, leaning forward, banking, intense expression, narrowed eyebrows, small confident grin, smirk, mole under mouth, blue eyes, eye reflection, glowing reflections, golden blonde hair, long hair, high ponytail, floating hair, weightlessness, zero gravity, aviation headset, boom microphone, aviator scarf, orange retro flight jacket, patches on jacket, white shirt, fingerless flying gloves, holographic display, floating hud panels, dashboard instrument lights, panoramic canopy, spaceship windshield, deep space, colorful nebula, space nebula, violet gas, teal nebula, pink clouds, starry background, cinematic rim lighting, wide shot, dutch angle, detailed anime illustration\nA wide cinematic interior shot from a dynamic dutch angle inside the sleek gunship cockpit captures the blonde pilot seated firmly in her high-backed flight chair, banking the craft hard through deep space. Both hands, clad in dark fingerless leather flying gloves, grip the dual joystick control sticks with white-knuckle tension, thumbs braced against top toggle switches as she guides the turn. Her torso leans forward over the flight console, spine taut with exhilaration; her head tilts slightly along the roll axis. Intense, brilliant blue eyes narrow in sharp concentration, reflecting the neon cyan grids of the active holographic telemetry, while her lips part into a small, confident smirk. A distinct dark beauty mark rests neatly on the skin below the left side of her mouth. A black-and-silver dual-cup aviation headset clamps snugly over her ears, its thin boom microphone curving forward along her jawline toward her lips. The cabin's weightlessness reveals itself in physical detail: her thick golden blonde ponytail separates into weightless, floating strands that drift suspended in mid-air behind her head, and the loose, flowing tails of her cream-colored aviator scarf billow softly around her collar without touching her chest. She wears a vintage padded orange flight jacket adorned with embroidered tactical patches across the chest and shoulders, unzipped down the center to reveal a plain white shirt underneath. Directly ahead and surrounding her, the vast wrap-around glass canopy opens into the vacuum of space, where churning, luminous interstellar clouds of brilliant violet, electric teal, and vivid magenta streak across the tilted horizon. Semi-translucent holographic HUD panels and neon instrument readouts hover in front of the console, casting vivid teal and amber ambient light onto her face and clothing, contrasted sharply by a strong magenta rim light blazing through the canopy glass along the contours of her jacket and floating hair. Focused daring.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095521",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c19e9349-30b2-4d93-8c40-16b93dc508ac/original=true/c19e9349-30b2-4d93-8c40-16b93dc508ac.jpeg",
+      "model_version_ids": [
+        3248362
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 852531123,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, shiny skin, chibi, english text, text, logo, watermark, character name, reference sheet, multiple girls, 2girls, greyscale, monochrome, inset, split screen, speech bubble, sign, poster, banner, kanji, calligraphy, tiara, dress, hat, headwear, hair over ears, round ears, bad hands, extra fingers,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993306+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "59f9ca8201383201cf5b2bc113d2bd2f383650a290c0a97959e96912ba5744ff",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095521 architecture ai-image-prompts character: samus_aran 1girl, solo, cockpit, spaceship interior, pilot, sitting in cockpit seat, holding flight stick, both hands on controls, leaning forward, banking, intense expression, narrowed eyebrows, small confident grin, smirk, mole under mouth, blue eyes, eye reflection, glowing reflections, golden blonde hair, long hair, high ponytail, floating hair, weightlessness, zero gravity, aviation headset, boom microphone, aviator scarf, orange retro flight jacket, patches on jacket, white shirt, fingerless flying gloves, holographic display, floating hud panels, dashboard instrument lights, panoramic canopy, spaceship windshield, deep space, colorful nebula, space nebula, violet gas, teal nebula, pink clouds, starry background, cinematic rim lighting, wide shot, dutch angle, detailed anime illustration a wide cinematic interior shot from a dynamic dutch angle inside the sleek gunship cockpit captures the blonde pilot seated firmly in her high-backed flight chair, banking the craft hard through deep space. both hands, clad in dark fingerless leather flying gloves, grip the dual joystick control sticks with white-knuckle tension, thumbs braced against top toggle switches as she guides the turn. her torso leans forward over the flight console, spine taut with exhilaration; her head tilts slightly along the roll axis. intense, brilliant blue eyes narrow in sharp concentration, reflecting the neon cyan grids of the active holographic telemetry, while her lips part into a small, confident smirk. a distinct dark beauty mark rests neatly on the skin below the left side of her mouth. a black-and-silver dual-cup aviation headset clamps snugly over her ears, its thin boom microphone curving forward along her jawline toward her lips. the cabin's weightlessness reveals itself in physical detail: her thick golden blonde ponytail separates into weightless, floating strands that drift suspended in mid-air behind her head, and the loose, flowing tails of her cream-colored aviator scarf billow softly around her collar without touching her chest. she wears a vintage padded orange flight jacket adorned with embroidered tactical patches across the chest and shoulders, unzipped down the center to reveal a plain white shirt underneath. directly ahead and surrounding her, the vast wrap-around glass canopy opens into the vacuum of space, where churning, luminous interstellar clouds of brilliant violet, electric teal, and vivid magenta streak across the tilted horizon. semi-translucent holographic hud panels and neon instrument readouts hover in front of the console, casting vivid teal and amber ambient light onto her face and clothing, contrasted sharply by a strong magenta rim light blazing through the canopy glass along the contours of her jacket and floating hair. focused daring. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095521",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c19e9349-30b2-4d93-8c40-16b93dc508ac/original=true/c19e9349-30b2-4d93-8c40-16b93dc508ac.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095511",
+      "title": "Civitai prompt 151095511",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "character: samus_aran\n2subjects, 1girl, 1monster, medium shot, slight dutch angle, dynamic action pose, punch, fist to throat, pinning against wall, snarling, teeth gritted, furious, intense expression, blazing blue eyes, mole under mouth, blonde hair, long ponytail, ponytail whipping, hair motion, mercenary gear, olive-green tactical flight vest, grey compression shirt, fingerless armored gauntlet, right arm gauntlet, bandolier across chest, dark cargo pants, knee plating, combat boots, alien creature, hulking insectoid, purple carapace, segmented chitin, glowing green eyes, alien hive cavern, resin wall, organic growths, floating spores, spore mist, volumetric lighting, harsh overhead light, green bioluminescence, dramatic chiaroscuro, gritty detailed anime style. In a medium shot framed at a slight Dutch angle, a fierce blonde warrior drives her right fist forward in a brutal, kinetic strike, burying her heavy fingerless armored gauntlet directly into the throat of a hulking insectoid creature. The sheer kinetic impact pins the towering beast against an alien cavern wall encrusted with thick organic resin, pulsing bio-veins, and dripping fungal growth. Her weight is thrown entirely forward, left knee bent and black combat boots wedging into the cavern floor for leverage while her left fist clenches near her hip. The creature’s segmented, iridescent purple chitin buckles beneath the blow, its multifaceted glowing green eyes flashing in agony as insectoid mandibles spread wide in a silent screech. The woman snarls with ferocious intensity, lips pulled back over tightly gritted teeth, her blazing blue eyes glaring directly into the monster's face. Below the corner of her mouth, a small dark mole stands out on her pale, strained skin. Her high blonde ponytail whips violently through the air, trailing across the upper frame from the sudden momentum of her lunge. She wears utilitarian mercenary gear: an olive-green tactical flight vest buckled over a tight grey compression shirt, a heavy ammunition bandolier strapped diagonally across her chest, and dark charcoal cargo pants fitted with articulated knee armor plates. A harsh beam of cold overhead light slices down through the cavern, cutting through drifts of hazy airborne spore mist and creating sharp, dramatic chiaroscuro shadows across her defined facial features and tactical gear. At the exact contact point where her gauntlet crushes the creature's neck, the shockwave physically blows the suspended glowing spores outward in a distinct circular radial burst, contrasting sharply with the eerie green bioluminescent glow cast from the alien's eyes across the damp cavern wall. Raw visceral fury.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095511",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/38c774b3-416c-4abb-a43e-bd8e4af6974e/original=true/38c774b3-416c-4abb-a43e-bd8e4af6974e.jpeg",
+      "model_version_ids": [
+        3248362
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 283482092,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, shiny skin, chibi, english text, text, logo, watermark, character name, reference sheet, multiple girls, 2girls, greyscale, monochrome, inset, split screen, speech bubble, sign, poster, banner, kanji, calligraphy, tiara, dress, hat, headwear, hair over ears, round ears, bad hands, extra fingers,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993352+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9e712d19e5f35eee88e00cfdcd4b3f55da5c183b848ebad1a1a1463e6d3bec50",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095511 image ai-image-prompts character: samus_aran 2subjects, 1girl, 1monster, medium shot, slight dutch angle, dynamic action pose, punch, fist to throat, pinning against wall, snarling, teeth gritted, furious, intense expression, blazing blue eyes, mole under mouth, blonde hair, long ponytail, ponytail whipping, hair motion, mercenary gear, olive-green tactical flight vest, grey compression shirt, fingerless armored gauntlet, right arm gauntlet, bandolier across chest, dark cargo pants, knee plating, combat boots, alien creature, hulking insectoid, purple carapace, segmented chitin, glowing green eyes, alien hive cavern, resin wall, organic growths, floating spores, spore mist, volumetric lighting, harsh overhead light, green bioluminescence, dramatic chiaroscuro, gritty detailed anime style. in a medium shot framed at a slight dutch angle, a fierce blonde warrior drives her right fist forward in a brutal, kinetic strike, burying her heavy fingerless armored gauntlet directly into the throat of a hulking insectoid creature. the sheer kinetic impact pins the towering beast against an alien cavern wall encrusted with thick organic resin, pulsing bio-veins, and dripping fungal growth. her weight is thrown entirely forward, left knee bent and black combat boots wedging into the cavern floor for leverage while her left fist clenches near her hip. the creature’s segmented, iridescent purple chitin buckles beneath the blow, its multifaceted glowing green eyes flashing in agony as insectoid mandibles spread wide in a silent screech. the woman snarls with ferocious intensity, lips pulled back over tightly gritted teeth, her blazing blue eyes glaring directly into the monster's face. below the corner of her mouth, a small dark mole stands out on her pale, strained skin. her high blonde ponytail whips violently through the air, trailing across the upper frame from the sudden momentum of her lunge. she wears utilitarian mercenary gear: an olive-green tactical flight vest buckled over a tight grey compression shirt, a heavy ammunition bandolier strapped diagonally across her chest, and dark charcoal cargo pants fitted with articulated knee armor plates. a harsh beam of cold overhead light slices down through the cavern, cutting through drifts of hazy airborne spore mist and creating sharp, dramatic chiaroscuro shadows across her defined facial features and tactical gear. at the exact contact point where her gauntlet crushes the creature's neck, the shockwave physically blows the suspended glowing spores outward in a distinct circular radial burst, contrasting sharply with the eerie green bioluminescent glow cast from the alien's eyes across the damp cavern wall. raw visceral fury. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095511",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/38c774b3-416c-4abb-a43e-bd8e4af6974e/original=true/38c774b3-416c-4abb-a43e-bd8e4af6974e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095584",
+      "title": "Civitai prompt 151095584",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A dynamic, full-body portrait of Stitch from Lilo and Stitch, reimagined as a six-armed shinobi warrior in a ready-to-fight ninja stance. The character retains his signature blue alien form but features three pairs of arms, each engaged in distinct combat actions: the upper pair wields polished nunchucks, the middle pair grips sai, and the lower pair holds sharp shurikens. He wears a traditional black ninja suit made of matte, textured fabric that absorbs light, contrasting with his smooth, non-reflective blue skin. A rough, woven cotton headband is wrapped tightly around his forehead, leaving his eyes and large ears visible. On his wide, human-shaped feet, he wears intricate gldsandals, specifically ankle-high gladiator sandals with a flat sole, open toe, and thick, intricately woven leather straps that cover the feet and fasten around ankles, detailed with small decorative knots and patterns. The character's posture is low and athletic, conveying agility, focus, and power.\nThe scene is set against a dark, minimalist background that allows the intricate details of the character and weapons to stand out. The composition is vertical, emphasizing the height of the character and the spread of the six arms. The camera angle is slightly low, looking up at the character to enhance the sense of presence and heroic stature.\nLighting is dramatic and cinematic, utilizing strong rim lighting from the side and back to highlight the contours of Stitch's body and the metallic sheen of the weapons. This creates deep shadows and high contrast, fostering a tense and mysterious atmosphere. The cool color temperature of the lighting contrasts beautifully with Stitch's blue skin.\nThe aesthetic is a high-fidelity animated style, reminiscent of a high-budget animated feature film, with realistic material properties for fabric, skin, and metal. The render is clean, with distinct anatomy, no fused limbs, and a polished, professional finish. The overall mood is intense and heroic, capturing the essence of a ninja warrior in a modern, stylized context. The specific design elements are guided by the style of llandsttch2002, ensuring the character's unique traits are preserved while adapting to the shinobi theme.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095584",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a9302ff0-b74f-4de0-ad27-531a46bce772/original=true/a9302ff0-b74f-4de0-ad27-531a46bce772.jpeg",
+      "model_version_ids": [
+        3072332,
+        3184418,
+        3255409,
+        3321780
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1608619131,
+      "negative_prompt": "worst quality, bad quality, lowres, low quality, bad anatomy, bad hands, bad feet, bad legs, fused legs, fused hands, fused body part, bad artist, bad background, cropped, watermark, username, signature, logo, writing, not in perspective, error, jpeg artefacts, squares, blurry image, plain pose, shiny skin, shiny clothing, overexposure, teeth, peace sign, ugly, breasts, female, feminization, teenager, fusion, multiple fusion, bad male anatomy, bad female anatomy, bad explicit, signature, patreon logo, artifacts",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993376+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "cd865875692bc44fe534909ee1094e1842fcb076450f6baa59ddb864fea5ea76",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151095584 photography ai-image-prompts a dynamic, full-body portrait of stitch from lilo and stitch, reimagined as a six-armed shinobi warrior in a ready-to-fight ninja stance. the character retains his signature blue alien form but features three pairs of arms, each engaged in distinct combat actions: the upper pair wields polished nunchucks, the middle pair grips sai, and the lower pair holds sharp shurikens. he wears a traditional black ninja suit made of matte, textured fabric that absorbs light, contrasting with his smooth, non-reflective blue skin. a rough, woven cotton headband is wrapped tightly around his forehead, leaving his eyes and large ears visible. on his wide, human-shaped feet, he wears intricate gldsandals, specifically ankle-high gladiator sandals with a flat sole, open toe, and thick, intricately woven leather straps that cover the feet and fasten around ankles, detailed with small decorative knots and patterns. the character's posture is low and athletic, conveying agility, focus, and power. the scene is set against a dark, minimalist background that allows the intricate details of the character and weapons to stand out. the composition is vertical, emphasizing the height of the character and the spread of the six arms. the camera angle is slightly low, looking up at the character to enhance the sense of presence and heroic stature. lighting is dramatic and cinematic, utilizing strong rim lighting from the side and back to highlight the contours of stitch's body and the metallic sheen of the weapons. this creates deep shadows and high contrast, fostering a tense and mysterious atmosphere. the cool color temperature of the lighting contrasts beautifully with stitch's blue skin. the aesthetic is a high-fidelity animated style, reminiscent of a high-budget animated feature film, with realistic material properties for fabric, skin, and metal. the render is clean, with distinct anatomy, no fused limbs, and a polished, professional finish. the overall mood is intense and heroic, capturing the essence of a ninja warrior in a modern, stylized context. the specific design elements are guided by the style of llandsttch2002, ensuring the character's unique traits are preserved while adapting to the shinobi theme. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095584",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a9302ff0-b74f-4de0-ad27-531a46bce772/original=true/a9302ff0-b74f-4de0-ad27-531a46bce772.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095318",
+      "title": "Civitai prompt 151095318",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Highly detailed photorealistic standing full body photograph of a gorgeous brunette Russian college student, soft features, and a playful confident expression looking directly at the camera, wearing tight leather pants and a tight sleeveless sweater that hugs every curve of her very small pointy breasts, standing on her balcony in the early morning, nipple bumps, slight grain, casual phone-camera look, shallow depth of field focused on her face, realistic color.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095318",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/343bb9b3-87e4-4ea2-b452-1afcf1e8686d/original=true/343bb9b3-87e4-4ea2-b452-1afcf1e8686d.jpeg",
+      "model": "krea2_turbo_fp8_scaled",
+      "model_version_ids": [],
+      "width": 768,
+      "height": 1360,
+      "seed": 78145544291356,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993386+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e44e77bf88a9a93291d590df3afee3d1bcafd07fe7a5624409676acf4832a773",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095318 image ai-image-prompts highly detailed photorealistic standing full body photograph of a gorgeous brunette russian college student, soft features, and a playful confident expression looking directly at the camera, wearing tight leather pants and a tight sleeveless sweater that hugs every curve of her very small pointy breasts, standing on her balcony in the early morning, nipple bumps, slight grain, casual phone-camera look, shallow depth of field focused on her face, realistic color. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095318",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/343bb9b3-87e4-4ea2-b452-1afcf1e8686d/original=true/343bb9b3-87e4-4ea2-b452-1afcf1e8686d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095315",
+      "title": "Civitai prompt 151095315",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Highly detailed photorealistic standing full body photograph of a gorgeous brunette Russian college student, soft features, and a playful confident expression looking directly at the camera, wearing tight gray jeans and a light blue tight tee-shirt that hugs every curve of her very small pointy breasts, standing on her balcony in the early morning, nipple bumps, slight grain, casual phone-camera look, shallow depth of field focused on her face, realistic color.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095315",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5faf3e8e-b4ff-4d14-9dc9-10a09fe1526d/original=true/5faf3e8e-b4ff-4d14-9dc9-10a09fe1526d.jpeg",
+      "model": "krea2_turbo_fp8_scaled",
+      "model_version_ids": [],
+      "width": 768,
+      "height": 1360,
+      "seed": 698197110723934,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993395+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "dc3ca349aed51091d114cfe3484994647f721f28e6fa73134f5b07724019a2a8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095315 image ai-image-prompts highly detailed photorealistic standing full body photograph of a gorgeous brunette russian college student, soft features, and a playful confident expression looking directly at the camera, wearing tight gray jeans and a light blue tight tee-shirt that hugs every curve of her very small pointy breasts, standing on her balcony in the early morning, nipple bumps, slight grain, casual phone-camera look, shallow depth of field focused on her face, realistic color. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095315",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5faf3e8e-b4ff-4d14-9dc9-10a09fe1526d/original=true/5faf3e8e-b4ff-4d14-9dc9-10a09fe1526d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095309",
+      "title": "Civitai prompt 151095309",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Highly detailed photorealistic standing full body photograph of a gorgeous brunette Russian college student, soft features, and a playful confident expression looking directly at the camera, wearing tight leather pants and a tight sweater that hugs every curve of her very small pointy breasts, standing on her balcony in the early morning, nipple bumps, slight grain, casual phone-camera look, shallow depth of field focused on her face, realistic color.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095309",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d7bbec8f-f490-408a-bddc-b52fc7bc4b3e/original=true/d7bbec8f-f490-408a-bddc-b52fc7bc4b3e.jpeg",
+      "model": "krea2_turbo_fp8_scaled",
+      "model_version_ids": [],
+      "width": 768,
+      "height": 1360,
+      "seed": 788796218762116,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993404+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f20a31f5da7973cf3dd7f125339d9b1c59a6193426028366461db12e06a36356",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095309 image ai-image-prompts highly detailed photorealistic standing full body photograph of a gorgeous brunette russian college student, soft features, and a playful confident expression looking directly at the camera, wearing tight leather pants and a tight sweater that hugs every curve of her very small pointy breasts, standing on her balcony in the early morning, nipple bumps, slight grain, casual phone-camera look, shallow depth of field focused on her face, realistic color. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095309",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d7bbec8f-f490-408a-bddc-b52fc7bc4b3e/original=true/d7bbec8f-f490-408a-bddc-b52fc7bc4b3e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095417",
+      "title": "Civitai prompt 151095417",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "SDXL"
+      ],
+      "prompt": "masterpiece, best quality, newest, absurdres, highres, \n1girl, solo, flat colors, (closeup:1.3), freckles, cotton dress, cotton collar, (cotton earrings, cotton crown:1.3), (breastplate in the shape of cotton, clothes made of cotton:1.3), cotton hair ornaments, small breasts, cotton hair, cotton scene, innocent smile, black lips, hands on hips, dramatic angle, from below, (cotton background:1.3), dramatic side lighting,\n(spun sugar clumps, fibrous filaments, fluffy pastel fluff, sugar dust powder, gigantic soft mounds:1.5)",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095417",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9272b3ef-e580-48ad-b93f-f7a2953fb437/original=true/9272b3ef-e580-48ad-b93f-f7a2953fb437.jpeg",
+      "model": "urn:air:sdxl:checkpoint:civitai:376130@2940478",
+      "model_version_ids": [
+        643883,
+        1488539,
+        2610626,
+        2940478
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 824184073,
+      "negative_prompt": "nsfw, worst quality, old, early, low quality, lowres, signature, username, logo, bad hands, mutated hands",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993413+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "53199373e3e7892706e2537ec50e8006baf617bb7c14949ced684b642e069735",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [
+        "SDXL"
+      ],
+      "search_text": "civitai prompt 151095417 image ai-image-prompts masterpiece, best quality, newest, absurdres, highres, 1girl, solo, flat colors, (closeup:1.3), freckles, cotton dress, cotton collar, (cotton earrings, cotton crown:1.3), (breastplate in the shape of cotton, clothes made of cotton:1.3), cotton hair ornaments, small breasts, cotton hair, cotton scene, innocent smile, black lips, hands on hips, dramatic angle, from below, (cotton background:1.3), dramatic side lighting, (spun sugar clumps, fibrous filaments, fluffy pastel fluff, sugar dust powder, gigantic soft mounds:1.5) civitai ai-image imported api sdxl sdxl",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095417",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9272b3ef-e580-48ad-b93f-f7a2953fb437/original=true/9272b3ef-e580-48ad-b93f-f7a2953fb437.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095402",
+      "title": "Civitai prompt 151095402",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, newest, absurdres, highres, \n1girl, solo, flat colors, (closeup:1.3), freckles, cotton dress, cotton collar, (cotton earrings, cotton crown:1.3), (breastplate in the shape of cotton, clothes made of cotton:1.3), cotton hair ornaments, small breasts, cotton hair, cotton scene, innocent smile, black lips, hands on hips, dramatic angle, from below, (cotton background:1.3), dramatic side lighting,\n(black stripes, white stripes, curving bands, striped surface, ice crystals, frost riming:1.2)",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095402",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/79efe858-064e-4e00-9b3b-7fe89925a7f9/original=true/79efe858-064e-4e00-9b3b-7fe89925a7f9.jpeg",
+      "model_version_ids": [
+        643883,
+        1488539,
+        2610626,
+        2940478
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1106328074,
+      "negative_prompt": "nsfw, worst quality, old, early, low quality, lowres, signature, username, logo, bad hands, mutated hands",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993422+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9c8087977927b1d4809fb0163bc2f641a11980a218f3bb2147a4bd721977447a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095402 image ai-image-prompts masterpiece, best quality, newest, absurdres, highres, 1girl, solo, flat colors, (closeup:1.3), freckles, cotton dress, cotton collar, (cotton earrings, cotton crown:1.3), (breastplate in the shape of cotton, clothes made of cotton:1.3), cotton hair ornaments, small breasts, cotton hair, cotton scene, innocent smile, black lips, hands on hips, dramatic angle, from below, (cotton background:1.3), dramatic side lighting, (black stripes, white stripes, curving bands, striped surface, ice crystals, frost riming:1.2) civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095402",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/79efe858-064e-4e00-9b3b-7fe89925a7f9/original=true/79efe858-064e-4e00-9b3b-7fe89925a7f9.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095389",
+      "title": "Civitai prompt 151095389",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Hyper-detailed digital painting, with highly experimental illustration aesthetics combining expressive brushwork, rich details, mixed-media textures, emotional intensity, and unconventional storytelling techniques,  A sharply defined silhouette of a woman holding an umbrella stands next to the front wheel of a parked car, illuminated entirely by a single, intense shaft of vibrant crimson light slicing through a void of absolute blackness. The dark figure of the woman and the curving rim of the umbrella form a stark profile against the glowing red illumination. She is positioned precisely beside the front tire of the vehicle, which features sharp, monochromatic red rim-lighting along its metallic curves while the remainder of the car merges seamlessly into the pure black surroundings. Streaks of falling rain appear as bright red, illuminated lines solely within the geometric confines of the light beam, falling onto a subtly textured ground surface. Elongated, pitch-black shadows cast by the woman and the car stretch diagonally across the lit red floor into the dark foreground. The image employs an extreme chiaroscuro, minimalist graphic art aesthetic relying exclusively on deep black and luminous crimson, creating a high-contrast neo-noir composition dominated by sharp geometric intersections of light and expansive negative space..   Main color guide: featuring deep teal as the primary base and amber gold for the lighting highlights.   <lora:-_krea2OnKroma_-_recapt_mtjlike_mix_ep60_v1:0.55> <lora:krea2_ta86_inkriot_V2:0.8> <lora:Detailer_-_beauty_for_Krea2:0.7> <lora:KreaFineArt_E10:0.55> <lora:Kottomari_krea_epoch_15:0.65> <lora:MS_neckline_slider_KR2_V1:-2.5> <lora:More_Dynamic_Poses_-_Krea2_000002500:1.0> <lora:Greeble_Sleek_Slider_v1_krea2:1.7> <lora:ExSieAcidic-krea2:1.0>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095389",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8d81c3b8-e9a9-4d28-9d80-a25ec05f55f8/original=true/8d81c3b8-e9a9-4d28-9d80-a25ec05f55f8.jpeg",
+      "model": "Krea2\\krea2TurboOfficialComfy_krea2TurboInt8.safetensors",
+      "model_version_ids": [
+        3091481,
+        3125322,
+        3144156,
+        3190465,
+        3197181,
+        3236802,
+        3296632,
+        3302917,
+        3442168,
+        3447718
+      ],
+      "width": 2048,
+      "height": 3072,
+      "seed": 10109091524556,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993440+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "45bcbbe61f125e282c39e63b1c644ada757796ecca5a4a5948687d85697d3496",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095389 image ai-image-prompts hyper-detailed digital painting, with highly experimental illustration aesthetics combining expressive brushwork, rich details, mixed-media textures, emotional intensity, and unconventional storytelling techniques, a sharply defined silhouette of a woman holding an umbrella stands next to the front wheel of a parked car, illuminated entirely by a single, intense shaft of vibrant crimson light slicing through a void of absolute blackness. the dark figure of the woman and the curving rim of the umbrella form a stark profile against the glowing red illumination. she is positioned precisely beside the front tire of the vehicle, which features sharp, monochromatic red rim-lighting along its metallic curves while the remainder of the car merges seamlessly into the pure black surroundings. streaks of falling rain appear as bright red, illuminated lines solely within the geometric confines of the light beam, falling onto a subtly textured ground surface. elongated, pitch-black shadows cast by the woman and the car stretch diagonally across the lit red floor into the dark foreground. the image employs an extreme chiaroscuro, minimalist graphic art aesthetic relying exclusively on deep black and luminous crimson, creating a high-contrast neo-noir composition dominated by sharp geometric intersections of light and expansive negative space.. main color guide: featuring deep teal as the primary base and amber gold for the lighting highlights. <lora:-_krea2onkroma_-_recapt_mtjlike_mix_ep60_v1:0.55> <lora:krea2_ta86_inkriot_v2:0.8> <lora:detailer_-_beauty_for_krea2:0.7> <lora:kreafineart_e10:0.55> <lora:kottomari_krea_epoch_15:0.65> <lora:ms_neckline_slider_kr2_v1:-2.5> <lora:more_dynamic_poses_-_krea2_000002500:1.0> <lora:greeble_sleek_slider_v1_krea2:1.7> <lora:exsieacidic-krea2:1.0> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095389",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8d81c3b8-e9a9-4d28-9d80-a25ec05f55f8/original=true/8d81c3b8-e9a9-4d28-9d80-a25ec05f55f8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095359",
+      "title": "Civitai prompt 151095359",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Hyper-detailed digital painting, with highly experimental illustration aesthetics combining expressive brushwork, rich details, mixed-media textures, emotional intensity, and unconventional storytelling techniques,  Main color guide: dominated by concrete gray with sharp industrial shadows and a single streak of neon hazard yellow.    A young woman with wet black hair tilts her head back to stare upward into a high-angle camera. Dramatic red neon light illuminates her right cheek and bare shoulder above a dark, patterned high neck zipper off-the-shoulder dress. The cinematic night portrait utilizes shallow depth of field, contrasting her vibrantly lit face against a dark urban street of interlocking grey pavers, a concrete curb, and wet asphalt with a yellow line..   <lora:Krea2\\krea2_tilt_slider:-10.00> <lora:krea2_fisheye_slider:7.50> <lora:Detailer_-_beauty_for_Krea2:0.6> <lora:krea2_ta86_inkriot_V2:0.7> <lora:-_krea2OnKroma_-_recapt_mtjlike_mix_ep60_v1:0.6> <lora:KreaFineArt_E10:0.55> <lora:Kottomari_krea_epoch_15:0.55> <lora:MS_neckline_slider_KR2_V1:-2.0> <lora:More_Dynamic_Poses_-_Krea2_000002500:1.0> <lora:NIJISIS_krea2_V_2:0.8> <lora:ExSieAcidic-krea2:1.0>",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095359",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/22a0c212-b2d6-4a27-9507-1b496b6f8e25/original=true/22a0c212-b2d6-4a27-9507-1b496b6f8e25.jpeg",
+      "model": "Krea2\\krea2TurboOfficialComfy_krea2TurboInt8.safetensors",
+      "model_version_ids": [
+        3091481,
+        3144156,
+        3190465,
+        3197181,
+        3236802,
+        3296632,
+        3302917,
+        3375347,
+        3442168,
+        3447718
+      ],
+      "width": 2048,
+      "height": 3072,
+      "seed": 852704850596935,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993454+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c8540339a8c4d97c7ca30b0966eb4b71f75f9da6acc3a429fc72e6f68716946a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095359 image ai-image-prompts hyper-detailed digital painting, with highly experimental illustration aesthetics combining expressive brushwork, rich details, mixed-media textures, emotional intensity, and unconventional storytelling techniques, main color guide: dominated by concrete gray with sharp industrial shadows and a single streak of neon hazard yellow. a young woman with wet black hair tilts her head back to stare upward into a high-angle camera. dramatic red neon light illuminates her right cheek and bare shoulder above a dark, patterned high neck zipper off-the-shoulder dress. the cinematic night portrait utilizes shallow depth of field, contrasting her vibrantly lit face against a dark urban street of interlocking grey pavers, a concrete curb, and wet asphalt with a yellow line.. <lora:krea2\\krea2_tilt_slider:-10.00> <lora:krea2_fisheye_slider:7.50> <lora:detailer_-_beauty_for_krea2:0.6> <lora:krea2_ta86_inkriot_v2:0.7> <lora:-_krea2onkroma_-_recapt_mtjlike_mix_ep60_v1:0.6> <lora:kreafineart_e10:0.55> <lora:kottomari_krea_epoch_15:0.55> <lora:ms_neckline_slider_kr2_v1:-2.0> <lora:more_dynamic_poses_-_krea2_000002500:1.0> <lora:nijisis_krea2_v_2:0.8> <lora:exsieacidic-krea2:1.0> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095359",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/22a0c212-b2d6-4a27-9507-1b496b6f8e25/original=true/22a0c212-b2d6-4a27-9507-1b496b6f8e25.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095358",
+      "title": "Civitai prompt 151095358",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Hyper-detailed digital painting, with highly experimental illustration aesthetics combining expressive brushwork, rich details, mixed-media textures, emotional intensity, and unconventional storytelling techniques,  Main color guide: dominated by golden yellow with subtle hints of royal blue.    figure in a white futuristic survival suit standing in a brilliant shaft of volumetric sunlight, abandoned cavernous industrial facility, dramatic god rays streaming through a high ceiling skylight, faded yellow metal staircases on the left, massive rusty yellow cylindrical tanks on the right, dark floor littered with scattered debris and tangled black cables, dusty atmosphere, deep shadows contrasting with intense central illumination, photorealistic cinematic sci-fi environment, wide-angle perspective.   <lora:krea2_tilt_slider:10.00> <lora:Krea2\\krea2_fisheye_slider:-10.00> <lora:-_krea2OnKroma_-_recapt_mtjlike_mix_ep60_v1:0.55> <lora:krea2_ta86_inkriot_V2:0.9> <lora:Detailer_-_beauty_for_Krea2:0.7> <lora:KreaFineArt_E10:0.55> <lora:Kottomari_krea_epoch_15:0.65> <lora:MS_neckline_slider_KR2_V1:-2.0> <lora:More_Dynamic_Poses_-_Krea2_000002500:1.0> <lora:NIJISIS_krea2_V_2:0.9> <lora:ExSieAcidic-krea2:1.0>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095358",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0430182d-4f25-47e1-ab3b-3c352959333c/original=true/0430182d-4f25-47e1-ab3b-3c352959333c.jpeg",
+      "model": "Krea2\\krea2TurboOfficialComfy_krea2TurboInt8.safetensors",
+      "model_version_ids": [
+        3091481,
+        3144156,
+        3190465,
+        3197181,
+        3236802,
+        3296632,
+        3302917,
+        3375347,
+        3442168,
+        3447718
+      ],
+      "width": 2048,
+      "height": 3072,
+      "seed": 355259304156500,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993466+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1b895c453711a70c70db10cd088d3779141e6ebf6709b6fa37630196713ebee6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151095358 image ai-image-prompts hyper-detailed digital painting, with highly experimental illustration aesthetics combining expressive brushwork, rich details, mixed-media textures, emotional intensity, and unconventional storytelling techniques, main color guide: dominated by golden yellow with subtle hints of royal blue. figure in a white futuristic survival suit standing in a brilliant shaft of volumetric sunlight, abandoned cavernous industrial facility, dramatic god rays streaming through a high ceiling skylight, faded yellow metal staircases on the left, massive rusty yellow cylindrical tanks on the right, dark floor littered with scattered debris and tangled black cables, dusty atmosphere, deep shadows contrasting with intense central illumination, photorealistic cinematic sci-fi environment, wide-angle perspective. <lora:krea2_tilt_slider:10.00> <lora:krea2\\krea2_fisheye_slider:-10.00> <lora:-_krea2onkroma_-_recapt_mtjlike_mix_ep60_v1:0.55> <lora:krea2_ta86_inkriot_v2:0.9> <lora:detailer_-_beauty_for_krea2:0.7> <lora:kreafineart_e10:0.55> <lora:kottomari_krea_epoch_15:0.65> <lora:ms_neckline_slider_kr2_v1:-2.0> <lora:more_dynamic_poses_-_krea2_000002500:1.0> <lora:nijisis_krea2_v_2:0.9> <lora:exsieacidic-krea2:1.0> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095358",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0430182d-4f25-47e1-ab3b-3c352959333c/original=true/0430182d-4f25-47e1-ab3b-3c352959333c.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151095259",
+      "title": "Civitai prompt 151095259",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Ultra-realistic macro beauty portrait of a young woman with vibrant, fiery copper-red hair flowing in loose, natural curls across her face, one striking crystal-clear green eye with intricate amber details around the pupil, long dark eyelashes, delicate freckles scattered across pale porcelain skin, natural glossy pink lips, subtle skin texture with visible pores, soft luminous highlights on the cheekbone, a few loose strands of hair crossing the forehead and framing the eye. Extreme close-up composition, asymmetrical editorial framing, only one eye fully visible, the right side of the face filling the frame, rich warm orange and amber tones contrasting with cool icy blue eyes, softly blurred olive-brown background, cinematic studio lighting, warm directional light, delicate shadows, shallow depth of field, razor-sharp focus on the iris and freckles, photorealistic skin, high-end beauty campaign photography, luxury editorial aesthetic, macro lens, 100mm portrait lens, f/2.8, exceptional detail, natural color grading, subtle film grain, sophisticated color contrast, 8K resolution, masterpiece quality.",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151095259",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cb26c221-ceec-44ac-a63b-6746564b5220/original=true/cb26c221-ceec-44ac-a63b-6746564b5220.jpeg",
+      "model": "CreamPieAnimav2.safetensors",
+      "model_version_ids": [
+        3416115
+      ],
+      "width": 872,
+      "height": 1192,
+      "seed": 786662060746604,
+      "negative_prompt": "shortstack, child, safe\n, missing limbs, monochrome, sketch, worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, lowres, censor",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-04T04:31:32.993480+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e8edc793020174815ca95affb06a7323670fd53b2bb06937b19d8bb4e47fcef7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151095259 fashion ai-image-prompts ultra-realistic macro beauty portrait of a young woman with vibrant, fiery copper-red hair flowing in loose, natural curls across her face, one striking crystal-clear green eye with intricate amber details around the pupil, long dark eyelashes, delicate freckles scattered across pale porcelain skin, natural glossy pink lips, subtle skin texture with visible pores, soft luminous highlights on the cheekbone, a few loose strands of hair crossing the forehead and framing the eye. extreme close-up composition, asymmetrical editorial framing, only one eye fully visible, the right side of the face filling the frame, rich warm orange and amber tones contrasting with cool icy blue eyes, softly blurred olive-brown background, cinematic studio lighting, warm directional light, delicate shadows, shallow depth of field, razor-sharp focus on the iris and freckles, photorealistic skin, high-end beauty campaign photography, luxury editorial aesthetic, macro lens, 100mm portrait lens, f/2.8, exceptional detail, natural color grading, subtle film grain, sophisticated color contrast, 8k resolution, masterpiece quality. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151095259",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cb26c221-ceec-44ac-a63b-6746564b5220/original=true/cb26c221-ceec-44ac-a63b-6746564b5220.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-03T17:19:22.385079+00:00",
-  "prompt_count": 3754,
+  "generated_at": "2026-12-04T04:31:36.438242+00:00",
+  "prompt_count": 3772,
   "translation": {
     "language": "ar",
-    "translated_count": 22,
-    "skipped_count": 3725,
-    "failed_count": 7,
-    "updated_at": "2026-12-03T17:19:21Z"
+    "translated_count": 0,
+    "skipped_count": 3747,
+    "failed_count": 25,
+    "updated_at": "2026-12-04T04:31:35Z"
   }
 }
