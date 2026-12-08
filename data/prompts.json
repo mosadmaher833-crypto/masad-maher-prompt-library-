@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests",
+      "translation_error": "HTTP Error 400: Bad Request",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -179714,15 +179714,514 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5fa49da3-735a-4a03-a453-7aa0922f2c2b/original=true/5fa49da3-735a-4a03-a453-7aa0922f2c2b.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-151552268",
+      "title": "Civitai prompt 151552268",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, ultra detailed, breathtaking fantasy illustration, a magnificent solitary golden flower blooming on a tiny floating island in the middle of an infinite cosmic ocean, an ancient elegant woman with long flowing silver hair kneeling beside it, wearing an exquisite translucent ivory dress with delicate golden embroidery, thousands of tiny glowing butterflies emerging from the flower and transforming into stars, colossal celestial rings surrounding a distant shattered moon, floating fragments of ancient architecture, waterfalls of liquid starlight cascading into the endless abyss, dreamy ethereal atmosphere, breathtaking sense of scale, intricate botanical details, delicate luminous particles, magical realism, surreal fantasy, beautiful composition, atmospheric depth, volumetric lighting, golden hour mixed with deep sapphire blue, soft pink nebula clouds, exquisite color harmony, cinematic lighting, masterful environmental storytelling, intricate textures, highly polished digital painting, fantasy concept art",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151552268",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f8967193-1bf4-4cce-93f2-7b5d90d3ef70/original=true/f8967193-1bf4-4cce-93f2-7b5d90d3ef70.jpeg",
+      "model_version_ids": [
+        128713,
+        424706
+      ],
+      "width": 512,
+      "height": 768,
+      "seed": 734964856,
+      "negative_prompt": "worst quality, low quality, lowres, blurry, noisy, jpeg artifacts, bad anatomy, bad hands, extra fingers, missing fingers, extra limbs, deformed face, poorly drawn eyes, duplicate objects, text, watermark, logo, oversaturated, flat lighting, cluttered composition, plastic skin",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905506+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5b1d8c4f882a1dfe7ee8f75fab37806453ed632d1ce41940b8ab44bf45e97bf1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151552268 architecture ai-image-prompts masterpiece, best quality, ultra detailed, breathtaking fantasy illustration, a magnificent solitary golden flower blooming on a tiny floating island in the middle of an infinite cosmic ocean, an ancient elegant woman with long flowing silver hair kneeling beside it, wearing an exquisite translucent ivory dress with delicate golden embroidery, thousands of tiny glowing butterflies emerging from the flower and transforming into stars, colossal celestial rings surrounding a distant shattered moon, floating fragments of ancient architecture, waterfalls of liquid starlight cascading into the endless abyss, dreamy ethereal atmosphere, breathtaking sense of scale, intricate botanical details, delicate luminous particles, magical realism, surreal fantasy, beautiful composition, atmospheric depth, volumetric lighting, golden hour mixed with deep sapphire blue, soft pink nebula clouds, exquisite color harmony, cinematic lighting, masterful environmental storytelling, intricate textures, highly polished digital painting, fantasy concept art civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151552268",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f8967193-1bf4-4cce-93f2-7b5d90d3ef70/original=true/f8967193-1bf4-4cce-93f2-7b5d90d3ef70.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151315185",
+      "title": "Civitai prompt 151315185",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A full-body view in a field of colossal flowers, with a giant blurred petal across the foreground, of a grown woman in her mid-twenties seated on a throne of black carved wood, her entire figure and bare feet visible. She has glossy black hair in a sculpted wave, porcelain skin with fine pores, deep wine-brown eyes with a cool elegant calm. She wears a gothic vampire dress of black brocade to the ankles with a corset bodice, long sleeves and a long cape lined in dark red. Her bare feet rest on a broad fallen petal. Her hands drape over the armrests. Around her flowers tower like trees, and several enormous fuzzy bees the size of horses drift slowly among them, wings blurred, soft in the distance. Low warm evening light filtering through petals, crimson and gold glow, drifting giant pollen. Strange quiet solitude, ethereal and dreamlike. Photorealistic fantasy photography, 55mm lens, shallow depth of field, pollen bokeh, soft bloom, heavy film grain.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151315185",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5de79998-2c25-4170-99f0-2587b150305d/original=true/5de79998-2c25-4170-99f0-2587b150305d.jpeg",
+      "model": "Kreamania_v9_fp8_e4m3fn",
+      "model_version_ids": [
+        3068874,
+        3110766,
+        3116962,
+        3453282
+      ],
+      "width": 1088,
+      "height": 1600,
+      "seed": 307464198,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905551+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e8cd756a3a8cff5186e0465a4935c9b0bc6f13586331a4924aa881e67419b92f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151315185 image ai-image-prompts a full-body view in a field of colossal flowers, with a giant blurred petal across the foreground, of a grown woman in her mid-twenties seated on a throne of black carved wood, her entire figure and bare feet visible. she has glossy black hair in a sculpted wave, porcelain skin with fine pores, deep wine-brown eyes with a cool elegant calm. she wears a gothic vampire dress of black brocade to the ankles with a corset bodice, long sleeves and a long cape lined in dark red. her bare feet rest on a broad fallen petal. her hands drape over the armrests. around her flowers tower like trees, and several enormous fuzzy bees the size of horses drift slowly among them, wings blurred, soft in the distance. low warm evening light filtering through petals, crimson and gold glow, drifting giant pollen. strange quiet solitude, ethereal and dreamlike. photorealistic fantasy photography, 55mm lens, shallow depth of field, pollen bokeh, soft bloom, heavy film grain. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151315185",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5de79998-2c25-4170-99f0-2587b150305d/original=true/5de79998-2c25-4170-99f0-2587b150305d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151315184",
+      "title": "Civitai prompt 151315184",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A full-body view down a long empty manor hallway, strongly centered in deep perspective, of a grown woman in her mid-twenties seated on a faded silver-grey throne in the middle of the corridor, her entire figure and bare feet visible. She has long light brown hair lifting and swirling in an unseen wind, fair skin with fine pores, pale green eyes with a pensive, composed gaze. She wears a wind sorceress outfit of pale green layered chiffon, flowing sleeves and ankle-length skirt billowing weightlessly around the throne in sweeping ribbons. Her bare feet rest on a long faded runner. One hand is raised slightly, fingers guiding the air. Farther down the hallway a small translucent glowing ball floats and bounces on its own, trailing faint ghostly light, tall doors standing ajar, peeling wallpaper, covered mirrors, sheer curtains blowing from high windows. Cool moonlight in slanting bars across the floor, soft spectral blue glow, drifting dust and a few leaves. Haunting quiet solitude, ethereal and dreamlike. Photorealistic fantasy photography, 50mm lens, shallow depth of field, dust bokeh, soft bloom, pronounced film grain.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151315184",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/90a8735d-b0e3-4e32-9daf-a67794e9d490/original=true/90a8735d-b0e3-4e32-9daf-a67794e9d490.jpeg",
+      "model": "Kreamania_v9_fp8_e4m3fn",
+      "model_version_ids": [
+        3068874,
+        3110766,
+        3116962,
+        3453282
+      ],
+      "width": 1088,
+      "height": 1600,
+      "seed": 3220632770,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905577+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b0e332a48399413165ba428c14895c4a0096117a91e104c6c5fd647960fb1c47",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151315184 fashion ai-image-prompts a full-body view down a long empty manor hallway, strongly centered in deep perspective, of a grown woman in her mid-twenties seated on a faded silver-grey throne in the middle of the corridor, her entire figure and bare feet visible. she has long light brown hair lifting and swirling in an unseen wind, fair skin with fine pores, pale green eyes with a pensive, composed gaze. she wears a wind sorceress outfit of pale green layered chiffon, flowing sleeves and ankle-length skirt billowing weightlessly around the throne in sweeping ribbons. her bare feet rest on a long faded runner. one hand is raised slightly, fingers guiding the air. farther down the hallway a small translucent glowing ball floats and bounces on its own, trailing faint ghostly light, tall doors standing ajar, peeling wallpaper, covered mirrors, sheer curtains blowing from high windows. cool moonlight in slanting bars across the floor, soft spectral blue glow, drifting dust and a few leaves. haunting quiet solitude, ethereal and dreamlike. photorealistic fantasy photography, 50mm lens, shallow depth of field, dust bokeh, soft bloom, pronounced film grain. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151315184",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/90a8735d-b0e3-4e32-9daf-a67794e9d490/original=true/90a8735d-b0e3-4e32-9daf-a67794e9d490.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151552151",
+      "title": "Civitai prompt 151552151",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Japanese 2D anime illustration with clean linework and soft celshading, sitting in the middle values under natural daytime sunlight with clear midtones, soft shadows, and gentle contrast. Captured as an intimate portrait close-up from a slightly high angle just above eye level, the camera looks gently downward at arm's reach with lens level and zero tilt, placing the background courtyard ground plane across the upper third of the frame.\nTwo female characters from Wuthering Waves appear in a quiet sunlit courtyard, with Cartethyia occupying the lower-left two thirds of the frame in the foreground, and Carlotta peeking her head out from a dense grassy mound in the upper-right background.\nIn the foreground, Cartethyia sits on a carved courtyard stone bench that faces the camera, framed closely from her upper torso and shoulders up. She has long pale golden-blonde hair styled with parted bangs and three slender braids, pointed elf-like ears adorned with blue droplet gemstone earrings, a subtle Tacet Mark on her forehead beneath her bangs, and a translucent crystal-blue thorny laurel crown floating gently above her head. She wears a black collar fastened with a golden fleur-de-lis clasp over sleeveless white-and-black vestments, with gold-accented white ribbons draping smoothly down her shoulders. Held lightly between her softly parted lips is a tender fresh green twig bearing two small emerald leaves, its slender stem angling slightly outward past her cheek. She wears a bashful, shy expression: pale sky-blue eyes downcast beneath lowered eyelids and long lashes, brows slightly drawn together, and a soft rose blush tinting her cheeks. Her right hand rises near her collarbone as her slender index finger gently twirls the golden tip of a loose hair lock, while her left hand rests lightly against the front edge of the stone bench to support her seated lean.\nIn the upper-right background, two paces behind the bench, only the head of Carlotta pokes out from the top of a lush, rounded mound of tall green courtyard grass and garden shrubbery. Carlotta has silver-white hair with parted bangs, a small ahoge on top, and a crimson-and-black ribbon bow headband, her wide two-toned pink-and-teal eyes fixed playfully on Cartethyia while blades of green grass part around her chin, concealing her shoulders, arms, and both hands completely within the grassy clump.\nNatural daylight slants softly from the upper left across Cartethyia's golden braids, flushed cheek, the fresh green twig at her lips, and her white shoulder ribbons, keeping every bit of color vivid on the lit side. Illumination attenuates gently into the courtyard foliage behind her, where shaded grass blades fall two stops darker in cool emerald and olive green, anchored by deep charcoal darks in her black collar and the interior gaps of the grass mound. The brightest accent is a crisp golden specular glint on her fleur-de-lis collar clasp and blue droplet earring, stopping one step short of white.\n<lora:moss_context_detaile_tweaker_20261018_rank2:0.6> <lora:PornMaster_Moss_Detail_Slider_V1:2.0> <lora:moss-masterpieces-moss-timestep:0.5> <lora:rdbt_v0.5_moss_sft_lora_ema_ta500:0.6> <lora:lenovo_moss:0.3> <lora:moss_context_detaile_tweaker_20261018_rank2:0.6> <lora:PornMaster_Moss_Detail_Slider_V1:2.0> <lora:moss-masterpieces-moss-timestep:0.5> <lora:rdbt_v0.5_moss_sft_lora_ema_ta500:0.6> <lora:lenovo_moss:0.3>",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151552151",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3171b1f4-8759-4fc7-a6e4-68f07a4cfff1/original=true/3171b1f4-8759-4fc7-a6e4-68f07a4cfff1.jpeg",
+      "model": "moss_image_sft_int8_convrot",
+      "model_version_ids": [
+        3410543,
+        3412961,
+        3416145,
+        3462001,
+        3487035
+      ],
+      "width": 2400,
+      "height": 3588,
+      "seed": 1029966733042365,
+      "negative_prompt": "artifacts, washed-out colors, oversaturated colors, low quality, low resolution, blurry, extra fingers, missing fingers, deformed hands, bad anatomy, extra limbs, text, watermark, signature.Broken Finger.3D，2.5D.",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905624+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "85837163380de55e6a6327cf0942bb69ee6cc5ae89b955e32b119dd7cc5ebda1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151552151 architecture ai-image-prompts japanese 2d anime illustration with clean linework and soft celshading, sitting in the middle values under natural daytime sunlight with clear midtones, soft shadows, and gentle contrast. captured as an intimate portrait close-up from a slightly high angle just above eye level, the camera looks gently downward at arm's reach with lens level and zero tilt, placing the background courtyard ground plane across the upper third of the frame. two female characters from wuthering waves appear in a quiet sunlit courtyard, with cartethyia occupying the lower-left two thirds of the frame in the foreground, and carlotta peeking her head out from a dense grassy mound in the upper-right background. in the foreground, cartethyia sits on a carved courtyard stone bench that faces the camera, framed closely from her upper torso and shoulders up. she has long pale golden-blonde hair styled with parted bangs and three slender braids, pointed elf-like ears adorned with blue droplet gemstone earrings, a subtle tacet mark on her forehead beneath her bangs, and a translucent crystal-blue thorny laurel crown floating gently above her head. she wears a black collar fastened with a golden fleur-de-lis clasp over sleeveless white-and-black vestments, with gold-accented white ribbons draping smoothly down her shoulders. held lightly between her softly parted lips is a tender fresh green twig bearing two small emerald leaves, its slender stem angling slightly outward past her cheek. she wears a bashful, shy expression: pale sky-blue eyes downcast beneath lowered eyelids and long lashes, brows slightly drawn together, and a soft rose blush tinting her cheeks. her right hand rises near her collarbone as her slender index finger gently twirls the golden tip of a loose hair lock, while her left hand rests lightly against the front edge of the stone bench to support her seated lean. in the upper-right background, two paces behind the bench, only the head of carlotta pokes out from the top of a lush, rounded mound of tall green courtyard grass and garden shrubbery. carlotta has silver-white hair with parted bangs, a small ahoge on top, and a crimson-and-black ribbon bow headband, her wide two-toned pink-and-teal eyes fixed playfully on cartethyia while blades of green grass part around her chin, concealing her shoulders, arms, and both hands completely within the grassy clump. natural daylight slants softly from the upper left across cartethyia's golden braids, flushed cheek, the fresh green twig at her lips, and her white shoulder ribbons, keeping every bit of color vivid on the lit side. illumination attenuates gently into the courtyard foliage behind her, where shaded grass blades fall two stops darker in cool emerald and olive green, anchored by deep charcoal darks in her black collar and the interior gaps of the grass mound. the brightest accent is a crisp golden specular glint on her fleur-de-lis collar clasp and blue droplet earring, stopping one step short of white. <lora:moss_context_detaile_tweaker_20261018_rank2:0.6> <lora:pornmaster_moss_detail_slider_v1:2.0> <lora:moss-masterpieces-moss-timestep:0.5> <lora:rdbt_v0.5_moss_sft_lora_ema_ta500:0.6> <lora:lenovo_moss:0.3> <lora:moss_context_detaile_tweaker_20261018_rank2:0.6> <lora:pornmaster_moss_detail_slider_v1:2.0> <lora:moss-masterpieces-moss-timestep:0.5> <lora:rdbt_v0.5_moss_sft_lora_ema_ta500:0.6> <lora:lenovo_moss:0.3> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151552151",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3171b1f4-8759-4fc7-a6e4-68f07a4cfff1/original=true/3171b1f4-8759-4fc7-a6e4-68f07a4cfff1.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151552223",
+      "title": "Civitai prompt 151552223",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Masterpiece, best quality, stunning visuals, depth of field, high resolution, detailed background, fine fabric emphasis, cinematic lighting, volumetric lighting, exquisite face, intricate eye details, front view, masterpiece, amazing quality, depth of field, highres, tall woman, 1girl, breasts, Adult woman, Mature woman, medium breasts, Mature Maid, animal ears, pink hair, solo, hair ornament, long hair, maid, puffy sleeves, blurry, hands on own hips, blurry background, white bow, maid headdress, cat ears, closed mouth, hand on own hip, dress, apron, looking at viewer, white apron, long sleeves, black dress, flower, hair flower, blush, frills, white flower, depth of field, blue eyes, standing, bow, official alternate costume, white ribbon, fake animal ears, game asset, hat, purple eyes, indoors, maid apron, low twintails, one side up,",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151552223",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/247aa71f-f85d-4ce1-b754-097148c518c6/original=true/247aa71f-f85d-4ce1-b754-097148c518c6.jpeg",
+      "model_version_ids": [
+        3313575,
+        3508206
+      ],
+      "width": 896,
+      "height": 1152,
+      "seed": 11639371,
+      "negative_prompt": "low quality, worst quality, low-res, blurry, grainy, pixelated, ugly, deformed, disfigured, poorly drawn, amateur, bad anatomy, bad proportions, disfigured face, mutated hands, extra limbs, missing limbs, bad hands, fused fingers, too many fingers, long neck, extra fingers, cross-eyed, asymmetrical eyes, dead eyes, bad eyes, mosaic, censorship, Black bar, black stick,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905643+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ae6fe6ec78a9d45b30137486776d0cfbb1eef561b99507b5a122d25c3f7f010f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151552223 image ai-image-prompts masterpiece, best quality, stunning visuals, depth of field, high resolution, detailed background, fine fabric emphasis, cinematic lighting, volumetric lighting, exquisite face, intricate eye details, front view, masterpiece, amazing quality, depth of field, highres, tall woman, 1girl, breasts, adult woman, mature woman, medium breasts, mature maid, animal ears, pink hair, solo, hair ornament, long hair, maid, puffy sleeves, blurry, hands on own hips, blurry background, white bow, maid headdress, cat ears, closed mouth, hand on own hip, dress, apron, looking at viewer, white apron, long sleeves, black dress, flower, hair flower, blush, frills, white flower, depth of field, blue eyes, standing, bow, official alternate costume, white ribbon, fake animal ears, game asset, hat, purple eyes, indoors, maid apron, low twintails, one side up, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151552223",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/247aa71f-f85d-4ce1-b754-097148c518c6/original=true/247aa71f-f85d-4ce1-b754-097148c518c6.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151551690",
+      "title": "Civitai prompt 151551690",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A young woman stands before a pure white wall, her body slightly arched backward as she wears long black leather gloves with glossy texture and sharp silver metal claws at the fingertips. She holds her hands up in front of her face, arms crossed to form a heart shape, the clawed fingers interweaving above her forehead in a feline predatory pose. Her dark brown hair falls naturally with subtle shine, strands clinging to her cheeks and neck. She wears a white shirt with the top buttons undone, revealing a hint of clavicle and chest, a black tie with slight reflective finish, and a black suit jacket with golden buttons. The style merges school uniform and dark gothic elements. Her makeup is intense: full saturated red lips, heavy winged eyeliner, deep smoky eye shadow. She stares directly at the camera with a sharp, confident, challenging gaze, lips slightly parted showing teeth, exuding coldness and seduction. Central symmetrical composition, the heart shape of her hands as the focal point. Background is simple white wall with subtle texture. Lighting from upper front, soft and even, with mild shadows under body and inside arms, emphasizing the gloves' three-dimensionality and claw edges. The overall atmosphere is stylish, dramatic, artistic, blending dark aesthetic with modern urban feel, like a concept photo series. Medium format camera look, high resolution, subtle film grain and desaturated tone, preserving a warm human touch. The image is quiet but powerful, full of narrative and psychological depth, conveying complex emotions and strong presence.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151551690",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/834a7da9-c8e9-46db-8c96-1bfdbf4df197/original=true/834a7da9-c8e9-46db-8c96-1bfdbf4df197.jpeg",
+      "model": "CatPony-East-Asia-Photo-Moss-v4.0.sft.int8c",
+      "model_version_ids": [
+        3507883
+      ],
+      "width": 896,
+      "height": 1536,
+      "seed": 1325662534,
+      "negative_prompt": "blurry, low quality, jpeg artifacts, watermark, text, logo, deformed hands, extra fingers, fused fingers, bad anatomy, mutated limbs",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905668+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e5d12358b4b66f3c210b40b324034c48da1c6a204454816c84b4e13ea07f93d7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151551690 image ai-image-prompts a young woman stands before a pure white wall, her body slightly arched backward as she wears long black leather gloves with glossy texture and sharp silver metal claws at the fingertips. she holds her hands up in front of her face, arms crossed to form a heart shape, the clawed fingers interweaving above her forehead in a feline predatory pose. her dark brown hair falls naturally with subtle shine, strands clinging to her cheeks and neck. she wears a white shirt with the top buttons undone, revealing a hint of clavicle and chest, a black tie with slight reflective finish, and a black suit jacket with golden buttons. the style merges school uniform and dark gothic elements. her makeup is intense: full saturated red lips, heavy winged eyeliner, deep smoky eye shadow. she stares directly at the camera with a sharp, confident, challenging gaze, lips slightly parted showing teeth, exuding coldness and seduction. central symmetrical composition, the heart shape of her hands as the focal point. background is simple white wall with subtle texture. lighting from upper front, soft and even, with mild shadows under body and inside arms, emphasizing the gloves' three-dimensionality and claw edges. the overall atmosphere is stylish, dramatic, artistic, blending dark aesthetic with modern urban feel, like a concept photo series. medium format camera look, high resolution, subtle film grain and desaturated tone, preserving a warm human touch. the image is quiet but powerful, full of narrative and psychological depth, conveying complex emotions and strong presence. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151551690",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/834a7da9-c8e9-46db-8c96-1bfdbf4df197/original=true/834a7da9-c8e9-46db-8c96-1bfdbf4df197.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151551987",
+      "title": "Civitai prompt 151551987",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Masterpiece, best quality, stunning visuals, depth of field, high resolution, detailed background, fine fabric emphasis, cinematic lighting, volumetric lighting, exquisite face, intricate eye details, front view, masterpiece, amazing quality, depth of field, highres, tall woman, 1girl, breasts, Adult woman, Mature woman, medium breasts, Mature Maid, animal ears, solo, maid, dress, pink hair, hair ornament, looking at viewer, long hair, black dress, blush, closed mouth, white apron, maid headdress, apron, smile, purple eyes, long sleeves, white bow, hat, maid apron, puffy sleeves, frills, animal ear fluff, tail, outdoors, cat ears, highres, hairclip, black ribbon, own hands together, ribbon, frilled apron, low twintails, frilled dress, 3d, official alternate costume, white ribbon, standing, hair ribbon,",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151551987",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/69211d2c-28cc-4995-b1ca-87ce94fb28f9/original=true/69211d2c-28cc-4995-b1ca-87ce94fb28f9.jpeg",
+      "model_version_ids": [
+        3313575,
+        3508206
+      ],
+      "width": 896,
+      "height": 1152,
+      "seed": 2126051014,
+      "negative_prompt": "low quality, worst quality, low-res, blurry, grainy, pixelated, ugly, deformed, disfigured, poorly drawn, amateur, bad anatomy, bad proportions, disfigured face, mutated hands, extra limbs, missing limbs, bad hands, fused fingers, too many fingers, long neck, extra fingers, cross-eyed, asymmetrical eyes, dead eyes, bad eyes, mosaic, censorship, Black bar, black stick,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905683+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "91e45e78f5ba1267c813c33e7227ce8c0e24fb2710cb3627fa25b37422c60008",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151551987 image ai-image-prompts masterpiece, best quality, stunning visuals, depth of field, high resolution, detailed background, fine fabric emphasis, cinematic lighting, volumetric lighting, exquisite face, intricate eye details, front view, masterpiece, amazing quality, depth of field, highres, tall woman, 1girl, breasts, adult woman, mature woman, medium breasts, mature maid, animal ears, solo, maid, dress, pink hair, hair ornament, looking at viewer, long hair, black dress, blush, closed mouth, white apron, maid headdress, apron, smile, purple eyes, long sleeves, white bow, hat, maid apron, puffy sleeves, frills, animal ear fluff, tail, outdoors, cat ears, highres, hairclip, black ribbon, own hands together, ribbon, frilled apron, low twintails, frilled dress, 3d, official alternate costume, white ribbon, standing, hair ribbon, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151551987",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/69211d2c-28cc-4995-b1ca-87ce94fb28f9/original=true/69211d2c-28cc-4995-b1ca-87ce94fb28f9.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151551958",
+      "title": "Civitai prompt 151551958",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A vertical dark-fantasy digital illustration with rough painterly brushstrokes, set across a misty valley beneath a colossal horned figure in the sky and a small armored figure standing on grassy ground in the lower-left foreground. Both figures are rendered as stylized, jagged silhouettes rather than detailed anatomical portraits, with no clearly visible female subject in the frame.\nIn the lower-left foreground, the small lone figure is shown from a rear-three-quarter full-body view from the top of the tall pointed helmet down to the feet planted on grassy turf. The figure has a compact, medium-lean build with broad-looking shoulders under armor, a narrow waist hidden beneath tattered waist cloth and armor edges, moderate hip width, and muscular-looking calves and sturdy legs set apart in a grounded, slightly angled stance facing forward-left toward the distant valley and mountains, with the head angled slightly toward the horizon and a long sword held down along the right side. From top to bottom, the figure wears a tall, narrow, conical pointed helmet, a dark crimson-red shoulder mantle or capelet with jagged torn edges over dark metallic chest/shoulder plates, a dark layered tunic or skirt with ragged lower panels and hip drapery, dark greaves/leggings over the lower legs, and dark footwear grounded in the grass.\nAbove the valley in the upper half of the composition, a towering, semi-translucent horned giant with an elongated, skeletal and fragmented silhouette hovers in misty air, angled slightly with a heavy, broad-shouldered upper frame, a tapered skeletal waist/midsection with open gaps, and tattered lower drapery fading into mist without distinct lower legs or feet. Its right arm bends upward behind its head to support a massive, notched great-sword across its upper shoulders and back, while its left arm hangs down with a large closed hand; its head features a jagged crown-like rack of curved horns and dark eye sockets. From top to bottom, its silhouette consists of branching curved horns and a spiked helm crest, ragged shoulder and chest plates with torn strips, a narrow segmented waist, a long jagged blade extending past the left shoulder, and wispy, frayed lower cloth dissolving into fog.\nIn the foreground and midground, sparse grass blades, small stones, and dark twigs sit on uneven pale-green and earthy ground, with a rocky cliff and dense dark foliage rising on the right and a winding river, distant tree line, small ruin, and snow-dusted horn-shaped mountain peaks stretching across the misty valley. The mood is vast, eerie, and quiet, lit by soft, diffused pale-green and misty off-white light (#cbd6c8, #eef2ea, #5d6a5c) with muted dark slate, charcoal, and dulled crimson accents (#2f3632, #6e352d) in a low-angle wide vertical composition with loose, textured brush strokes and soft atmospheric haze.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151551958",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e90972c7-3939-4585-b574-f8f33945b45e/original=true/e90972c7-3939-4585-b574-f8f33945b45e.jpeg",
+      "model_version_ids": [
+        3495928,
+        3507949
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1271980325,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905722+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "d75aefad7fefdedb5c3ef5ae730141e4a4f996bd375641a6facf38bdb6744f97",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151551958 photography ai-image-prompts a vertical dark-fantasy digital illustration with rough painterly brushstrokes, set across a misty valley beneath a colossal horned figure in the sky and a small armored figure standing on grassy ground in the lower-left foreground. both figures are rendered as stylized, jagged silhouettes rather than detailed anatomical portraits, with no clearly visible female subject in the frame. in the lower-left foreground, the small lone figure is shown from a rear-three-quarter full-body view from the top of the tall pointed helmet down to the feet planted on grassy turf. the figure has a compact, medium-lean build with broad-looking shoulders under armor, a narrow waist hidden beneath tattered waist cloth and armor edges, moderate hip width, and muscular-looking calves and sturdy legs set apart in a grounded, slightly angled stance facing forward-left toward the distant valley and mountains, with the head angled slightly toward the horizon and a long sword held down along the right side. from top to bottom, the figure wears a tall, narrow, conical pointed helmet, a dark crimson-red shoulder mantle or capelet with jagged torn edges over dark metallic chest/shoulder plates, a dark layered tunic or skirt with ragged lower panels and hip drapery, dark greaves/leggings over the lower legs, and dark footwear grounded in the grass. above the valley in the upper half of the composition, a towering, semi-translucent horned giant with an elongated, skeletal and fragmented silhouette hovers in misty air, angled slightly with a heavy, broad-shouldered upper frame, a tapered skeletal waist/midsection with open gaps, and tattered lower drapery fading into mist without distinct lower legs or feet. its right arm bends upward behind its head to support a massive, notched great-sword across its upper shoulders and back, while its left arm hangs down with a large closed hand; its head features a jagged crown-like rack of curved horns and dark eye sockets. from top to bottom, its silhouette consists of branching curved horns and a spiked helm crest, ragged shoulder and chest plates with torn strips, a narrow segmented waist, a long jagged blade extending past the left shoulder, and wispy, frayed lower cloth dissolving into fog. in the foreground and midground, sparse grass blades, small stones, and dark twigs sit on uneven pale-green and earthy ground, with a rocky cliff and dense dark foliage rising on the right and a winding river, distant tree line, small ruin, and snow-dusted horn-shaped mountain peaks stretching across the misty valley. the mood is vast, eerie, and quiet, lit by soft, diffused pale-green and misty off-white light (#cbd6c8, #eef2ea, #5d6a5c) with muted dark slate, charcoal, and dulled crimson accents (#2f3632, #6e352d) in a low-angle wide vertical composition with loose, textured brush strokes and soft atmospheric haze. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151551958",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e90972c7-3939-4585-b574-f8f33945b45e/original=true/e90972c7-3939-4585-b574-f8f33945b45e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151551847",
+      "title": "Civitai prompt 151551847",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A herd of wild reindeer crossing a vast frozen valley under an extraordinary northern sky, photographed from a low ground-level perspective behind the animals. Their breath forms visible clouds in the freezing air as their hooves disturb fresh powder snow. In the middle distance, a remote hunter's shelter and a small campfire glow warmly beside several wooden sleds. Above the herd, a spectacular aurora stretches across the horizon, transforming into thousands of vibrant multicolored confetti fragments that swirl around the reindeer's silhouettes without obscuring them. Red, gold, blue and green particles sparkle against the deep indigo night. Photorealistic wildlife cinematography, natural animal anatomy, dramatic backlighting, atmospheric depth, 70mm cinematic photography.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151551847",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fc7c34db-7c4c-42dc-8e73-2344664303d0/original=true/fc7c34db-7c4c-42dc-8e73-2344664303d0.jpeg",
+      "model_version_ids": [
+        1849702
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 93626257,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905738+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2d8fc9b02df067bb8125c51deefcc89ddc463853dcc09f574b7f96db90b24add",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151551847 image ai-image-prompts a herd of wild reindeer crossing a vast frozen valley under an extraordinary northern sky, photographed from a low ground-level perspective behind the animals. their breath forms visible clouds in the freezing air as their hooves disturb fresh powder snow. in the middle distance, a remote hunter's shelter and a small campfire glow warmly beside several wooden sleds. above the herd, a spectacular aurora stretches across the horizon, transforming into thousands of vibrant multicolored confetti fragments that swirl around the reindeer's silhouettes without obscuring them. red, gold, blue and green particles sparkle against the deep indigo night. photorealistic wildlife cinematography, natural animal anatomy, dramatic backlighting, atmospheric depth, 70mm cinematic photography. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151551847",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fc7c34db-7c4c-42dc-8e73-2344664303d0/original=true/fc7c34db-7c4c-42dc-8e73-2344664303d0.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151551876",
+      "title": "Civitai prompt 151551876",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Kling"
+      ],
+      "prompt": "{Epic cinematic wide shot|Dramatic low-angle vista|Breathtaking panoramic landscape|Atmospheric medium-wide shot} of a {remote arctic expedition camp|secluded winter survival base|rugged mountain outpost|ancient wooden winter encampment} {nestled in a frozen fjord|at the base of towering jagged snow peaks|deep inside a snow-covered pine forest|on the edge of a vast glacial canyon} at night. In the center, a {roaring, crackling campfire|blazing bonfire surrounded by stones|warm glowing camp fire with rising sparks} illuminates {canvas expedition tents, wooden supply crates, and winter gear|a rustic timber shelter, sleds, and glowing lanterns|a cozy survival camp with wooden structures and snowshoes}. Above, the dark winter sky churns with {vibrant emerald green and violet northern lights|massive ribbons of glowing green and purple aurora borealis|an explosive sky of shimmering green-purple aurora}. Filling the entire cold air is a {dense, swirling vortex|chaotic, magical storm|cascading festive rain} of thousands of vibrant multi-colored confetti particles in {bright red, gold, sapphire blue, and green|glowing crimson, amber, cyan, and emerald}, reflecting vividly off the pristine snow and ice. {Cinematic fantasy realism, dramatic warm-and-cool lighting contrast, awe-inspiring scale, intricate worldbuilding, sharp focus|Hyper-detailed digital painting, rich atmosphere, festive glowing particles, high contrast, masterpiece}",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151551876",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a8b529b2-4665-4e1d-a0c6-0d2c1bfad93d/original=true/a8b529b2-4665-4e1d-a0c6-0d2c1bfad93d.jpeg",
+      "model_version_ids": [
+        2442439
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 64376294,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905762+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8743aac1890a73c4c7b4ab8084877e1f8c0bb267e03c7cebc227943edf8b0350",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [
+        "Kling"
+      ],
+      "search_text": "civitai prompt 151551876 architecture ai-image-prompts {epic cinematic wide shot|dramatic low-angle vista|breathtaking panoramic landscape|atmospheric medium-wide shot} of a {remote arctic expedition camp|secluded winter survival base|rugged mountain outpost|ancient wooden winter encampment} {nestled in a frozen fjord|at the base of towering jagged snow peaks|deep inside a snow-covered pine forest|on the edge of a vast glacial canyon} at night. in the center, a {roaring, crackling campfire|blazing bonfire surrounded by stones|warm glowing camp fire with rising sparks} illuminates {canvas expedition tents, wooden supply crates, and winter gear|a rustic timber shelter, sleds, and glowing lanterns|a cozy survival camp with wooden structures and snowshoes}. above, the dark winter sky churns with {vibrant emerald green and violet northern lights|massive ribbons of glowing green and purple aurora borealis|an explosive sky of shimmering green-purple aurora}. filling the entire cold air is a {dense, swirling vortex|chaotic, magical storm|cascading festive rain} of thousands of vibrant multi-colored confetti particles in {bright red, gold, sapphire blue, and green|glowing crimson, amber, cyan, and emerald}, reflecting vividly off the pristine snow and ice. {cinematic fantasy realism, dramatic warm-and-cool lighting contrast, awe-inspiring scale, intricate worldbuilding, sharp focus|hyper-detailed digital painting, rich atmosphere, festive glowing particles, high contrast, masterpiece} civitai ai-image imported api kling kling",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151551876",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a8b529b2-4665-4e1d-a0c6-0d2c1bfad93d/original=true/a8b529b2-4665-4e1d-a0c6-0d2c1bfad93d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151551586",
+      "title": "Civitai prompt 151551586",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Masterpiece, ultra-detailed cinematic dark fantasy landscape, an isolated winter expedition camp nestled between colossal snow-covered mountains and a frozen fjord, enormous emerald-green and violet aurora borealis shattering across the night sky into millions of vibrant multicolored confetti fragments, swirling red, blue, gold and green particles cascading from the heavens, immense celestial vortex, blazing central campfire surrounded by expedition tents, wooden supply crates and winter survival equipment, glowing embers ascending into the colorful storm, iridescent particles reflected across cracked ice, snow-covered pine trees, towering glacial cliffs, volumetric lighting, dramatic atmospheric depth, breathtaking sense of scale, powerful contrast between fire and frost, intricate scattered-particle textures, ethereal atmosphere, cinematic wide-angle composition, epic environmental storytelling, photorealistic fantasy concept art, 8K.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151551586",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e4bce943-ab6f-4777-9d13-dfe3ff2c3a20/original=true/e4bce943-ab6f-4777-9d13-dfe3ff2c3a20.jpeg",
+      "model_version_ids": [
+        699279
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1918549136,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-08T14:39:17.905777+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9c8493f54e3e7e91f4bfc261211f5252eec148d4a0ff29d2dd7b37c1a3e1ebc7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151551586 photography ai-image-prompts masterpiece, ultra-detailed cinematic dark fantasy landscape, an isolated winter expedition camp nestled between colossal snow-covered mountains and a frozen fjord, enormous emerald-green and violet aurora borealis shattering across the night sky into millions of vibrant multicolored confetti fragments, swirling red, blue, gold and green particles cascading from the heavens, immense celestial vortex, blazing central campfire surrounded by expedition tents, wooden supply crates and winter survival equipment, glowing embers ascending into the colorful storm, iridescent particles reflected across cracked ice, snow-covered pine trees, towering glacial cliffs, volumetric lighting, dramatic atmospheric depth, breathtaking sense of scale, powerful contrast between fire and frost, intricate scattered-particle textures, ethereal atmosphere, cinematic wide-angle composition, epic environmental storytelling, photorealistic fantasy concept art, 8k. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151551586",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e4bce943-ab6f-4777-9d13-dfe3ff2c3a20/original=true/e4bce943-ab6f-4777-9d13-dfe3ff2c3a20.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-08T04:24:42.995308+00:00",
-  "prompt_count": 3918,
+  "generated_at": "2026-12-08T14:39:22.945489+00:00",
+  "prompt_count": 3929,
   "translation": {
     "language": "ar",
     "translated_count": 0,
     "skipped_count": 3877,
-    "failed_count": 41,
-    "updated_at": "2026-12-08T04:24:41Z"
+    "failed_count": 52,
+    "updated_at": "2026-12-08T14:39:21Z"
   }
 }
