@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -182134,15 +182134,1506 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fa9e76fb-42c9-4f84-86c0-6210bd6bf102/original=true/fa9e76fb-42c9-4f84-86c0-6210bd6bf102.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-151672585",
+      "title": "Civitai prompt 151672585",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A black-and-white frame from a damaged film record/ seen from a low angle at a tilted dutch angle/ with a masked figure looming over the lens and leaning toward the viewer. The figure's blank white Venetian mask is overexposed/ with two black eye holes and a faint dark smile. The head is bowed and turned three-quarters to the left/ and the eye holes look down and away toward the flowers. A twisted antler crown of silver sits tilted on the head and merges into a ragged silhouette against the dark. A long veil and a ragged gown fall from the shoulders and half dissolve into shadow and glare. The left arm hangs low toward the viewer with the open hand cut by the frame edge/ and the right hand hangs open near the flowers. Tall pale wildflowers fill the foreground and press against the gown. Behind them a hazy ridge rises against a blown-out sky/ with one faint light on the ridge.\nThe picture is made as a grainy/ high-contrast analog film image from a copy of a copy. It has crushed blacks/ blown-out whites and few midtones. Heavy clumpy grain covers the whole frame. Vertical scratches and dust specks run across the sky and the gown. A flicker band of brighter exposure crosses the upper frame. The edges of the figure are soft and smeared/ and the mask glows white. The gown and the antlers lose their edges in black/ and glare eats the shoulder nearest the light. The flowers are small white blooms in clumps against black. A hard white light from the sky behind the figure lights the right edge of the mask/ the antlers and the veil.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672585",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8faa04d8-00a9-40fc-8845-1b26de9a96d3/original=true/8faa04d8-00a9-40fc-8845-1b26de9a96d3.jpeg",
+      "model": "moss_image_sft_int8_convrot.safetensors",
+      "model_version_ids": [
+        3458135,
+        3499661
+      ],
+      "width": 1152,
+      "height": 1536,
+      "seed": 686030914078224,
+      "negative_prompt": "none",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620500+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8977ad4ee4f4e5d5bfbd6a5de593f71e74f3d8162ecb9d2c438454b50f8fef6b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672585 image ai-image-prompts a black-and-white frame from a damaged film record/ seen from a low angle at a tilted dutch angle/ with a masked figure looming over the lens and leaning toward the viewer. the figure's blank white venetian mask is overexposed/ with two black eye holes and a faint dark smile. the head is bowed and turned three-quarters to the left/ and the eye holes look down and away toward the flowers. a twisted antler crown of silver sits tilted on the head and merges into a ragged silhouette against the dark. a long veil and a ragged gown fall from the shoulders and half dissolve into shadow and glare. the left arm hangs low toward the viewer with the open hand cut by the frame edge/ and the right hand hangs open near the flowers. tall pale wildflowers fill the foreground and press against the gown. behind them a hazy ridge rises against a blown-out sky/ with one faint light on the ridge. the picture is made as a grainy/ high-contrast analog film image from a copy of a copy. it has crushed blacks/ blown-out whites and few midtones. heavy clumpy grain covers the whole frame. vertical scratches and dust specks run across the sky and the gown. a flicker band of brighter exposure crosses the upper frame. the edges of the figure are soft and smeared/ and the mask glows white. the gown and the antlers lose their edges in black/ and glare eats the shoulder nearest the light. the flowers are small white blooms in clumps against black. a hard white light from the sky behind the figure lights the right edge of the mask/ the antlers and the veil. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672585",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8faa04d8-00a9-40fc-8845-1b26de9a96d3/original=true/8faa04d8-00a9-40fc-8845-1b26de9a96d3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672500",
+      "title": "Civitai prompt 151672500",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "score_9, score_8, BREAK, solo, safe_pos, SakiOC, 1girl, black hair, long hair, hair bun, single hair bun, black eyes, yellow shirt, dark green sash, yellow pants, barefoot, big feet, (((aged up:1.7))), (((tall:1,2))), (((adult female, mature female:1.4))), big breasts, self portrait, smile, looking at viewer, outdoors, sunlight, shadows, evening lighting, natural lighting, forest, trees, grass, orange sky, sunset, sitting, full body, 5 toes, accurate anatomy, legs straight out",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672500",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/34920525-38ad-4ae8-bdbd-72b3d40f5d9a/original=true/34920525-38ad-4ae8-bdbd-72b3d40f5d9a.jpeg",
+      "model_version_ids": [
+        250712,
+        2883731,
+        3509802
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1661708805,
+      "negative_prompt": "Score_6, score_5, score_4, easynegative, watermark, logo, text, extra eyes, blurry, low poly, bad quality, black and white, doppelganger, 2girls, 3girls, 4girls, missing toes, extra toes, multiple toes, underage, loli, child, chibi, kid, small, flat chest, female child, big head, head bigger than the body, short, short height, small breasts, no breasts, aged down, safe_neg, inaccurate anatomy, missing toes, extra toes",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620535+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1435c581648249188996120c481049c10b8b5fb519ab3a40cb90262c3bcaa940",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672500 photography ai-image-prompts score_9, score_8, break, solo, safe_pos, sakioc, 1girl, black hair, long hair, hair bun, single hair bun, black eyes, yellow shirt, dark green sash, yellow pants, barefoot, big feet, (((aged up:1.7))), (((tall:1,2))), (((adult female, mature female:1.4))), big breasts, self portrait, smile, looking at viewer, outdoors, sunlight, shadows, evening lighting, natural lighting, forest, trees, grass, orange sky, sunset, sitting, full body, 5 toes, accurate anatomy, legs straight out civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672500",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/34920525-38ad-4ae8-bdbd-72b3d40f5d9a/original=true/34920525-38ad-4ae8-bdbd-72b3d40f5d9a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672449",
+      "title": "Civitai prompt 151672449",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, absurdres, highres, realistic, cinematic, score_9, Score_8, candid shot, real life, low-angle view from below and in front, mid-thigh-up shot, straight framing, neutral camera roll, rain-slicked neon megacity street, towering futuristic buildings, glowing signs, reflective pavement, 1girl, solo, KISylvie, long blonde hair, wavy hair, updo, curled sidelocks, bangs, green eyes, freckles, light blue jacket, black top, cleavage, she has a warm smile, softly lifted cheeks and relaxed eyes, looking off to the side, she is springing lightly upward with one knee raised, torso elongated, one arm extended overhead, cinematic backlighting, balanced foreground exposure",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672449",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7dd18131-b803-4546-a86a-323e156e4a0f/original=true/7dd18131-b803-4546-a86a-323e156e4a0f.jpeg",
+      "model": "Anima\\CyberRealistic_Anima_V8.0_fp8_e4m3.safetensors",
+      "model_version_ids": [
+        3410242,
+        3477205,
+        3509731
+      ],
+      "width": 3072,
+      "height": 4608,
+      "seed": 0,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, low quality, worst quality, blurry, bad anatomy, extra limbs, deformed, watermark, text, signature, bareness, artifacts, hands, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo, nsfw censor",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620555+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c4a5ea38a49d83a02d240687c0167f9271093af44509e24de8d8bf95b9e3c81a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672449 architecture ai-image-prompts masterpiece, best quality, absurdres, highres, realistic, cinematic, score_9, score_8, candid shot, real life, low-angle view from below and in front, mid-thigh-up shot, straight framing, neutral camera roll, rain-slicked neon megacity street, towering futuristic buildings, glowing signs, reflective pavement, 1girl, solo, kisylvie, long blonde hair, wavy hair, updo, curled sidelocks, bangs, green eyes, freckles, light blue jacket, black top, cleavage, she has a warm smile, softly lifted cheeks and relaxed eyes, looking off to the side, she is springing lightly upward with one knee raised, torso elongated, one arm extended overhead, cinematic backlighting, balanced foreground exposure civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672449",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7dd18131-b803-4546-a86a-323e156e4a0f/original=true/7dd18131-b803-4546-a86a-323e156e4a0f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672445",
+      "title": "Civitai prompt 151672445",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Aqua OSX desktop scene. A widescreen early-2000s Aqua OSX desktop fills the frame, featuring pinstriped backgrounds layered behind translucent window chrome with soft drop shadows. Glossy gel buttons and candy-like icons sit in a dock with magnification, while reflective surfaces and aqua blue gradients create a lickable UI feel. Subtle bevels and saturated blue highlights appear on glassy panels. Soft studio-style lighting, straight-on perspective, 16:9 composition, high-gloss rendering.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672445",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6d79b604-d084-4332-a62f-4b0db1c1fc02/original=true/6d79b604-d084-4332-a62f-4b0db1c1fc02.jpeg",
+      "model_version_ids": [
+        2442439,
+        3509690
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 243484831,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620569+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "fc307617701ebe7ddd82dd9d46d0b802aa4b034d15dfc48275861ff39bc4d6ae",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672445 image ai-image-prompts aqua osx desktop scene. a widescreen early-2000s aqua osx desktop fills the frame, featuring pinstriped backgrounds layered behind translucent window chrome with soft drop shadows. glossy gel buttons and candy-like icons sit in a dock with magnification, while reflective surfaces and aqua blue gradients create a lickable ui feel. subtle bevels and saturated blue highlights appear on glassy panels. soft studio-style lighting, straight-on perspective, 16:9 composition, high-gloss rendering. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672445",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6d79b604-d084-4332-a62f-4b0db1c1fc02/original=true/6d79b604-d084-4332-a62f-4b0db1c1fc02.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672431",
+      "title": "Civitai prompt 151672431",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, absurdres, highres, realistic, cinematic, score_9, Score_8, candid shot, real life, slightly low-angle view from the front, knee-up shot, straight framing, neutral camera roll, mountain ridge on a terraformed world, rugged alien landscape, futuristic colony domes in the distance, 1girl, solo, KISylvie, long blonde hair, wavy hair, updo, curled sidelocks, bangs, green eyes, freckles, light blue jacket, black top, cleavage, she has a confident asymmetric smile and relaxed eyes, gazing to her right, she is seated on the floor with one knee raised, torso leaning backward on one supporting arm, film-like lighting, balanced exposure, clear subject detail",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672431",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e3e03ce6-4a47-460a-90c1-f4be13e0e52b/original=true/e3e03ce6-4a47-460a-90c1-f4be13e0e52b.jpeg",
+      "model": "Anima\\CyberRealistic_Anima_V8.0_fp8_e4m3.safetensors",
+      "model_version_ids": [
+        3410242,
+        3477205,
+        3509731
+      ],
+      "width": 3072,
+      "height": 4608,
+      "seed": 0,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, low quality, worst quality, blurry, bad anatomy, extra limbs, deformed, watermark, text, signature, bareness, artifacts, hands, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo, nsfw censor",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620585+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b63c7a5204d9b66aedd1733f9186e16e135196a52ed325f788f10c3b6a591a38",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672431 photography ai-image-prompts masterpiece, best quality, absurdres, highres, realistic, cinematic, score_9, score_8, candid shot, real life, slightly low-angle view from the front, knee-up shot, straight framing, neutral camera roll, mountain ridge on a terraformed world, rugged alien landscape, futuristic colony domes in the distance, 1girl, solo, kisylvie, long blonde hair, wavy hair, updo, curled sidelocks, bangs, green eyes, freckles, light blue jacket, black top, cleavage, she has a confident asymmetric smile and relaxed eyes, gazing to her right, she is seated on the floor with one knee raised, torso leaning backward on one supporting arm, film-like lighting, balanced exposure, clear subject detail civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672431",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e3e03ce6-4a47-460a-90c1-f4be13e0e52b/original=true/e3e03ce6-4a47-460a-90c1-f4be13e0e52b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672358",
+      "title": "Civitai prompt 151672358",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality,  watercolor \\(medium\\),dramatic angle, depth of field, --> 2girls, adult women, yuri, historical romance, long braided blonde hair, long copper red hair, dark blue Viking dress, burgundy linen dress, embroidered wool cloaks, bronze brooches, sitting together beside a fireplace, head resting on shoulder, affectionate smile, traditional Nordic longhouse, carved wooden pillars, fur blankets, rustic wooden furniture, snow visible through doorway, warm firelight, deep amber shadows, intimate winter atmosphere, heartwarming Nordic romance, cinematic anime illustration <--\n<lora:Anima\\anime\\Niji_Aesthetic_epoch_10.safetensors:0.6:0.6>\n<lora:Anima\\realistic\\Semi_realistic_anima_anima_3274945_epoch_20.safetensors:0.6:0.6>\n<lora:Anima\\tool\\Anima_detailer_by_Volnovik_v2.safetensors:0.5:0.5>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672358",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13873b0b-9518-4e67-bded-163a48879068/original=true/13873b0b-9518-4e67-bded-163a48879068.jpeg",
+      "model": "One obsession_anima29B_v2",
+      "model_version_ids": [
+        3030974,
+        3288323,
+        3410242,
+        3443561
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 2945067857,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3. (waxy skin:1.3), (glossy skin:1.3), (plastic skin:1.2)",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620599+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ae72f557e8c67af26e6fd2a991f139804bf2c058d130e5d929793a11650909c2",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672358 image ai-image-prompts masterpiece, best quality, watercolor \\(medium\\),dramatic angle, depth of field, --> 2girls, adult women, yuri, historical romance, long braided blonde hair, long copper red hair, dark blue viking dress, burgundy linen dress, embroidered wool cloaks, bronze brooches, sitting together beside a fireplace, head resting on shoulder, affectionate smile, traditional nordic longhouse, carved wooden pillars, fur blankets, rustic wooden furniture, snow visible through doorway, warm firelight, deep amber shadows, intimate winter atmosphere, heartwarming nordic romance, cinematic anime illustration <-- <lora:anima\\anime\\niji_aesthetic_epoch_10.safetensors:0.6:0.6> <lora:anima\\realistic\\semi_realistic_anima_anima_3274945_epoch_20.safetensors:0.6:0.6> <lora:anima\\tool\\anima_detailer_by_volnovik_v2.safetensors:0.5:0.5> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672358",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13873b0b-9518-4e67-bded-163a48879068/original=true/13873b0b-9518-4e67-bded-163a48879068.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672355",
+      "title": "Civitai prompt 151672355",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality,  watercolor \\(medium\\),dramatic angle, depth of field, --> 2girls, adult women, yuri, romantic couple, long black hair, long copper red hair, elegant beige trench coat, burgundy fitted coat, black ankle boots, holding hands, affectionate gaze, gentle smile, modern metropolitan pedestrian bridge, illuminated glass skyscrapers, futuristic monorail in background, light evening snowfall, warm architectural lighting, cool blue twilight, sophisticated winter city romance, cinematic anime illustration <--\n<lora:Anima\\anime\\Niji_Aesthetic_epoch_10.safetensors:0.6:0.6>\n<lora:Anima\\realistic\\Semi_realistic_anima_anima_3274945_epoch_20.safetensors:0.6:0.6>\n<lora:Anima\\tool\\Anima_detailer_by_Volnovik_v2.safetensors:0.5:0.5>",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672355",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e1d1c30b-33f0-4c68-8b5a-aa6041420bb0/original=true/e1d1c30b-33f0-4c68-8b5a-aa6041420bb0.jpeg",
+      "model": "One obsession_anima29B_v2",
+      "model_version_ids": [
+        3030974,
+        3288323,
+        3410242,
+        3443561
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 3309937386,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3. (waxy skin:1.3), (glossy skin:1.3), (plastic skin:1.2)",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620612+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c607dce10e5a58cd71a576fccd98ab9a975c2d2a4ac37552ebfa47dd3c53b110",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672355 image ai-image-prompts masterpiece, best quality, watercolor \\(medium\\),dramatic angle, depth of field, --> 2girls, adult women, yuri, romantic couple, long black hair, long copper red hair, elegant beige trench coat, burgundy fitted coat, black ankle boots, holding hands, affectionate gaze, gentle smile, modern metropolitan pedestrian bridge, illuminated glass skyscrapers, futuristic monorail in background, light evening snowfall, warm architectural lighting, cool blue twilight, sophisticated winter city romance, cinematic anime illustration <-- <lora:anima\\anime\\niji_aesthetic_epoch_10.safetensors:0.6:0.6> <lora:anima\\realistic\\semi_realistic_anima_anima_3274945_epoch_20.safetensors:0.6:0.6> <lora:anima\\tool\\anima_detailer_by_volnovik_v2.safetensors:0.5:0.5> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672355",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e1d1c30b-33f0-4c68-8b5a-aa6041420bb0/original=true/e1d1c30b-33f0-4c68-8b5a-aa6041420bb0.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672351",
+      "title": "Civitai prompt 151672351",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, uncensored, watercolor \\(medium\\),dramatic angle, depth of field, --> 2girls, adult women, yuri, romantic couple, long dark purple hair, short auburn hair, white linen shirt, light blue casual trousers, soft lavender blouse, cream midi skirt, standing close together, cheek kiss, playful smile, spacious artist studio, wooden easel, unfinished canvas, paintbrushes, colorful paintings, large industrial windows, soft diffused daylight, warm neutral color palette, creative romantic atmosphere, natural body language, detailed painterly anime illustration <--\n<lora:Anima\\anime\\Niji_Aesthetic_epoch_10.safetensors:0.6:0.6>\n<lora:Anima\\realistic\\Semi_realistic_anima_anima_3274945_epoch_20.safetensors:0.6:0.6>\n<lora:Anima\\tool\\Anima_detailer_by_Volnovik_v2.safetensors:0.5:0.5>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672351",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/18c05c1d-b560-46a2-bd81-e0ef1c4dde0f/original=true/18c05c1d-b560-46a2-bd81-e0ef1c4dde0f.jpeg",
+      "model": "One obsession_anima29B_v2",
+      "model_version_ids": [
+        3030974,
+        3288323,
+        3410242,
+        3443561
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 242721438,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3. (waxy skin:1.3), (glossy skin:1.3), (plastic skin:1.2)",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620625+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "4ed665928b9bb4579b958c00022ed3ca756c36a434e5cca974d3f2cf2ed85ea9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672351 image ai-image-prompts masterpiece, best quality, uncensored, watercolor \\(medium\\),dramatic angle, depth of field, --> 2girls, adult women, yuri, romantic couple, long dark purple hair, short auburn hair, white linen shirt, light blue casual trousers, soft lavender blouse, cream midi skirt, standing close together, cheek kiss, playful smile, spacious artist studio, wooden easel, unfinished canvas, paintbrushes, colorful paintings, large industrial windows, soft diffused daylight, warm neutral color palette, creative romantic atmosphere, natural body language, detailed painterly anime illustration <-- <lora:anima\\anime\\niji_aesthetic_epoch_10.safetensors:0.6:0.6> <lora:anima\\realistic\\semi_realistic_anima_anima_3274945_epoch_20.safetensors:0.6:0.6> <lora:anima\\tool\\anima_detailer_by_volnovik_v2.safetensors:0.5:0.5> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672351",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/18c05c1d-b560-46a2-bd81-e0ef1c4dde0f/original=true/18c05c1d-b560-46a2-bd81-e0ef1c4dde0f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672381",
+      "title": "Civitai prompt 151672381",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "score_9, score_8, BREAK, solo, safe_pos, SakiOC, 1girl, black hair, long hair, hair bun, single hair bun, black eyes, yellow shirt, dark green sash, yellow pants, barefoot, big feet, (((aged up:1.7))), (((tall:1,2))), (((adult female, mature female:1.4))), big breasts, self portrait, smile, looking at viewer, outdoors, sunlight, shadows, evening lighting, natural lighting, forest, trees, grass, orange sky, sunset, sitting, full body",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672381",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2cc2f7ed-f77c-46b4-8528-43364c2351ef/original=true/2cc2f7ed-f77c-46b4-8528-43364c2351ef.jpeg",
+      "model_version_ids": [
+        250712,
+        2883731,
+        3509802
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 7965969,
+      "negative_prompt": "Score_6, score_5, score_4, easynegative, watermark, logo, text, extra eyes, blurry, low poly, bad quality, black and white, doppelganger, 2girls, 3girls, 4girls, missing toes, extra toes, multiple toes, underage, loli, child, chibi, kid, small, flat chest, female child, big head, head bigger than the body, short, short height, small breasts, no breasts, aged down, safe_neg",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620637+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "95dd4cef044d66fe79027574a0ef536ffcda05e04c03349dd0a981486ad1cf18",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672381 photography ai-image-prompts score_9, score_8, break, solo, safe_pos, sakioc, 1girl, black hair, long hair, hair bun, single hair bun, black eyes, yellow shirt, dark green sash, yellow pants, barefoot, big feet, (((aged up:1.7))), (((tall:1,2))), (((adult female, mature female:1.4))), big breasts, self portrait, smile, looking at viewer, outdoors, sunlight, shadows, evening lighting, natural lighting, forest, trees, grass, orange sky, sunset, sitting, full body civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672381",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2cc2f7ed-f77c-46b4-8528-43364c2351ef/original=true/2cc2f7ed-f77c-46b4-8528-43364c2351ef.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672360",
+      "title": "Civitai prompt 151672360",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Kling"
+      ],
+      "prompt": "High-quality anime-inspired fantasy illustration, masterpiece, 8k resolution, volcanic holiday surrealism, intense luminous orange-red rim backlighting, encased inside a giant, crystal-clear glass snow globe resting on a sleek, glossy obsidian pedestal that reflects the warm, molten festive world above.\nIn the center of this symmetrical, chaotic-motion snow globe composition is a breathtaking, majestic lion crafted entirely from heavy cooling lava and dark volcanic rock, solo, with a noble, gentle expression and glowing molten golden-orange eyes, looking at the viewer. The scene is revealed behind a grand, ornate holiday arch carved from dark, heavy volcanic rock with glowing lava cracks, draped in festive Christmas garlands, golden bells, and glowing ornaments. The lion's muscular body is sculpted from dark, solidified volcanic stone with intricate, glowing orange-red magma fissures and cooling rock edges etched across its form, radiating intense internal heat.\nIts magnificent, voluminous mane is a swirling cascade of smooth, flowing crimson lava streams, glowing ember fibers, and jagged cooling basalt spikes, crowned with a festive Santa hat made of dark cooling volcanic rock with a glowing molten trim and an ember pom-pom, alongside a Christmas wreath collar sculpted from obsidian holly leaves, golden jingle bells, and glowing red magma berries.\nPosed regally in a proud, dynamic stance upon a ceremonial floor covered in dark, cracked cooling lava and glowing ember haze, the lava lion wears a haute couture royal holiday cape crafted from cooling lava—sleek, interlocking dark solidified volcanic rock plates with pulsing orange-red magma cracks and glowing golden trim draped over its shoulders.\nArranged prominently in the foreground right around the lion's paws are piles of wrapped Christmas gift boxes with glowing lava ribbons and slightly singed gift wrap, alongside oversized Christmas stockings forged from cooling volcanic stone and glowing ember cuffs, overflowing with wrapped Christmas presents, toys, and molten candy canes. Leaning right against the front gift box next to its paw is a clear visual pun: a large holiday gift tag plaque with glowing molten text reading \"I LAVA YOU\" (and a playful \"ROAR-ING FIRE\" motif), next to a steaming mug of \"HOT COCOA\" filled with bubbling orange-red liquid lava.\nCrisp directional lighting, intense orange-red internal heat glow, and dynamic chiaroscuro shadows dominate the scene. Chaotic kinetic energy fills the glass sphere: swirling ribbons of glowing embers, floating ash flakes, and vibrant orange-red fire sparks are frozen mid-air, caught in the swirl of a freshly shaken snow globe. Majestic, sweeping wings extend from the lion's back, sculpted from dark, jagged cooling lava rock with glowing molten veins.\nSurrounding the lion inside the sphere is a cozy, richly decorated living room at night filled with Christmas accessories—glittering baubles, twinkling fairy lights, wreaths, and a towering decorated Christmas tree crowned with a blazing molten star. A giant candy cane twisted from dark cooling lava rock and glowing orange-red magma stripes, tied with a festive gift bow, rests beside the lion in the heart of this breathtaking, molten Christmas snow globe.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672360",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cd66e124-9eab-4215-997a-0b067843c264/original=true/cd66e124-9eab-4215-997a-0b067843c264.jpeg",
+      "model_version_ids": [
+        641266,
+        2555897,
+        3506190
+      ],
+      "width": 1248,
+      "height": 1824,
+      "seed": 906440075,
+      "negative_prompt": "elf ear, easynegative, badhandv4, (low quality, worst quality:1.4), poorly drawn hands, bad anatomy, monochrome, { long body }, bad anatomy , liquid body, malformed, mutated, anatomical nonsense ,bad proportions, uncoordinated body, unnatural body, disfigured, ugly, gross proportions ,mutation, disfigured, deformed, { mutation}, {poorlydrawn} , bad hand, mutated hand, bad fingers, mutated fingers, badhandv4 ,liquid tongue, long neck, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, bad hairs, poorly drawn hairs, fused hairs, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, bad mouth, fused mouth, poorly drawn mouth, bad tongue, big mouth, bad perspective, bad objects placement",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620703+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "61ee1a97f9d4ee9350a06c7195b80bc297069463071bda9cab8ba06a4de048b9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [
+        "Kling"
+      ],
+      "search_text": "civitai prompt 151672360 image ai-image-prompts high-quality anime-inspired fantasy illustration, masterpiece, 8k resolution, volcanic holiday surrealism, intense luminous orange-red rim backlighting, encased inside a giant, crystal-clear glass snow globe resting on a sleek, glossy obsidian pedestal that reflects the warm, molten festive world above. in the center of this symmetrical, chaotic-motion snow globe composition is a breathtaking, majestic lion crafted entirely from heavy cooling lava and dark volcanic rock, solo, with a noble, gentle expression and glowing molten golden-orange eyes, looking at the viewer. the scene is revealed behind a grand, ornate holiday arch carved from dark, heavy volcanic rock with glowing lava cracks, draped in festive christmas garlands, golden bells, and glowing ornaments. the lion's muscular body is sculpted from dark, solidified volcanic stone with intricate, glowing orange-red magma fissures and cooling rock edges etched across its form, radiating intense internal heat. its magnificent, voluminous mane is a swirling cascade of smooth, flowing crimson lava streams, glowing ember fibers, and jagged cooling basalt spikes, crowned with a festive santa hat made of dark cooling volcanic rock with a glowing molten trim and an ember pom-pom, alongside a christmas wreath collar sculpted from obsidian holly leaves, golden jingle bells, and glowing red magma berries. posed regally in a proud, dynamic stance upon a ceremonial floor covered in dark, cracked cooling lava and glowing ember haze, the lava lion wears a haute couture royal holiday cape crafted from cooling lava—sleek, interlocking dark solidified volcanic rock plates with pulsing orange-red magma cracks and glowing golden trim draped over its shoulders. arranged prominently in the foreground right around the lion's paws are piles of wrapped christmas gift boxes with glowing lava ribbons and slightly singed gift wrap, alongside oversized christmas stockings forged from cooling volcanic stone and glowing ember cuffs, overflowing with wrapped christmas presents, toys, and molten candy canes. leaning right against the front gift box next to its paw is a clear visual pun: a large holiday gift tag plaque with glowing molten text reading \"i lava you\" (and a playful \"roar-ing fire\" motif), next to a steaming mug of \"hot cocoa\" filled with bubbling orange-red liquid lava. crisp directional lighting, intense orange-red internal heat glow, and dynamic chiaroscuro shadows dominate the scene. chaotic kinetic energy fills the glass sphere: swirling ribbons of glowing embers, floating ash flakes, and vibrant orange-red fire sparks are frozen mid-air, caught in the swirl of a freshly shaken snow globe. majestic, sweeping wings extend from the lion's back, sculpted from dark, jagged cooling lava rock with glowing molten veins. surrounding the lion inside the sphere is a cozy, richly decorated living room at night filled with christmas accessories—glittering baubles, twinkling fairy lights, wreaths, and a towering decorated christmas tree crowned with a blazing molten star. a giant candy cane twisted from dark cooling lava rock and glowing orange-red magma stripes, tied with a festive gift bow, rests beside the lion in the heart of this breathtaking, molten christmas snow globe. civitai ai-image imported api kling kling",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672360",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cd66e124-9eab-4215-997a-0b067843c264/original=true/cd66e124-9eab-4215-997a-0b067843c264.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672332",
+      "title": "Civitai prompt 151672332",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "derailed, creepy lighting,\nFrom front, dynamic, close up, Abandon warehouse, sparse lighting, female is walking with a serious expression on her face, upper body, \n1girl, solo, thick thighs, wide hips, huge chest,\nIron helmet, iron mouth mask, iron shoulder plates, tactical vest, chest plate, hip pockets, black bodysuit, heavy armor, hip armor, belt, helmet covers face, no eyes, wrist armor, hip armor, thigh armor, narrow waist, \nDrifters Anime Style, @screencap_(anime), screenshot from anime TV series, <lora:GITS 1995 Anima V1:1.0>, gits1995",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672332",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e905eba0-f074-42f0-b5b8-fe6af9332cc0/original=true/e905eba0-f074-42f0-b5b8-fe6af9332cc0.jpeg",
+      "model_version_ids": [
+        2962898,
+        2983680,
+        3116869
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 2091731764,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, text, hatching,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620716+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "500e56a24f49660ddb49b29d679c6ac2d114b7ae3d38670dfeaaa01569b982aa",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672332 image ai-image-prompts derailed, creepy lighting, from front, dynamic, close up, abandon warehouse, sparse lighting, female is walking with a serious expression on her face, upper body, 1girl, solo, thick thighs, wide hips, huge chest, iron helmet, iron mouth mask, iron shoulder plates, tactical vest, chest plate, hip pockets, black bodysuit, heavy armor, hip armor, belt, helmet covers face, no eyes, wrist armor, hip armor, thigh armor, narrow waist, drifters anime style, @screencap_(anime), screenshot from anime tv series, <lora:gits 1995 anima v1:1.0>, gits1995 civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672332",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e905eba0-f074-42f0-b5b8-fe6af9332cc0/original=true/e905eba0-f074-42f0-b5b8-fe6af9332cc0.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672207",
+      "title": "Civitai prompt 151672207",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, score_7, safe, laevatain \\(arknights\\), 1girl, solo, photorealistic, all-black outfit, plain black oversized knit sweater, black choker, plain black pleated skirt, cowboy shot, seated, front view, dual-tone cinematic lighting, warm indoor lamp glow vs cool rain-streaked dusk window, soft bokeh, moody atmosphere, detailed iris, realistic fabric texture, looking at viewer. A warm amber light illuminates one side of her face while cool blue twilight spills from the window across her black knit sweater, black skirt, and sleek black choker. She leans forward slightly with a calm, observant expression. <lora:laevatain_anima_v1:0.9>",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672207",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47196e45-f04a-47d6-8bf5-29525252a13f/original=true/47196e45-f04a-47d6-8bf5-29525252a13f.jpeg",
+      "model": "anima-base-v1.0",
+      "model_version_ids": [
+        2945208,
+        3509775
+      ],
+      "width": 1344,
+      "height": 1728,
+      "seed": 757,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, watermark, text, signature, logo, blurry, jpeg artifacts, chromatic aberration, nsfw, nude, nipples, bad hands, armor, dress, black dress, sleeveless dress, detached collar, white collar, detached sleeves, elbow gloves, colored petticoat, pants, trousers, jeans",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620730+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "44f3746213dc75e0b3192925a2b37e0a3eaffab0ddd8d48d52c90336fac34628",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672207 fashion ai-image-prompts masterpiece, best quality, score_7, safe, laevatain \\(arknights\\), 1girl, solo, photorealistic, all-black outfit, plain black oversized knit sweater, black choker, plain black pleated skirt, cowboy shot, seated, front view, dual-tone cinematic lighting, warm indoor lamp glow vs cool rain-streaked dusk window, soft bokeh, moody atmosphere, detailed iris, realistic fabric texture, looking at viewer. a warm amber light illuminates one side of her face while cool blue twilight spills from the window across her black knit sweater, black skirt, and sleek black choker. she leans forward slightly with a calm, observant expression. <lora:laevatain_anima_v1:0.9> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672207",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47196e45-f04a-47d6-8bf5-29525252a13f/original=true/47196e45-f04a-47d6-8bf5-29525252a13f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672205",
+      "title": "Civitai prompt 151672205",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, score_7, safe, laevatain \\(arknights\\), laevatain default outfit, 1girl, solo, photorealistic, full body, front view, cool moonlight, obsidian reflective floor, water reflections, deep blue atmospheric haze, sharp focus, cinematic lighting, wide angle lens, high contrast, looking at viewer. Silver lunar light glints off the polished dark ground and her attire. She maintains a steady, piercing gaze while standing centered in the frame. <lora:laevatain_anima_v1:0.9>",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672205",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9937da67-6a8a-4bc9-99b8-f2648cb8d48f/original=true/9937da67-6a8a-4bc9-99b8-f2648cb8d48f.jpeg",
+      "model": "anima-base-v1.0",
+      "model_version_ids": [
+        2945208,
+        3509775
+      ],
+      "width": 1344,
+      "height": 1728,
+      "seed": 252,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, watermark, text, signature, logo, blurry, jpeg artifacts, chromatic aberration, nsfw, nude, nipples, bad hands",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620741+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6c0a439a67239a9fa54708f8ebe5a08ce5bb7cc746f155f170a199ba8591377c",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672205 fashion ai-image-prompts masterpiece, best quality, score_7, safe, laevatain \\(arknights\\), laevatain default outfit, 1girl, solo, photorealistic, full body, front view, cool moonlight, obsidian reflective floor, water reflections, deep blue atmospheric haze, sharp focus, cinematic lighting, wide angle lens, high contrast, looking at viewer. silver lunar light glints off the polished dark ground and her attire. she maintains a steady, piercing gaze while standing centered in the frame. <lora:laevatain_anima_v1:0.9> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672205",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9937da67-6a8a-4bc9-99b8-f2648cb8d48f/original=true/9937da67-6a8a-4bc9-99b8-f2648cb8d48f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672204",
+      "title": "Civitai prompt 151672204",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, score_7, safe, laevatain \\(arknights\\), laevatain default outfit, 1girl, solo, photorealistic, cowboy shot, 3/4 view, dappled golden-hour sunbeams, ancient stone temple courtyard, specular rim highlights, shallow depth of field, cinematic photography, 8k uhd, highly detailed skin texture, looking at viewer. Golden light filters through carved pillars to create dancing shadows across her face. She stands with a poised, commanding presence facing the camera. <lora:laevatain_anima_v1:0.9>",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672204",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/08fb7da9-fab8-4c63-a016-5b4edad042ce/original=true/08fb7da9-fab8-4c63-a016-5b4edad042ce.jpeg",
+      "model": "anima-base-v1.0",
+      "model_version_ids": [
+        2945208,
+        3509775
+      ],
+      "width": 1344,
+      "height": 1728,
+      "seed": 151,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, watermark, text, signature, logo, blurry, jpeg artifacts, chromatic aberration, nsfw, nude, nipples, bad hands",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620753+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "257d5bd8c44052a375bedd8c6c20eb7fb9d692d16f623a3ce491b6371b61bf5d",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672204 fashion ai-image-prompts masterpiece, best quality, score_7, safe, laevatain \\(arknights\\), laevatain default outfit, 1girl, solo, photorealistic, cowboy shot, 3/4 view, dappled golden-hour sunbeams, ancient stone temple courtyard, specular rim highlights, shallow depth of field, cinematic photography, 8k uhd, highly detailed skin texture, looking at viewer. golden light filters through carved pillars to create dancing shadows across her face. she stands with a poised, commanding presence facing the camera. <lora:laevatain_anima_v1:0.9> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672204",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/08fb7da9-fab8-4c63-a016-5b4edad042ce/original=true/08fb7da9-fab8-4c63-a016-5b4edad042ce.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672309",
+      "title": "Civitai prompt 151672309",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A 9:16 vertical slanted-step cover photographed a half-step closer uphill along a real sunlit Geneva stone funicular platform, with iron rail pickets at left and terraced vineyards shimmering above blue water. Seated sideways on a stone ledge with long legs crossed is a lean seventy-something illustrated anime gentleman with silver-white swept-back hair, a neat white goatee, and sculpted hollow cheeks. He wears an unbuttoned deep-navy double-breasted linen blazer over a sunflower-yellow silk cravat and white shirt, deep-navy pleated trousers, and leather brogues. Tipping his blue-tinted tortoise sunglasses down his nose to lock sharp pale eyes on the lens with an arched brow, he clicks his sunflower-yellow lacquered scabbard collar shut across his knees, sparking a crisp ring of golden motes. Alpine wind lifts a silver lock and a sweat bead glints at his temple as picket shadows cross his cravat behind the real iron rail.\nAcross the upper sixth, lay a torn sunflower-yellow topographic chart band bearing “FULLER” in crisp deep-navy capitals. At lower left, bridge a translucent dark-cyan microfiche negative across both the chart border and his drawn trouser cuff, clamped with black rubberized tape. The sole readable title is “FULLER”.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672309",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/261f4382-ddb8-43ff-8c8b-2ab922033aa6/original=true/261f4382-ddb8-43ff-8c8b-2ab922033aa6.jpeg",
+      "model_version_ids": [
+        3411639,
+        3477980
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 484445453,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620783+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ca4c5cc5169869699e640b95642879e18a2713a8927fcec33d0ae23b49bed282",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672309 image ai-image-prompts a 9:16 vertical slanted-step cover photographed a half-step closer uphill along a real sunlit geneva stone funicular platform, with iron rail pickets at left and terraced vineyards shimmering above blue water. seated sideways on a stone ledge with long legs crossed is a lean seventy-something illustrated anime gentleman with silver-white swept-back hair, a neat white goatee, and sculpted hollow cheeks. he wears an unbuttoned deep-navy double-breasted linen blazer over a sunflower-yellow silk cravat and white shirt, deep-navy pleated trousers, and leather brogues. tipping his blue-tinted tortoise sunglasses down his nose to lock sharp pale eyes on the lens with an arched brow, he clicks his sunflower-yellow lacquered scabbard collar shut across his knees, sparking a crisp ring of golden motes. alpine wind lifts a silver lock and a sweat bead glints at his temple as picket shadows cross his cravat behind the real iron rail. across the upper sixth, lay a torn sunflower-yellow topographic chart band bearing “fuller” in crisp deep-navy capitals. at lower left, bridge a translucent dark-cyan microfiche negative across both the chart border and his drawn trouser cuff, clamped with black rubberized tape. the sole readable title is “fuller”. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672309",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/261f4382-ddb8-43ff-8c8b-2ab922033aa6/original=true/261f4382-ddb8-43ff-8c8b-2ab922033aa6.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151670905",
+      "title": "Civitai prompt 151670905",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, 1girl, solo, kuro, evening gown, (@sciamano240:0.7), (@ask \\(askzy\\):0.55), (@nixeu:0.4), upper body, close-up, grey hair, very long hair, multicolored hair, streaked hair, pink streaks, ponytail, hair ornament, blue hair ornament, cross earrings, heterochromia, pink eyes, blue eyes, star-shaped pupils, half-lidded eyes, alluring smirk, bare shoulders, bare arms, sleeveless black dress, high collar, black gloves. Leaning subtly forward over an emerald felt VIP poker table beneath a low warm brass banker lamp, she slides a tall stack of gilded casino chips toward the viewer with a light push of her fingertips while resting her other forearm calmly along the padded leather rail, holding the lens in a dangerous, captivating gaze amidst moody velvet bokeh. <lora:Kuro_AN_v1_r001:0.8>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151670905",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/96753ccf-8e61-48ad-909d-48eb9336e295/original=true/96753ccf-8e61-48ad-909d-48eb9336e295.jpeg",
+      "model": "anima_turboV11",
+      "model_version_ids": [
+        3263843,
+        3509754
+      ],
+      "width": 1872,
+      "height": 1248,
+      "seed": 8876521522053,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration, holding rifle",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620798+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "19a9ad263c143e4c5cd1aa4ff2b9e601f8c54b9cb54f05309c60b1be78ecc9d0",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151670905 image ai-image-prompts masterpiece, best quality, 1girl, solo, kuro, evening gown, (@sciamano240:0.7), (@ask \\(askzy\\):0.55), (@nixeu:0.4), upper body, close-up, grey hair, very long hair, multicolored hair, streaked hair, pink streaks, ponytail, hair ornament, blue hair ornament, cross earrings, heterochromia, pink eyes, blue eyes, star-shaped pupils, half-lidded eyes, alluring smirk, bare shoulders, bare arms, sleeveless black dress, high collar, black gloves. leaning subtly forward over an emerald felt vip poker table beneath a low warm brass banker lamp, she slides a tall stack of gilded casino chips toward the viewer with a light push of her fingertips while resting her other forearm calmly along the padded leather rail, holding the lens in a dangerous, captivating gaze amidst moody velvet bokeh. <lora:kuro_an_v1_r001:0.8> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151670905",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/96753ccf-8e61-48ad-909d-48eb9336e295/original=true/96753ccf-8e61-48ad-909d-48eb9336e295.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151669770",
+      "title": "Civitai prompt 151669770",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Kling"
+      ],
+      "prompt": "(@rurudo:0.9), (@fuzichoco:0.8), (@shirabi:0.7), masterpiece, best quality, newest, score_7, 1girl, solo, kuro, evening gown, close-up, face focus, head tilt, looking at viewer, soft captivating smile, grey hair, very long hair, multicolored hair, streaked hair, pink streaks, heterochromia, pink eyes, blue eyes, star-shaped pupils, ponytail, horn ornament, hair ornament, cross earrings, blue jacket, off-shoulder jacket, frills, bare shoulders, sleeveless turtleneck, sparkling crystal drops, warm baroque sconce light, exquisite lineart, shallow depth of field, 2d, anime illustration. Framed beside softly defocused hanging crystal chandelier prisms at the upper-right margin, she tilts her chin delicately toward the viewer with luminous elegance. Even warm salon lighting draws crystalline star-shaped catchlights equally across both eyes while rich amber theater bokeh softens the dark background. <lora:Kuro_AN_v1_r001:0.8>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151669770",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/62ae999e-95e0-40ff-ae15-818d03906108/original=true/62ae999e-95e0-40ff-ae15-818d03906108.jpeg",
+      "model": "anima_aestheticV11",
+      "model_version_ids": [
+        3126581,
+        3509754
+      ],
+      "width": 1248,
+      "height": 1824,
+      "seed": 6440414151374726000,
+      "negative_prompt": "worst quality, low quality, lowres, score_1, score_2, score_3, blurry, jpeg artifacts, bad anatomy, watermark, artist name, censored",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620813+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5f407ac4bf84087710bbadcec634a4ce5079cc91ca965e7df82e721901a0255a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [
+        "Kling"
+      ],
+      "search_text": "civitai prompt 151669770 image ai-image-prompts (@rurudo:0.9), (@fuzichoco:0.8), (@shirabi:0.7), masterpiece, best quality, newest, score_7, 1girl, solo, kuro, evening gown, close-up, face focus, head tilt, looking at viewer, soft captivating smile, grey hair, very long hair, multicolored hair, streaked hair, pink streaks, heterochromia, pink eyes, blue eyes, star-shaped pupils, ponytail, horn ornament, hair ornament, cross earrings, blue jacket, off-shoulder jacket, frills, bare shoulders, sleeveless turtleneck, sparkling crystal drops, warm baroque sconce light, exquisite lineart, shallow depth of field, 2d, anime illustration. framed beside softly defocused hanging crystal chandelier prisms at the upper-right margin, she tilts her chin delicately toward the viewer with luminous elegance. even warm salon lighting draws crystalline star-shaped catchlights equally across both eyes while rich amber theater bokeh softens the dark background. <lora:kuro_an_v1_r001:0.8> civitai ai-image imported api kling kling",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151669770",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/62ae999e-95e0-40ff-ae15-818d03906108/original=true/62ae999e-95e0-40ff-ae15-818d03906108.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672305",
+      "title": "Civitai prompt 151672305",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "The image shows a tall, vertical, cinematic view down a narrow stepped pathway inside a hand-built stone-and-wood structure, photographed from a low, centered perspective that leads the eye toward a luminous arched doorway in the distance. The entire scene is dominated by warm golden sunlight streaming from the top center, creating a strong backlit glow, hazy atmospheric diffusion, and long soft shadows across the steps. At the far end, a symmetrical gateway made of twisted chenille pipe-cleaner stands at the vanishing point; it has a large rounded arch with layered concentric bands in weathered brown wire, weathered sand and ochre fibre sunlit faces, and weathered brown wire roof-tile rows along the lintels and timber beams, with deep desaturated cyan-grey shade pools under the eaves. Beneath the arch, a small rectangular opening glows cyan, matching the glowing cyan coil held by the small figure in the foreground. The gateway is built from rough, fibrous material with a weathered texture, and its roof-tile rows appear twisted or braided rather than smooth stone.\n\nThe surrounding architecture extends vertically along both sides of the stairway. On the left and right, blocky wall segments, stacked posts, and rectangular masonry-like formations are made from the same twisted chenille pipe-cleaner material as the gateway. Their surfaces have warm sand and ochre fibre sunlit faces, weathered brown wire coiled rows along lintels and timber beams, and deep desaturated cyan-grey shade pools under eaves. The walls are irregular, tactile, and rough, with visible seams, knots, looped strands, and small openings between blocks. Thin twisted wire ropes or bundled cords run along the lower walls and vertical posts, especially along the left edge and the right foreground wall. The materials look hand-knotted, fibrous, and dry, catching the sunlight so the craft fuzz reads as dusty haze and rising incense smoke.\n\nThe central staircase runs from the bottom foreground toward the glowing arch, occupying most of the vertical middle of the image. Each step is broad, shallow, and unevenly edged, with layered strips of twisted chenille pipe-cleaner forming raised ridges, curled rope-like borders, looped knots, and granular debris. The steps are lit from behind, producing warm highlights on their edges and darker shadowed recesses between the treads. The perspective is strongly symmetrical, with the stairs narrowing toward the distant doorway and the walls leaning inward visually because of the close framing.\n\nIn the lower center foreground stands a small faceless knotted wire figure made from the same twisted chenille pipe-cleaner material. It is approximately one-third the height of the visible step area and is positioned directly on the staircase, facing away from the viewer toward the bright arch. The figure has a rounded head shaped as an open lopsided knot that never quite closed, a narrow body, long thin arms, and a robe of loose dangling wire with hanging strands resembling a loose cloak or tattered skirt. Its material is rough, brown, fibrous, and hand-woven. The figure’s posture is upright and ritual-like: one arm is bent outward, holding a single coiled strand of bright glowing cyan wire near the lower middle of its body. The coil is circular and vertically looped, glowing cyan as if lit from within like a tiny lantern, contrasting strongly with the warm gold and brown surroundings. The figure’s head has no visible facial features from behind, only a soft, knotted silhouette.\n\nThe background is filled with golden dust or smoke, especially around the upper center and near the archway, where the sun is strongest. The lighting is dramatic and volumetric, with beams entering from above and behind the gateway, outlining the rough fiber textures and creating a reverent, ancient atmosphere. The composition uses a centered vanishing point, deep shadows, warm ochre-brown color grading, and a single cool cyan accent from the glowing coil and arch opening. The overall effect is a surreal handcrafted miniature environment that appears both monumental and intimate, as if the small figure is standing before a hand-knotted stone gateway while handling a glowing object of great importance. The shot has the visual character of a high-detail macro studio photograph with shallow depth of field, strong backlighting, dust in the air, and tactile emphasis on fiber, rope, wood, and rough masonry textures.",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672305",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3a91dd3d-35d6-4040-9081-753539bccab2/original=true/3a91dd3d-35d6-4040-9081-753539bccab2.jpeg",
+      "model_version_ids": [],
+      "width": 1344,
+      "height": 2016,
+      "seed": 1231662272,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620901+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2c68ed4fcdb032c4ddb7dad5197784fe4ade62362a753be0e58bc13be2d45a3f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672305 architecture ai-image-prompts the image shows a tall, vertical, cinematic view down a narrow stepped pathway inside a hand-built stone-and-wood structure, photographed from a low, centered perspective that leads the eye toward a luminous arched doorway in the distance. the entire scene is dominated by warm golden sunlight streaming from the top center, creating a strong backlit glow, hazy atmospheric diffusion, and long soft shadows across the steps. at the far end, a symmetrical gateway made of twisted chenille pipe-cleaner stands at the vanishing point; it has a large rounded arch with layered concentric bands in weathered brown wire, weathered sand and ochre fibre sunlit faces, and weathered brown wire roof-tile rows along the lintels and timber beams, with deep desaturated cyan-grey shade pools under the eaves. beneath the arch, a small rectangular opening glows cyan, matching the glowing cyan coil held by the small figure in the foreground. the gateway is built from rough, fibrous material with a weathered texture, and its roof-tile rows appear twisted or braided rather than smooth stone. the surrounding architecture extends vertically along both sides of the stairway. on the left and right, blocky wall segments, stacked posts, and rectangular masonry-like formations are made from the same twisted chenille pipe-cleaner material as the gateway. their surfaces have warm sand and ochre fibre sunlit faces, weathered brown wire coiled rows along lintels and timber beams, and deep desaturated cyan-grey shade pools under eaves. the walls are irregular, tactile, and rough, with visible seams, knots, looped strands, and small openings between blocks. thin twisted wire ropes or bundled cords run along the lower walls and vertical posts, especially along the left edge and the right foreground wall. the materials look hand-knotted, fibrous, and dry, catching the sunlight so the craft fuzz reads as dusty haze and rising incense smoke. the central staircase runs from the bottom foreground toward the glowing arch, occupying most of the vertical middle of the image. each step is broad, shallow, and unevenly edged, with layered strips of twisted chenille pipe-cleaner forming raised ridges, curled rope-like borders, looped knots, and granular debris. the steps are lit from behind, producing warm highlights on their edges and darker shadowed recesses between the treads. the perspective is strongly symmetrical, with the stairs narrowing toward the distant doorway and the walls leaning inward visually because of the close framing. in the lower center foreground stands a small faceless knotted wire figure made from the same twisted chenille pipe-cleaner material. it is approximately one-third the height of the visible step area and is positioned directly on the staircase, facing away from the viewer toward the bright arch. the figure has a rounded head shaped as an open lopsided knot that never quite closed, a narrow body, long thin arms, and a robe of loose dangling wire with hanging strands resembling a loose cloak or tattered skirt. its material is rough, brown, fibrous, and hand-woven. the figure’s posture is upright and ritual-like: one arm is bent outward, holding a single coiled strand of bright glowing cyan wire near the lower middle of its body. the coil is circular and vertically looped, glowing cyan as if lit from within like a tiny lantern, contrasting strongly with the warm gold and brown surroundings. the figure’s head has no visible facial features from behind, only a soft, knotted silhouette. the background is filled with golden dust or smoke, especially around the upper center and near the archway, where the sun is strongest. the lighting is dramatic and volumetric, with beams entering from above and behind the gateway, outlining the rough fiber textures and creating a reverent, ancient atmosphere. the composition uses a centered vanishing point, deep shadows, warm ochre-brown color grading, and a single cool cyan accent from the glowing coil and arch opening. the overall effect is a surreal handcrafted miniature environment that appears both monumental and intimate, as if the small figure is standing before a hand-knotted stone gateway while handling a glowing object of great importance. the shot has the visual character of a high-detail macro studio photograph with shallow depth of field, strong backlighting, dust in the air, and tactile emphasis on fiber, rope, wood, and rough masonry textures. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672305",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3a91dd3d-35d6-4040-9081-753539bccab2/original=true/3a91dd3d-35d6-4040-9081-753539bccab2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672303",
+      "title": "Civitai prompt 151672303",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Bradhamel art style. A dimly lit room with a textured concrete wall, illuminated by a single hanging pendant lamp casting a warm red glow. Six black-and-white photographs, each clipped to a horizontal wire with wooden clothespins, hang in a staggered arrangement against the wall. The photos depict various natural landscapes including seas, mountains, and rocky coastlines. The lighting creates strong shadows and contrasts, emphasizing the gritty texture of the wall and the vintage aesthetic of the photographs. The composition is vertically oriented, with the photographs distributed unevenly to create visual rhythm and depth.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672303",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/214f6d15-a3b0-4378-bf1b-8dc1105f7201/original=true/214f6d15-a3b0-4378-bf1b-8dc1105f7201.jpeg",
+      "model": "minimax_h3_image_pruned_int8_convrot",
+      "model_version_ids": [
+        3463368
+      ],
+      "width": 1760,
+      "height": 2368,
+      "seed": 0,
+      "negative_prompt": "unknown",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620915+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "126eaefdd8f112d60b89473aa28053314f88dd24e7d3979b8a7fe59c50a366b5",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672303 photography ai-image-prompts bradhamel art style. a dimly lit room with a textured concrete wall, illuminated by a single hanging pendant lamp casting a warm red glow. six black-and-white photographs, each clipped to a horizontal wire with wooden clothespins, hang in a staggered arrangement against the wall. the photos depict various natural landscapes including seas, mountains, and rocky coastlines. the lighting creates strong shadows and contrasts, emphasizing the gritty texture of the wall and the vintage aesthetic of the photographs. the composition is vertically oriented, with the photographs distributed unevenly to create visual rhythm and depth. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672303",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/214f6d15-a3b0-4378-bf1b-8dc1105f7201/original=true/214f6d15-a3b0-4378-bf1b-8dc1105f7201.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672289",
+      "title": "Civitai prompt 151672289",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A 9:16 vertical low-angle cover photographed a half-step closer inside a real sunlit Seoul Gate-quarantine blast bay framed by hydraulic pistons and a hanging steel chain at right. Morning sun cuts sharp shadows across concrete joints. Braced casually against an upright olive-drab mana-steel pavise shield is a stocky early-fifties anime woman with warm tan skin, rosy cheeks, a white nose plaster, laughing crow's-feet, and black hair in a brass-pinned braided bun. She wears an olive-drab quilted vest over a rolled-sleeve acid-lime waffle shirt, wide ripstop trousers, and fingerless leather gloves. Turning to lock amused eyes on the lens with a cheeky grin, she tosses a tangerine slice upward while elbowing the shield latch so acid-lime shock vents flare open in a crisp dust ring. A sweat bead glints at her temple while real chain shadows stripe her vest and her boot overlaps the foreground chain.\nRun a vertical 35mm monochrome contact sheet down the right margin, stamped with “BULWARK” in bold acid-lime capitals. Fold a translucent vellum tracing sheet across the contact strip and her drawn trouser leg, fastening two corners with copper foil tape. The only readable word is “BULWARK”.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672289",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ce225cdc-0b94-4b8a-9f0f-639a75c2a7ec/original=true/ce225cdc-0b94-4b8a-9f0f-639a75c2a7ec.jpeg",
+      "model_version_ids": [
+        3411639,
+        3477980
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1983281388,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620945+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5a7b7c5e991d21601fd4333437e363d298ee25424564b886bc607cd35bf5b6d7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672289 image ai-image-prompts a 9:16 vertical low-angle cover photographed a half-step closer inside a real sunlit seoul gate-quarantine blast bay framed by hydraulic pistons and a hanging steel chain at right. morning sun cuts sharp shadows across concrete joints. braced casually against an upright olive-drab mana-steel pavise shield is a stocky early-fifties anime woman with warm tan skin, rosy cheeks, a white nose plaster, laughing crow's-feet, and black hair in a brass-pinned braided bun. she wears an olive-drab quilted vest over a rolled-sleeve acid-lime waffle shirt, wide ripstop trousers, and fingerless leather gloves. turning to lock amused eyes on the lens with a cheeky grin, she tosses a tangerine slice upward while elbowing the shield latch so acid-lime shock vents flare open in a crisp dust ring. a sweat bead glints at her temple while real chain shadows stripe her vest and her boot overlaps the foreground chain. run a vertical 35mm monochrome contact sheet down the right margin, stamped with “bulwark” in bold acid-lime capitals. fold a translucent vellum tracing sheet across the contact strip and her drawn trouser leg, fastening two corners with copper foil tape. the only readable word is “bulwark”. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672289",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ce225cdc-0b94-4b8a-9f0f-639a75c2a7ec/original=true/ce225cdc-0b94-4b8a-9f0f-639a75c2a7ec.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672287",
+      "title": "Civitai prompt 151672287",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A 9:16 vertical side-profile low-angle cover photographed inside a real sunlit Seoul Gate-quarantine blast bay framed by hydraulic pistons and a hanging steel chain at right. Harsh morning sun cuts sharp diagonal shadows across concrete expansion joints. Leaning her broad back casually against a massive olive-drab mana-steel pavise shield wedged upright into the floor is a stocky early-fifties anime woman with warm tan skin, rosy cheeks, a white nose plaster, laughing crow's-feet, and black hair in a braided bun pinned with brass. She wears an olive-drab quilted field vest over a rolled-sleeve acid-lime waffle shirt, wide olive-drab ripstop trousers, and fingerless leather gloves. Peeling a fresh tangerine, she lets crisp acid-lime hexagonal shock vents hum along the shield's beveled rim. Her drawn boot overlaps the real foreground steel chain while chain shadows cross her vest.\nRun a vertical 35mm monochrome contact sheet down the right margin, stamped at top with “BULWARK” in bold acid-lime capitals. Fold a translucent vellum tracing sheet across both the contact strip and her drawn trouser leg, fastening two corners with burnished copper foil tape. The only readable word is “BULWARK”.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672287",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c3b0feea-48f6-4f16-81f7-8d28f94ac60a/original=true/c3b0feea-48f6-4f16-81f7-8d28f94ac60a.jpeg",
+      "model_version_ids": [
+        3411639,
+        3477980
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1760964268,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.620989+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ebf733727586cce66d18fee6010075f75e1bb4e4ea9103850bcf3d4d8d6d84c8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672287 image ai-image-prompts a 9:16 vertical side-profile low-angle cover photographed inside a real sunlit seoul gate-quarantine blast bay framed by hydraulic pistons and a hanging steel chain at right. harsh morning sun cuts sharp diagonal shadows across concrete expansion joints. leaning her broad back casually against a massive olive-drab mana-steel pavise shield wedged upright into the floor is a stocky early-fifties anime woman with warm tan skin, rosy cheeks, a white nose plaster, laughing crow's-feet, and black hair in a braided bun pinned with brass. she wears an olive-drab quilted field vest over a rolled-sleeve acid-lime waffle shirt, wide olive-drab ripstop trousers, and fingerless leather gloves. peeling a fresh tangerine, she lets crisp acid-lime hexagonal shock vents hum along the shield's beveled rim. her drawn boot overlaps the real foreground steel chain while chain shadows cross her vest. run a vertical 35mm monochrome contact sheet down the right margin, stamped at top with “bulwark” in bold acid-lime capitals. fold a translucent vellum tracing sheet across both the contact strip and her drawn trouser leg, fastening two corners with burnished copper foil tape. the only readable word is “bulwark”. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672287",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c3b0feea-48f6-4f16-81f7-8d28f94ac60a/original=true/c3b0feea-48f6-4f16-81f7-8d28f94ac60a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672050",
+      "title": "Civitai prompt 151672050",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A hand-painted fantasy illustration of a spirit stag standing alone on a mossy knoll in a sunlit spring forest — visible oil-brush strokes, soft blended edges, no linework. The stag is in full profile facing left, head lifted in calm watch, slender legs planted, tawny rose-brown coat shading into a pale cream ruff down its throat and chest, dark eyes, pointed ears, delicate hooves. Its antlers spread wide and then bloom: each branch swells into a dense canopy of cherry blossoms, blush-pink clusters with white highlights forming a living tree crown that fills the upper frame, small buds budding along the tines. It stands on a low mound of fresh green grass dotted with tiny blue wildflowers. In the left foreground a twisted moss-covered branch pushes through the turf and sprouts clusters of pink blossom, with a slender young tree of light spring foliage behind it; on the right, dense dark evergreen conifers close the frame in deep shadow. The distance dissolves into pale hazy forest, layered greens fading into bright mist where a soft shaft of warm light breaks through the canopy from upper left, rim-lighting the stag's back and antlers. Cherry petals drift across the whole scene catching the light, a few small white birds glide between branches, and detached blossom sprigs hover weightlessly in the air beside the stag. Palette of sage and mint green, rose and blush pink, warm tan and cream with a gold-tinged highlight; gentle atmospheric perspective, glowing backlight, wide cinematic landscape composition, tranquil sacred-grove mood.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672050",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ab09bf4a-8073-4cb6-9b72-919c0f59c295/original=true/ab09bf4a-8073-4cb6-9b72-919c0f59c295.jpeg",
+      "model_version_ids": [],
+      "width": 2368,
+      "height": 1328,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621025+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "42bb2c0b49680722ebb6264c335e2929537327ff00241b00c2705117b4994bb1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672050 photography ai-image-prompts a hand-painted fantasy illustration of a spirit stag standing alone on a mossy knoll in a sunlit spring forest — visible oil-brush strokes, soft blended edges, no linework. the stag is in full profile facing left, head lifted in calm watch, slender legs planted, tawny rose-brown coat shading into a pale cream ruff down its throat and chest, dark eyes, pointed ears, delicate hooves. its antlers spread wide and then bloom: each branch swells into a dense canopy of cherry blossoms, blush-pink clusters with white highlights forming a living tree crown that fills the upper frame, small buds budding along the tines. it stands on a low mound of fresh green grass dotted with tiny blue wildflowers. in the left foreground a twisted moss-covered branch pushes through the turf and sprouts clusters of pink blossom, with a slender young tree of light spring foliage behind it; on the right, dense dark evergreen conifers close the frame in deep shadow. the distance dissolves into pale hazy forest, layered greens fading into bright mist where a soft shaft of warm light breaks through the canopy from upper left, rim-lighting the stag's back and antlers. cherry petals drift across the whole scene catching the light, a few small white birds glide between branches, and detached blossom sprigs hover weightlessly in the air beside the stag. palette of sage and mint green, rose and blush pink, warm tan and cream with a gold-tinged highlight; gentle atmospheric perspective, glowing backlight, wide cinematic landscape composition, tranquil sacred-grove mood. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672050",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ab09bf4a-8073-4cb6-9b72-919c0f59c295/original=true/ab09bf4a-8073-4cb6-9b72-919c0f59c295.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151589577",
+      "title": "Civitai prompt 151589577",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An outdoor, full-length medium shot features a 19yo woman standing outdoors in bright daylight. The woman has long, straight dark hair with center-parted layers framing her face. He wears an oversized t-shirt. Her head is turned slightly to the right, showing her profile, and her arms are bent at the elbows with her hands held near her waist and hips. The lighting is soft and ambient, casting a gentle glow on her skin, while the background reveals a dimly lit outdoor setting with a turquoise-tinted pool or water feature casting light reflections. The photographic style emulates an analog film capture, showing soft film grain, natural ambient indoor lighting, and gentle shadows casting across her torso and legs.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151589577",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cfd91676-37f5-490a-8543-bde8777b4ce5/original=true/cfd91676-37f5-490a-8543-bde8777b4ce5.jpeg",
+      "model": "Dark Beast 6X REF2i",
+      "model_version_ids": [
+        3423456
+      ],
+      "width": 864,
+      "height": 1536,
+      "seed": 910441395,
+      "negative_prompt": "No need",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621041+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "375919953e37185c81a8763d59c062a87768cc837fe56bcf71c4bac845850d3a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151589577 image ai-image-prompts an outdoor, full-length medium shot features a 19yo woman standing outdoors in bright daylight. the woman has long, straight dark hair with center-parted layers framing her face. he wears an oversized t-shirt. her head is turned slightly to the right, showing her profile, and her arms are bent at the elbows with her hands held near her waist and hips. the lighting is soft and ambient, casting a gentle glow on her skin, while the background reveals a dimly lit outdoor setting with a turquoise-tinted pool or water feature casting light reflections. the photographic style emulates an analog film capture, showing soft film grain, natural ambient indoor lighting, and gentle shadows casting across her torso and legs. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151589577",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cfd91676-37f5-490a-8543-bde8777b4ce5/original=true/cfd91676-37f5-490a-8543-bde8777b4ce5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672182",
+      "title": "Civitai prompt 151672182",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Wan"
+      ],
+      "prompt": "A painterly digital illustration in the style of GWENT: The Witcher Card Game card art (the aesthetic of a beggarly genre portrait: dense painterly brushstrokes, grotesque realistic anatomy, warm midday light). Vertical format, a full-length figure of a seated beggar, shot from a slightly elevated point, at the viewer's eye level.\nCentral image: a ragged legless beggar-cripple sitting on a wooden platform of planks and wood chips. His face is a living grotesque in the spirit of the old masters: a long emaciated face with a huge crimson potato nose, deep wrinkles, and an unhealthy otherworldly flush; a sparse graying wedge-shaped beard and equally sparse mustache; a wandering gaze with different directions — one eye looks at the viewer, the second eye is turned up and to the side and is whitish — a blind eye; sparse yellow teeth in a crooked ingratiating smile, with two teeth missing. The skin is red, weathered, with acne-like rash and dirt. Thick dark curly hair with gray is caught by a striped band across his forehead.\nCostume: a dirty white shirt-tunic of coarse linen, splattered with stains, with rolled-down sleeves, and loose trousers of the same fabric; at his waist is a rope belt with a knot. Over it — a torn brown-olive cloak-mantle with fringe, thrown over his shoulders; on his chest — wooden laced ties. On his stumps-\"clogs\" — coarse dirty-yellow wrappings bound with ropes, with streaks of mud.\nAction: the beggar sits with his stumps spread, displaying his mutilation as \"merchandise\": his left hand is raised with an open palm upward — a begging gesture, with dirty fingers and bitten nails; in his right hand — a worn sheet of paper with a naive charcoal drawing: a portrait of a bearded warrior with a scar over his eye and two swords on his back (an abstract cubist scribbled drawing of Geralt of Rivia). The drawing is simple charcoal scribbles in a childish manner.\nEnvironment: a village wall of red brick and wild stone, dilapidated, with damp spots and dry grass at its foot; above — a dark wooden cornice-platform on which his \"merchandise\" is hung: several sheets of paper with black-and-white naive charcoal drawings with stylistic cubist scribbles — grotesque portraits pinned to the wall, on the portraits an abstract sorceress Yennefer of Vengerberg, the sorceress Triss Merigold, Ciri with a scar on her cheek, and the old fair-haired witcher Vesemir. Below — puddles, wet earth, withered grass. In front of the beggar — a single gold coin on the board, thrown as rare alms, and to the side a piece of charcoal.\nLighting: warm midday sunlight falls from above and to the left, catching the face, shirt, and drawing; deep shadows in the wall niche and under the awning; a sunspot on the platform boards, reflections of red brick on the white fabric. Palette — warm brick-red, ochre, dirty white, olive-brown, yellowness of the wrappings, the gold coin as a color accent.\nStyle: dense painterly manner of CD PROJEKT RED with grotesque realistic anatomy in the spirit of Bosch and Bruegel, high detail of skin, fabrics, brick, and wood; juicy textured brushstrokes, highlights on the coin. Mood — a darkly humorous genre portrait of a beggar-artist, street irony, and village typicality. High resolution.\nThe texture is pronounced, with visible brushstrokes and traces of paint that imitate the painting process using layered tones. Loose, energetic brushstrokes create a sense of movement and action. A sense of depth is achieved through varying densities of brushstrokes.  The painting style resembles abstract realism and impressionism. Soft shadows and highlights reflect every detail and give the scene volume.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672182",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a60b3add-2bdb-409d-8b0d-6e5d96927900/original=true/a60b3add-2bdb-409d-8b0d-6e5d96927900.jpeg",
+      "model_version_ids": [
+        3507276
+      ],
+      "width": 756,
+      "height": 1344,
+      "seed": 2020787080,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621118+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8c438244cf4626671a6809e72312bc55ef257dfb23b8caff6793a383d0f022be",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [
+        "Wan"
+      ],
+      "search_text": "civitai prompt 151672182 food ai-image-prompts a painterly digital illustration in the style of gwent: the witcher card game card art (the aesthetic of a beggarly genre portrait: dense painterly brushstrokes, grotesque realistic anatomy, warm midday light). vertical format, a full-length figure of a seated beggar, shot from a slightly elevated point, at the viewer's eye level. central image: a ragged legless beggar-cripple sitting on a wooden platform of planks and wood chips. his face is a living grotesque in the spirit of the old masters: a long emaciated face with a huge crimson potato nose, deep wrinkles, and an unhealthy otherworldly flush; a sparse graying wedge-shaped beard and equally sparse mustache; a wandering gaze with different directions — one eye looks at the viewer, the second eye is turned up and to the side and is whitish — a blind eye; sparse yellow teeth in a crooked ingratiating smile, with two teeth missing. the skin is red, weathered, with acne-like rash and dirt. thick dark curly hair with gray is caught by a striped band across his forehead. costume: a dirty white shirt-tunic of coarse linen, splattered with stains, with rolled-down sleeves, and loose trousers of the same fabric; at his waist is a rope belt with a knot. over it — a torn brown-olive cloak-mantle with fringe, thrown over his shoulders; on his chest — wooden laced ties. on his stumps-\"clogs\" — coarse dirty-yellow wrappings bound with ropes, with streaks of mud. action: the beggar sits with his stumps spread, displaying his mutilation as \"merchandise\": his left hand is raised with an open palm upward — a begging gesture, with dirty fingers and bitten nails; in his right hand — a worn sheet of paper with a naive charcoal drawing: a portrait of a bearded warrior with a scar over his eye and two swords on his back (an abstract cubist scribbled drawing of geralt of rivia). the drawing is simple charcoal scribbles in a childish manner. environment: a village wall of red brick and wild stone, dilapidated, with damp spots and dry grass at its foot; above — a dark wooden cornice-platform on which his \"merchandise\" is hung: several sheets of paper with black-and-white naive charcoal drawings with stylistic cubist scribbles — grotesque portraits pinned to the wall, on the portraits an abstract sorceress yennefer of vengerberg, the sorceress triss merigold, ciri with a scar on her cheek, and the old fair-haired witcher vesemir. below — puddles, wet earth, withered grass. in front of the beggar — a single gold coin on the board, thrown as rare alms, and to the side a piece of charcoal. lighting: warm midday sunlight falls from above and to the left, catching the face, shirt, and drawing; deep shadows in the wall niche and under the awning; a sunspot on the platform boards, reflections of red brick on the white fabric. palette — warm brick-red, ochre, dirty white, olive-brown, yellowness of the wrappings, the gold coin as a color accent. style: dense painterly manner of cd projekt red with grotesque realistic anatomy in the spirit of bosch and bruegel, high detail of skin, fabrics, brick, and wood; juicy textured brushstrokes, highlights on the coin. mood — a darkly humorous genre portrait of a beggar-artist, street irony, and village typicality. high resolution. the texture is pronounced, with visible brushstrokes and traces of paint that imitate the painting process using layered tones. loose, energetic brushstrokes create a sense of movement and action. a sense of depth is achieved through varying densities of brushstrokes. the painting style resembles abstract realism and impressionism. soft shadows and highlights reflect every detail and give the scene volume. civitai ai-image imported api wan wan",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672182",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a60b3add-2bdb-409d-8b0d-6e5d96927900/original=true/a60b3add-2bdb-409d-8b0d-6e5d96927900.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672018",
+      "title": "Civitai prompt 151672018",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "High-fashion editorial beauty photography, extreme close-up portrait of a young East Asian woman, wet-look aesthetic, skin glistening with micro-droplets of water and a shimmering dew-like texture, damp strands of dark hair clinging to the forehead and cheeks, avant-garde makeup featuring bold saturated turquoise and aquatic blue eyeshadow swept across the eyelids and brow bone, soft glossy pink lips, intense and sultry gaze, head tilted at a dynamic angle. Lighting is a high-contrast studio rig with a strong primary key light creating sharp highlights on the bridge of the nose and cheekbones, complemented by a deep cobalt blue ambient fill that casts cool shadows and outlines. Shot on Kodak Portra 400, 85mm prime lens, f/2.8 aperture for shallow depth of field, focused sharply on the iris of the eyes. Color palette is a striking contrast of warm natural skin tones against a vivid, solid electric blue background. Textures include glistening moisture, porous skin detail, and the slickness of wet hair. Mood is provocative, ethereal, and cinematic. Composition follows a tight, diagonal framing technique. Influence of 1990s Prada campaigns and Nick Knight's experimental lighting.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672018",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/09e41f12-68c9-4ed8-82a1-e9f9e0bc3654/original=true/09e41f12-68c9-4ed8-82a1-e9f9e0bc3654.jpeg",
+      "model_version_ids": [
+        3072329
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621138+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "d465b187a38ffabe37dcba3e7dd8b28a7e80ae7ca4fd24a616398b80ac64e9f7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672018 fashion ai-image-prompts high-fashion editorial beauty photography, extreme close-up portrait of a young east asian woman, wet-look aesthetic, skin glistening with micro-droplets of water and a shimmering dew-like texture, damp strands of dark hair clinging to the forehead and cheeks, avant-garde makeup featuring bold saturated turquoise and aquatic blue eyeshadow swept across the eyelids and brow bone, soft glossy pink lips, intense and sultry gaze, head tilted at a dynamic angle. lighting is a high-contrast studio rig with a strong primary key light creating sharp highlights on the bridge of the nose and cheekbones, complemented by a deep cobalt blue ambient fill that casts cool shadows and outlines. shot on kodak portra 400, 85mm prime lens, f/2.8 aperture for shallow depth of field, focused sharply on the iris of the eyes. color palette is a striking contrast of warm natural skin tones against a vivid, solid electric blue background. textures include glistening moisture, porous skin detail, and the slickness of wet hair. mood is provocative, ethereal, and cinematic. composition follows a tight, diagonal framing technique. influence of 1990s prada campaigns and nick knight's experimental lighting. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672018",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/09e41f12-68c9-4ed8-82a1-e9f9e0bc3654/original=true/09e41f12-68c9-4ed8-82a1-e9f9e0bc3654.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672246",
+      "title": "Civitai prompt 151672246",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "lava morph, a giant mug of molten rock and glowing orange-red heat overflowing like hot cocoa, dark solid edges of cooling lava forming the cup, deep lava cracks with internal fire, topped with glowing ember marshmallows, wrapped in a giant satin red gift ribbon and bow, a neat gift tag reading \"HOT CHOCOLATE\" in bold crisp letters, sitting inside an open luxury gift box, dramatic warm lighting, rich lava texture, heavy molten rock, studio photography style",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672246",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4a0fe7cd-abce-4699-b9b7-528f27a414f1/original=true/4a0fe7cd-abce-4699-b9b7-528f27a414f1.jpeg",
+      "model_version_ids": [
+        128078,
+        641266
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1268228764,
+      "negative_prompt": "blurry, low quality, low resolution, deformed, ugly, bad anatomy, watermark, signature, cropped, out of frame, monochrome, grayscale, cold colors, blue ice, snowy, water, plastic texture, flat lighting, unreadable text, gibberish text, misspelled words, plain background, unwrapped, boring composition",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621151+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8e43d364cd1aaa1d91fd4c530f95fc4ca47ab4c226d1c2c8a3f6eab40de1e036",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672246 image ai-image-prompts lava morph, a giant mug of molten rock and glowing orange-red heat overflowing like hot cocoa, dark solid edges of cooling lava forming the cup, deep lava cracks with internal fire, topped with glowing ember marshmallows, wrapped in a giant satin red gift ribbon and bow, a neat gift tag reading \"hot chocolate\" in bold crisp letters, sitting inside an open luxury gift box, dramatic warm lighting, rich lava texture, heavy molten rock, studio photography style civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672246",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4a0fe7cd-abce-4699-b9b7-528f27a414f1/original=true/4a0fe7cd-abce-4699-b9b7-528f27a414f1.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672268",
+      "title": "Civitai prompt 151672268",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A 9:16 vertical perspective cover photographed a half-step closer from a shadowed New York raid-van bay past a real rain-beaded shutter track onto a sunlit wet brick apron. Post-storm sun sparkles across puddles and a chrome bumper at right. Sitting on the van's rear step is a plus-size late-twenties Black anime young woman with rich dark skin, pale vitiligo patches on her hands and brow, deep dimples, gold hexagonal glasses, and charcoal afro puffs tied with vermilion ribbons. She wears an open charcoal rubberized coat over a vermilion cable-knit turtleneck, charcoal overalls, and a canvas satchel of corked herb jars. Tilting her steaming faceted hibiscus flask closer so a warm prism light-ring refracts across the lens, she nudges her glasses up with one finger in a reassuring wink. A sweat bead glints at her temple while puddle glare crosses her turtleneck behind the real chrome bumper.\nSet an upper-left charcoal matte paper square stamped with “SOLACE” in sharp vermilion capitals. Along the right edge, paste a macro crop of steel grain, bridged onto her drawn coat hem by translucent wax paper and fastened with red cloth tape. The sole readable title is “SOLACE”.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672268",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7717f6c9-202a-4df5-8004-b7075814572b/original=true/7717f6c9-202a-4df5-8004-b7075814572b.jpeg",
+      "model_version_ids": [
+        3411639,
+        3477980
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 32401143,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621180+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a59f441197a2ebf0ad4ac33a47504f2e49852280241f4a214297fdc8872f72d6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672268 image ai-image-prompts a 9:16 vertical perspective cover photographed a half-step closer from a shadowed new york raid-van bay past a real rain-beaded shutter track onto a sunlit wet brick apron. post-storm sun sparkles across puddles and a chrome bumper at right. sitting on the van's rear step is a plus-size late-twenties black anime young woman with rich dark skin, pale vitiligo patches on her hands and brow, deep dimples, gold hexagonal glasses, and charcoal afro puffs tied with vermilion ribbons. she wears an open charcoal rubberized coat over a vermilion cable-knit turtleneck, charcoal overalls, and a canvas satchel of corked herb jars. tilting her steaming faceted hibiscus flask closer so a warm prism light-ring refracts across the lens, she nudges her glasses up with one finger in a reassuring wink. a sweat bead glints at her temple while puddle glare crosses her turtleneck behind the real chrome bumper. set an upper-left charcoal matte paper square stamped with “solace” in sharp vermilion capitals. along the right edge, paste a macro crop of steel grain, bridged onto her drawn coat hem by translucent wax paper and fastened with red cloth tape. the sole readable title is “solace”. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672268",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7717f6c9-202a-4df5-8004-b7075814572b/original=true/7717f6c9-202a-4df5-8004-b7075814572b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672267",
+      "title": "Civitai prompt 151672267",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A 9:16 vertical perspective cover photographed from inside a shadowed New York raid-van bay looking outward past a real rain-beaded steel shutter track onto a sunlit wet brick apron. Post-storm sun sparkles across puddles and a chrome bumper at right. Sitting on the van's rear step is a plus-size late-twenties Black anime young woman with rich dark skin, pale vitiligo patches across her hands and brow, deep dimples, gold hexagonal glasses, and charcoal afro puffs tied with vermilion ribbons. She wears an open charcoal rubberized coat over a vermilion cable-knit turtleneck, charcoal overalls, and a canvas satchel of corked herb jars. Extending one hand toward the lens, she offers an uncorked faceted glass flask of steaming hibiscus infusion that projects crisp warm prism light-rings. Her drawn coat cuff overlaps the real chrome bumper while puddle glare dances across her sweater.\nSet an upper-left charcoal matte paper square stamped with “SOLACE” in sharp vermilion capitals. Along the right edge, paste a macro crop of brushed steel grain, bridged onto her drawn satchel by translucent wax paper and fastened with red cloth tape. The sole readable title is “SOLACE”.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672267",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d23530d5-623d-4e18-89b9-79a695f868ea/original=true/d23530d5-623d-4e18-89b9-79a695f868ea.jpeg",
+      "model_version_ids": [
+        3411639,
+        3477980
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1837019544,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621209+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6128bb5030006395f1d6a44734885d2534437dd444297b3f740110b9840720c7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672267 image ai-image-prompts a 9:16 vertical perspective cover photographed from inside a shadowed new york raid-van bay looking outward past a real rain-beaded steel shutter track onto a sunlit wet brick apron. post-storm sun sparkles across puddles and a chrome bumper at right. sitting on the van's rear step is a plus-size late-twenties black anime young woman with rich dark skin, pale vitiligo patches across her hands and brow, deep dimples, gold hexagonal glasses, and charcoal afro puffs tied with vermilion ribbons. she wears an open charcoal rubberized coat over a vermilion cable-knit turtleneck, charcoal overalls, and a canvas satchel of corked herb jars. extending one hand toward the lens, she offers an uncorked faceted glass flask of steaming hibiscus infusion that projects crisp warm prism light-rings. her drawn coat cuff overlaps the real chrome bumper while puddle glare dances across her sweater. set an upper-left charcoal matte paper square stamped with “solace” in sharp vermilion capitals. along the right edge, paste a macro crop of brushed steel grain, bridged onto her drawn satchel by translucent wax paper and fastened with red cloth tape. the sole readable title is “solace”. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672267",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d23530d5-623d-4e18-89b9-79a695f868ea/original=true/d23530d5-623d-4e18-89b9-79a695f868ea.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672239",
+      "title": "Civitai prompt 151672239",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "lava morph, a heavy heart sculpted from cracked molten rock and cooling lava, intense orange-red heat glowing through deep fissures and lava cracks, smooth flowing lava texture dripping down, wrapped tightly with a golden gift ribbon and a large bow like a Valentine present, a small embossed card attached reading \"BURNING LOVE\", dark moody background with floating embers, cinematic lighting",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672239",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/511fd89a-adef-429b-a398-50212ab8dfc4/original=true/511fd89a-adef-429b-a398-50212ab8dfc4.jpeg",
+      "model_version_ids": [
+        128078,
+        641266
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1465092852,
+      "negative_prompt": "blurry, low quality, low resolution, deformed, ugly, bad anatomy, watermark, signature, cropped, out of frame, monochrome, grayscale, cold colors, blue ice, snowy, water, plastic texture, flat lighting, unreadable text, gibberish text, misspelled words, plain background, unwrapped, boring composition",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621225+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8fbca364c4821564dbd37ff8865a8d57a65acd3f202f6a69b60bed16aedc25eb",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672239 image ai-image-prompts lava morph, a heavy heart sculpted from cracked molten rock and cooling lava, intense orange-red heat glowing through deep fissures and lava cracks, smooth flowing lava texture dripping down, wrapped tightly with a golden gift ribbon and a large bow like a valentine present, a small embossed card attached reading \"burning love\", dark moody background with floating embers, cinematic lighting civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672239",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/511fd89a-adef-429b-a398-50212ab8dfc4/original=true/511fd89a-adef-429b-a398-50212ab8dfc4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672241",
+      "title": "Civitai prompt 151672241",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "lava morph, a dinner plate and a sizzling steak made completely of cracked molten rock and cooling lava, glowing orange-red internal heat and smooth flowing lava texture, presented inside an open gift box with festive tissue paper and a satin ribbon, a small restaurant table tent card clearly reading \"HOT TAKE\", dark solid rock crust, dramatic close-up food photography style",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672241",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/91e68fde-334b-4824-8295-9c74a9c93aa4/original=true/91e68fde-334b-4824-8295-9c74a9c93aa4.jpeg",
+      "model_version_ids": [
+        128078,
+        641266
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 823982655,
+      "negative_prompt": "blurry, low quality, low resolution, deformed, ugly, bad anatomy, watermark, signature, cropped, out of frame, monochrome, grayscale, cold colors, blue ice, snowy, water, plastic texture, flat lighting, unreadable text, gibberish text, misspelled words, plain background, unwrapped, boring composition",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621236+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "57f72104b67459330577362dac1cc5607543c7c21f18fe39877b5d010635d908",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151672241 food ai-image-prompts lava morph, a dinner plate and a sizzling steak made completely of cracked molten rock and cooling lava, glowing orange-red internal heat and smooth flowing lava texture, presented inside an open gift box with festive tissue paper and a satin ribbon, a small restaurant table tent card clearly reading \"hot take\", dark solid rock crust, dramatic close-up food photography style civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672241",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/91e68fde-334b-4824-8295-9c74a9c93aa4/original=true/91e68fde-334b-4824-8295-9c74a9c93aa4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672174",
+      "title": "Civitai prompt 151672174",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "\"summary\":\"meta\":[\"photo\"],\"canvas\":\"single\",\"caption\":\"Close-up portrait photograph, natural light, realistic skin with visible pores, fine texture and natural imperfections, no retouching, no beauty filter, no plastic or waxy skin, shallow depth of field. Her hands are empty or touching her hair, face or clothes; no phone anywhere in the picture. A rocky seashore on an overcast day, strong wind, soft flat light, grey sea behind.\",\"items\":[\"label\":\"character\",\"caption\":\"A Scandinavian woman in her late twenties with a long, angular face and high cheekbones. Hair: very pale platinum-blonde, nearly white, in a loose fishtail braid with many strands blowing across her face. Eyes: light ice-blue, deep-set, nearly invisible blonde brows and pale lashes. Makeup: none at all; wind-flushed red cheeks and nose, slightly chapped lips. Skin: very fair with faint pink undertones and a few sun spots. A navy fisherman's wool sweater with a high neck. She looks at the camera with a calm, direct gaze.\",\"tags\":[\"platinum blonde\",\"fishtail braid\",\"hair blowing\",\"ice-blue eyes\",\"pale brows\",\"no makeup\",\"wind-flushed cheeks\",\"fair skin\",\"navy wool sweater\",\"direct gaze\"],\"bbox\":[-760,-560,864,560]],\"bbox_coord_space\":\"abs_centralized\",\"bbox_format\":\"yxyx\"",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672174",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/137d2e66-4171-4064-b5de-dd44e8017513/original=true/137d2e66-4171-4064-b5de-dd44e8017513.jpeg",
+      "model": "hypermosslushv2_turbo",
+      "model_version_ids": [
+        3509648
+      ],
+      "width": 880,
+      "height": 1184,
+      "seed": 318506881394257,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621254+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b2c10d9f5660ebe1a7b50d523072f751045e30ecfe458effe23d53674ec0f531",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672174 image ai-image-prompts \"summary\":\"meta\":[\"photo\"],\"canvas\":\"single\",\"caption\":\"close-up portrait photograph, natural light, realistic skin with visible pores, fine texture and natural imperfections, no retouching, no beauty filter, no plastic or waxy skin, shallow depth of field. her hands are empty or touching her hair, face or clothes; no phone anywhere in the picture. a rocky seashore on an overcast day, strong wind, soft flat light, grey sea behind.\",\"items\":[\"label\":\"character\",\"caption\":\"a scandinavian woman in her late twenties with a long, angular face and high cheekbones. hair: very pale platinum-blonde, nearly white, in a loose fishtail braid with many strands blowing across her face. eyes: light ice-blue, deep-set, nearly invisible blonde brows and pale lashes. makeup: none at all; wind-flushed red cheeks and nose, slightly chapped lips. skin: very fair with faint pink undertones and a few sun spots. a navy fisherman's wool sweater with a high neck. she looks at the camera with a calm, direct gaze.\",\"tags\":[\"platinum blonde\",\"fishtail braid\",\"hair blowing\",\"ice-blue eyes\",\"pale brows\",\"no makeup\",\"wind-flushed cheeks\",\"fair skin\",\"navy wool sweater\",\"direct gaze\"],\"bbox\":[-760,-560,864,560]],\"bbox_coord_space\":\"abs_centralized\",\"bbox_format\":\"yxyx\" civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672174",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/137d2e66-4171-4064-b5de-dd44e8017513/original=true/137d2e66-4171-4064-b5de-dd44e8017513.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672085",
+      "title": "Civitai prompt 151672085",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, vertical 2:3 anime illustration, Tachibana Kanade from Angel Beats!, faithful to the supplied character reference, long straight silver-white hair with a faint lavender sheen, luminous golden eyes, calm delicate features, wearing her recognizable ivory school blazer with dark trim, black ribbon ornament at the collar, dark pleated skirt and white knee-high socks,\n\nKanade stands alone against a pure matte black background, body turned slightly in three-quarter view, chin gently lifted, one hand resting over her heart and the other extended softly outward, fingers relaxed as if feeling the falling feathers, serene and thoughtful expression, subtle closed-mouth smile, quiet dignified presence,\n\na magnificent pair of large white angel wings extending naturally from her upper back, anatomically balanced and symmetrical, layered soft feathers clearly defined, wings gently opened in a protective arc around her, a few loose feathers drifting down through the darkness, delicate luminous edges, exactly one pair of wings,\n\nsoft focused light illuminates her face, hair, uniform and wings against the black background, gentle silver highlights in her hair, warm golden reflections in her eyes, subtle rim light tracing the feathers, restrained soft glow without overexposure, deep clean shadows, no visible environment,\n\nminimalist vertical composition with Kanade centered, full figure visible, wings filling the upper and side areas of the frame, generous black negative space around her, clear elegant silhouette,\n\nethereal, solemn and peaceful mood, refined anime film key visual, delicate clean linework, soft cel shading, detailed feathers and fabric folds, natural hands and posture, luminous silver, ivory, black and gold palette, polished high-quality illustration, sharp focus",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672085",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/27e3f86e-672e-4170-9b52-5b597acbce6f/original=true/27e3f86e-672e-4170-9b52-5b597acbce6f.jpeg",
+      "model": "krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1152,
+      "height": 1920,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621286+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "52020b682ba9220c8863156e068cff64678b6d75670a2e41c7841b85dc8c8325",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672085 image ai-image-prompts masterpiece, vertical 2:3 anime illustration, tachibana kanade from angel beats!, faithful to the supplied character reference, long straight silver-white hair with a faint lavender sheen, luminous golden eyes, calm delicate features, wearing her recognizable ivory school blazer with dark trim, black ribbon ornament at the collar, dark pleated skirt and white knee-high socks, kanade stands alone against a pure matte black background, body turned slightly in three-quarter view, chin gently lifted, one hand resting over her heart and the other extended softly outward, fingers relaxed as if feeling the falling feathers, serene and thoughtful expression, subtle closed-mouth smile, quiet dignified presence, a magnificent pair of large white angel wings extending naturally from her upper back, anatomically balanced and symmetrical, layered soft feathers clearly defined, wings gently opened in a protective arc around her, a few loose feathers drifting down through the darkness, delicate luminous edges, exactly one pair of wings, soft focused light illuminates her face, hair, uniform and wings against the black background, gentle silver highlights in her hair, warm golden reflections in her eyes, subtle rim light tracing the feathers, restrained soft glow without overexposure, deep clean shadows, no visible environment, minimalist vertical composition with kanade centered, full figure visible, wings filling the upper and side areas of the frame, generous black negative space around her, clear elegant silhouette, ethereal, solemn and peaceful mood, refined anime film key visual, delicate clean linework, soft cel shading, detailed feathers and fabric folds, natural hands and posture, luminous silver, ivory, black and gold palette, polished high-quality illustration, sharp focus civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672085",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/27e3f86e-672e-4170-9b52-5b597acbce6f/original=true/27e3f86e-672e-4170-9b52-5b597acbce6f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151672084",
+      "title": "Civitai prompt 151672084",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, vertical 2:3 memorial illustration, Furukawa Nagisa from CLANNAD, faithful recognizable character design, gentle brown eyes, soft chestnut-brown bob haircut, wearing her familiar cream school blazer, dark blue high-neck sweater, white sailor collar with muted rose-red stripes, a small shield badge on her left chest\n﻿\nNagisa stands alone against a deep pure black background, simple half-body portrait, shoulders gently drawn inward as she cradles a tiny, softly glowing warm-white orb close to her heart with both handscupped together, careful protective gesture, the light is a simple round glow with no distinct shape, her gaze lowered toward it, a quiet closed-mouth expression touched with tenderness and remembrance, a small tear resting at the corner of one eye,\n﻿\nthe tiny light softly illuminates her fingers, the tear, the lower part of her face and the front of her uniform, subtle warm glow against the surrounding darkness, delicate highlights in her eyes, very restrained halo, a few faint dust motes near the light, no other objects, no scenery, no text, no symbols, no additional characters,\n﻿\nminimalist vertical composition, Nagisa centered with ample black negative space around her, face, tear, school crest and cupped hands clearly visible, intimate stillness, gentle emotional restraint, understated sense of hope and gratitude,\n﻿\nsoft painterly anime illustration, delicate clean linework, subtle shading, nuanced expression, refined light falloff, deep matte black background, warm ivory glow, muted cream and navy clothing colors, elegant and solemn memorial atmosphere, polished fine art finish",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151672084",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c8b5212b-3c4c-4882-b646-54045d7e8c29/original=true/c8b5212b-3c4c-4882-b646-54045d7e8c29.jpeg",
+      "model": "krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1152,
+      "height": 1920,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-09T16:59:12.621323+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1fefd095b22ab60da7a5a3144af49ab4f56f6eb93f946438a61043ca81a012cc",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151672084 image ai-image-prompts masterpiece, vertical 2:3 memorial illustration, furukawa nagisa from clannad, faithful recognizable character design, gentle brown eyes, soft chestnut-brown bob haircut, wearing her familiar cream school blazer, dark blue high-neck sweater, white sailor collar with muted rose-red stripes, a small shield badge on her left chest ﻿ nagisa stands alone against a deep pure black background, simple half-body portrait, shoulders gently drawn inward as she cradles a tiny, softly glowing warm-white orb close to her heart with both handscupped together, careful protective gesture, the light is a simple round glow with no distinct shape, her gaze lowered toward it, a quiet closed-mouth expression touched with tenderness and remembrance, a small tear resting at the corner of one eye, ﻿ the tiny light softly illuminates her fingers, the tear, the lower part of her face and the front of her uniform, subtle warm glow against the surrounding darkness, delicate highlights in her eyes, very restrained halo, a few faint dust motes near the light, no other objects, no scenery, no text, no symbols, no additional characters, ﻿ minimalist vertical composition, nagisa centered with ample black negative space around her, face, tear, school crest and cupped hands clearly visible, intimate stillness, gentle emotional restraint, understated sense of hope and gratitude, ﻿ soft painterly anime illustration, delicate clean linework, subtle shading, nuanced expression, refined light falloff, deep matte black background, warm ivory glow, muted cream and navy clothing colors, elegant and solemn memorial atmosphere, polished fine art finish civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151672084",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c8b5212b-3c4c-4882-b646-54045d7e8c29/original=true/c8b5212b-3c4c-4882-b646-54045d7e8c29.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-09T01:22:01.759431+00:00",
-  "prompt_count": 3969,
+  "generated_at": "2026-12-09T16:59:17.032747+00:00",
+  "prompt_count": 4002,
   "translation": {
     "language": "ar",
-    "translated_count": 85,
-    "skipped_count": 3877,
-    "failed_count": 7,
-    "updated_at": "2026-12-09T01:22:00Z"
+    "translated_count": 0,
+    "skipped_count": 3962,
+    "failed_count": 40,
+    "updated_at": "2026-12-09T16:59:16Z"
   }
 }
