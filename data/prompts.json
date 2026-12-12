@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -189638,15 +189638,836 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2da2a519-dabc-42b8-b94e-3303ecab6669/original=true/2da2a519-dabc-42b8-b94e-3303ecab6669.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-151991243",
+      "title": "Civitai prompt 151991243",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An intimate cinematic film still, shot on 35mm, an antique porcelain teacup on an apartment windowsill on a rainy afternoon. Inside the cup, a miniature ocean is alive, turbulent dark blue waves rising above the rim, crowned with white foam, and a tiny illuminated sailboat with a warm copper sail navigates the storm, its small lantern glowing against the grey light.\n\nDelicate seafoam spills over the edge and slowly transforms into white porcelain ornaments, tiny flowers and waves frozen in glazed ceramic on the outside of the cup. The cup itself is antique ivory with faded blue floral patterns, fine cracks in the glaze, and the soft sheen of old porcelain, photographed in close detail.\n\nSoft raindrops run down the window behind it, blurred rooftops and a pale rainy city dissolve in the background. The light is soft, directional window light from the left, quiet and melancholic, with deep shadows and a warm copper accent on the sail and on the rim of the cup.\n\nA fusion of classical Dutch still life and Japanese ink wash, but photographed as reality, not painted. The ocean has the expressive movement of ink strokes, yet every drop and every ceramic texture is real. Intimate close up, 85mm macro lens, slight 10 degree Dutch tilt, shallow depth of field, the teacup in perfect focus and the rainy world behind it melting away. Palette of antique ivory, Prussian blue, muted sepia, and selective copper. Shot on 35mm, Kodak Vision3 500T, soft film grain, natural textures, gentle chiaroscuro, nostalgic melancholy, poetic contrast between delicate craftsmanship and untamed nature, quiet surrealism that feels true.",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151991243",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/06abb597-c277-4e31-83e3-11e71127451f/original=true/06abb597-c277-4e31-83e3-11e71127451f.jpeg",
+      "model": "Totev-MOSS-CinemaReal-v1_BF16_00001_",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1024,
+      "seed": 193888110923404,
+      "negative_prompt": "blurry, low quality, deformed, bad anatomy, extra limbs, extra hands, extra fingers, cheerful, smiling, cartoon, anime, 3d render, CGI, plastic texture, oversaturated neon, misspelled text, gibberish,painting, illustration, cartoon, CGI, digital art, deformed hands, extra fingers, blurry face, text, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538179+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ab8c4001ba874f1910234494e322b9b68776c6d178e69bcc8079c011d1731d41",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151991243 photography ai-image-prompts an intimate cinematic film still, shot on 35mm, an antique porcelain teacup on an apartment windowsill on a rainy afternoon. inside the cup, a miniature ocean is alive, turbulent dark blue waves rising above the rim, crowned with white foam, and a tiny illuminated sailboat with a warm copper sail navigates the storm, its small lantern glowing against the grey light. delicate seafoam spills over the edge and slowly transforms into white porcelain ornaments, tiny flowers and waves frozen in glazed ceramic on the outside of the cup. the cup itself is antique ivory with faded blue floral patterns, fine cracks in the glaze, and the soft sheen of old porcelain, photographed in close detail. soft raindrops run down the window behind it, blurred rooftops and a pale rainy city dissolve in the background. the light is soft, directional window light from the left, quiet and melancholic, with deep shadows and a warm copper accent on the sail and on the rim of the cup. a fusion of classical dutch still life and japanese ink wash, but photographed as reality, not painted. the ocean has the expressive movement of ink strokes, yet every drop and every ceramic texture is real. intimate close up, 85mm macro lens, slight 10 degree dutch tilt, shallow depth of field, the teacup in perfect focus and the rainy world behind it melting away. palette of antique ivory, prussian blue, muted sepia, and selective copper. shot on 35mm, kodak vision3 500t, soft film grain, natural textures, gentle chiaroscuro, nostalgic melancholy, poetic contrast between delicate craftsmanship and untamed nature, quiet surrealism that feels true. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151991243",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/06abb597-c277-4e31-83e3-11e71127451f/original=true/06abb597-c277-4e31-83e3-11e71127451f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151991240",
+      "title": "Civitai prompt 151991240",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A quiet cinematic film still, shot on 35mm, a small weathered wooden sailboat drifting slowly across an endless sea of luminous white clouds at dawn. A solitary young woman sits quietly at the stern, in profile, gazing into the distance, her hair moving softly in the wind. The boat has a glowing copper-red sail that catches the low warm morning light and becomes the single warm accent against the soft pale sky.\n\nAbove the boat, an entire world hangs upside down across the sky, an inverted landscape of emerald forests, steep mountain slopes, deep valleys and rocky cliffs suspended overhead. From one floating green valley a waterfall pours down through the air, its shimmering stream falling and dissolving into mist before it reaches the cloud ocean below. The sun rises low on the left, casting radiant golden light through the clouds and lighting the falling water with a faint rainbow haze.\n\nImmense vertical depth, the tiny boat below and the monumental suspended world above, dreamlike serenity and quiet wonder, but photographed, not painted. Shot on 35mm, 35mm lens, Kodak Vision3 500T, soft film grain, natural skin texture, atmospheric haze, gentle chiaroscuro, muted greens and warm gold, photorealistic cinematic realism.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151991240",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dd9b466d-8c14-4822-a51c-7c13c658d0b8/original=true/dd9b466d-8c14-4822-a51c-7c13c658d0b8.jpeg",
+      "model": "Totev-MOSS-CinemaReal-v1_BF16_00001_",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1024,
+      "seed": 871043978054706,
+      "negative_prompt": "blurry, low quality, deformed, bad anatomy, extra limbs, extra hands, extra fingers, cheerful, smiling, cartoon, anime, 3d render, CGI, plastic texture, oversaturated neon, misspelled text, gibberish,painting, illustration, cartoon, CGI, digital art, deformed hands, extra fingers, blurry face, text, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538227+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ece72e97a6ac8815dcd4343abbc069417a65739bcf036cff68be8e8f6b404c21",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151991240 photography ai-image-prompts a quiet cinematic film still, shot on 35mm, a small weathered wooden sailboat drifting slowly across an endless sea of luminous white clouds at dawn. a solitary young woman sits quietly at the stern, in profile, gazing into the distance, her hair moving softly in the wind. the boat has a glowing copper-red sail that catches the low warm morning light and becomes the single warm accent against the soft pale sky. above the boat, an entire world hangs upside down across the sky, an inverted landscape of emerald forests, steep mountain slopes, deep valleys and rocky cliffs suspended overhead. from one floating green valley a waterfall pours down through the air, its shimmering stream falling and dissolving into mist before it reaches the cloud ocean below. the sun rises low on the left, casting radiant golden light through the clouds and lighting the falling water with a faint rainbow haze. immense vertical depth, the tiny boat below and the monumental suspended world above, dreamlike serenity and quiet wonder, but photographed, not painted. shot on 35mm, 35mm lens, kodak vision3 500t, soft film grain, natural skin texture, atmospheric haze, gentle chiaroscuro, muted greens and warm gold, photorealistic cinematic realism. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151991240",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dd9b466d-8c14-4822-a51c-7c13c658d0b8/original=true/dd9b466d-8c14-4822-a51c-7c13c658d0b8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151991214",
+      "title": "Civitai prompt 151991214",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "(Watercolor art, Gil Elvgren style). cinematic,hyper-detailed photograph,sharp focus photo, A glamorous reinterpretation of Alice in Wonderland, featuring a stunningly curvaceous blonde heroine in an elegant, Victorian-inspired blue and white dress. The bodice hugs her figure gracefully, while the frilled apron and flowing skirt billow as she runs, revealing glimpses of her smooth, thigh-high stockings and delicate garter straps. Her wide blue eyes convey surprise as she stumbles upon a world of magic and mystery. The forest glows with warm golden light filtering through lush green leaves, while Wonderland’s curious inhabitants—an elegant anthropomorphic rabbit and a mischievous fairy—add charm to the scene. The artwork captures a balance between sensuality and fairytale enchantment, making Alice’s journey an unforgettable adventure. BREAK Image taken with Sony a7R IV full-frame mirrorless camera, 85mm prime lens at 85mm, aperture f/1.8 for shallow depth of field, ISO 200, shutter speed 1/160 sec to freeze slight motion, handheld, view at low eye level slightly below the subject's face, three-quarter frontal angle centered composition, warm, diffused, shadow detail, ambient warm tungsten practical spill to create cozy color cast, cinematic warm color palette with mustard, sepia, and muted earth tones, emphasis on tactile textures of curly hair, high-resolution 8K image quality, detailed skin texture and fabric weave preserved, filmic contrast with gentle highlight roll-off, slight film grain emulation (ISO 200 grain layer), naturalistic color grading with warm white balance (approx 3200K), mid-contrast S-curve, subtle dodge and burn to enhance form, selective sharpening on hair and clothes, soft Gaussian blur on the background, moody intimate atmosphere, late afternoon indoor feel, photographic fine art portrait style, professional retouching preserving realism, final output suitable for gallery print.",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151991214",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/eb3c347c-0148-4503-9f56-920d2c6c855b/original=true/eb3c347c-0148-4503-9f56-920d2c6c855b.jpeg",
+      "model": "Totev-MOSS-CinemaReal-v1_BF16_00001_",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1053672365066734,
+      "negative_prompt": "blurry, low quality, deformed, bad anatomy, extra limbs, extra hands, extra fingers, cheerful, smiling, cartoon, anime, 3d render, CGI, plastic texture, oversaturated neon, misspelled text, gibberish",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538263+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3e5d1cd707502109f5f2bca61afcec13c9dc4ccde0d7fa997be78d97e59e9937",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151991214 photography ai-image-prompts (watercolor art, gil elvgren style). cinematic,hyper-detailed photograph,sharp focus photo, a glamorous reinterpretation of alice in wonderland, featuring a stunningly curvaceous blonde heroine in an elegant, victorian-inspired blue and white dress. the bodice hugs her figure gracefully, while the frilled apron and flowing skirt billow as she runs, revealing glimpses of her smooth, thigh-high stockings and delicate garter straps. her wide blue eyes convey surprise as she stumbles upon a world of magic and mystery. the forest glows with warm golden light filtering through lush green leaves, while wonderland’s curious inhabitants—an elegant anthropomorphic rabbit and a mischievous fairy—add charm to the scene. the artwork captures a balance between sensuality and fairytale enchantment, making alice’s journey an unforgettable adventure. break image taken with sony a7r iv full-frame mirrorless camera, 85mm prime lens at 85mm, aperture f/1.8 for shallow depth of field, iso 200, shutter speed 1/160 sec to freeze slight motion, handheld, view at low eye level slightly below the subject's face, three-quarter frontal angle centered composition, warm, diffused, shadow detail, ambient warm tungsten practical spill to create cozy color cast, cinematic warm color palette with mustard, sepia, and muted earth tones, emphasis on tactile textures of curly hair, high-resolution 8k image quality, detailed skin texture and fabric weave preserved, filmic contrast with gentle highlight roll-off, slight film grain emulation (iso 200 grain layer), naturalistic color grading with warm white balance (approx 3200k), mid-contrast s-curve, subtle dodge and burn to enhance form, selective sharpening on hair and clothes, soft gaussian blur on the background, moody intimate atmosphere, late afternoon indoor feel, photographic fine art portrait style, professional retouching preserving realism, final output suitable for gallery print. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151991214",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/eb3c347c-0148-4503-9f56-920d2c6c855b/original=true/eb3c347c-0148-4503-9f56-920d2c6c855b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151997070",
+      "title": "Civitai prompt 151997070",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "(ultra-detailed:1.2, amazing quality:1.2, masterpiece:1.2, best quality:1.2, newest:1.2, SFW:1.2, covered body:1.2), \nupper body, many blooming poinsettia on table, bouquet to viewer, bouquet focus, cups, glossy amber juice in cup, juice clinging to poinsettia, dripping strands, viscous juice, dark red petals, \nNuiSociereNijisanji, 1girl, solo, from side, very long hair, blonde hair, yellow eye, eyelashes, wink, one eye closed, fang, skin fang, turning head, looking at viewer, blush, happy, smile, :D, sitting, Red santa dress with a white fur trim, red santa hat with a white fur trim, black belt with a gold buckle, hands holding bouquet, \nHDR, indoors, food on table, detailed background, detailed eyes, sharp focus",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151997070",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f4d1dd28-b28a-4c8c-a61a-0f0e0a80174f/original=true/f4d1dd28-b28a-4c8c-a61a-0f0e0a80174f.jpeg",
+      "model_version_ids": [
+        1710548,
+        2475106,
+        3499880
+      ],
+      "width": 1152,
+      "height": 896,
+      "seed": 605088436,
+      "negative_prompt": "old, worst quality, low quality, bad detail, early, lowres, cleavage, multiple human, blurry, blurry face, dark skin, brown skin, grey skin, deformed, malformed, extra limbs, bad limbs, bad eyes, text, text bubble, censor, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538275+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ded32ce15e350016a75c79c3aa4f61e0eca5ca5be7fafe93f7a932ae418538b6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151997070 food ai-image-prompts (ultra-detailed:1.2, amazing quality:1.2, masterpiece:1.2, best quality:1.2, newest:1.2, sfw:1.2, covered body:1.2), upper body, many blooming poinsettia on table, bouquet to viewer, bouquet focus, cups, glossy amber juice in cup, juice clinging to poinsettia, dripping strands, viscous juice, dark red petals, nuisocierenijisanji, 1girl, solo, from side, very long hair, blonde hair, yellow eye, eyelashes, wink, one eye closed, fang, skin fang, turning head, looking at viewer, blush, happy, smile, :d, sitting, red santa dress with a white fur trim, red santa hat with a white fur trim, black belt with a gold buckle, hands holding bouquet, hdr, indoors, food on table, detailed background, detailed eyes, sharp focus civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151997070",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f4d1dd28-b28a-4c8c-a61a-0f0e0a80174f/original=true/f4d1dd28-b28a-4c8c-a61a-0f0e0a80174f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151997062",
+      "title": "Civitai prompt 151997062",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "(ultra-detailed:1.2, amazing quality:1.2, masterpiece:1.2, best quality:1.2, newest:1.2, SFW:1.2, covered body:1.2), \nupper body, bouquet of blooming poinsettia, bouquet to viewer, bouquet focus, glossy amber juice clinging to poinsettia, dripping strands, viscous juice, dark red petals, \nNuiSociereNijisanji, 1girl, solo, straight-on, very long hair, blonde hair, yellow eye, eyelashes, wink, one eye closed, fang, skin fang, looking at viewer, blush, happy, smile, :D, Red santa dress with a white fur trim, red santa hat with a white fur trim, black belt with a gold buckle, hands holding bouquet, \nHDR, indoors, detailed background, detailed eyes, sharp focus",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151997062",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/837bfc85-a034-4c8a-98b5-74c7db172b4d/original=true/837bfc85-a034-4c8a-98b5-74c7db172b4d.jpeg",
+      "model_version_ids": [
+        889818,
+        1710548,
+        2475106
+      ],
+      "width": 896,
+      "height": 1152,
+      "seed": 1104086271,
+      "negative_prompt": "old, worst quality, low quality, bad detail, early, lowres, cleavage, multiple human, blurry, blurry face, dark skin, brown skin, grey skin, deformed, malformed, extra limbs, bad limbs, bad eyes, text, text bubble, censor, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538286+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6df2d9dca55c1e30c10e65f66a8f8e5ee83206008717879a3fb0967615845052",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151997062 image ai-image-prompts (ultra-detailed:1.2, amazing quality:1.2, masterpiece:1.2, best quality:1.2, newest:1.2, sfw:1.2, covered body:1.2), upper body, bouquet of blooming poinsettia, bouquet to viewer, bouquet focus, glossy amber juice clinging to poinsettia, dripping strands, viscous juice, dark red petals, nuisocierenijisanji, 1girl, solo, straight-on, very long hair, blonde hair, yellow eye, eyelashes, wink, one eye closed, fang, skin fang, looking at viewer, blush, happy, smile, :d, red santa dress with a white fur trim, red santa hat with a white fur trim, black belt with a gold buckle, hands holding bouquet, hdr, indoors, detailed background, detailed eyes, sharp focus civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151997062",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/837bfc85-a034-4c8a-98b5-74c7db172b4d/original=true/837bfc85-a034-4c8a-98b5-74c7db172b4d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996933",
+      "title": "Civitai prompt 151996933",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "best quality, masterpiece, macro food and botanical photography, close-up still life of a vibrant poinsettia bloom with velvety dark red petals, thick glossy amber caramel sauce poured over the center, (caramel:1.1), melting, drippy, viscous golden-brown dripping strands suspended in mid-air and clinging to the sharp-edged crimson petals, warm golden glow radiating through the translucent syrup, contrasting against a cold frosted blue ice background, dramatic backlighting, subsurface scattering, hyper-detailed, 8k uhd, sharp focus",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996933",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f8919a13-21e3-46f5-be58-65feeb55e675/original=true/f8919a13-21e3-46f5-be58-65feeb55e675.jpeg",
+      "model_version_ids": [
+        668049,
+        1619552,
+        1759168
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 80626296,
+      "negative_prompt": "mutated hands, poorly drawn hands, missing fingers, extra fingers, fused fingers",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538296+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "777b743204c902f731b28fa47f8851ec6ac44041528dcd4b10990b1c5d895ca3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151996933 food ai-image-prompts best quality, masterpiece, macro food and botanical photography, close-up still life of a vibrant poinsettia bloom with velvety dark red petals, thick glossy amber caramel sauce poured over the center, (caramel:1.1), melting, drippy, viscous golden-brown dripping strands suspended in mid-air and clinging to the sharp-edged crimson petals, warm golden glow radiating through the translucent syrup, contrasting against a cold frosted blue ice background, dramatic backlighting, subsurface scattering, hyper-detailed, 8k uhd, sharp focus civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996933",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f8919a13-21e3-46f5-be58-65feeb55e675/original=true/f8919a13-21e3-46f5-be58-65feeb55e675.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996934",
+      "title": "Civitai prompt 151996934",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "best quality, luxury editorial still life, moody dark winter atmosphere, a single striking poinsettia bloom with deep dark red petals resting on dark frosted obsidian, drenched in glossy amber sauce, (caramel:1.1), melting, drippy, thick syrupy dripping strands catching specular highlights, enchanting warm golden glow emanating from the sticky amber pools, rim lighting, depth of field, rich color grading, commercial photography, 8k",
+      "quality_score": 8.8,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996934",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ca8f8270-d4a0-493c-98a6-de97e058b312/original=true/ca8f8270-d4a0-493c-98a6-de97e058b312.jpeg",
+      "model_version_ids": [
+        668049,
+        1619552,
+        1759168
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 110458544,
+      "negative_prompt": "mutated hands, poorly drawn hands, missing fingers, extra fingers, fused fingers",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538308+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "bbbef3a0ea54c3386131c7c417a9416b12a95c506c20991cc1827ff5a7c8e4e4",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151996934 fashion ai-image-prompts best quality, luxury editorial still life, moody dark winter atmosphere, a single striking poinsettia bloom with deep dark red petals resting on dark frosted obsidian, drenched in glossy amber sauce, (caramel:1.1), melting, drippy, thick syrupy dripping strands catching specular highlights, enchanting warm golden glow emanating from the sticky amber pools, rim lighting, depth of field, rich color grading, commercial photography, 8k civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996934",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ca8f8270-d4a0-493c-98a6-de97e058b312/original=true/ca8f8270-d4a0-493c-98a6-de97e058b312.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996941",
+      "title": "Civitai prompt 151996941",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "best quality, baroque still life aesthetic, realistic photography with painterly chiaroscuro lighting, a bouquet of poinsettia blooms with velvety dark red petals, lavishly drizzled with glossy amber sauce, (caramel:1.1), melting, drippy, heavy viscous dripping strands cascading over a silver platter covered in winter frost, radiant warm golden glow reflecting off the sticky caramel, cold wintry palace window light in the background, exquisite detail, museum quality",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996941",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4440ce84-4688-47e1-85ac-c4d1616da588/original=true/4440ce84-4688-47e1-85ac-c4d1616da588.jpeg",
+      "model_version_ids": [
+        668049,
+        1619552,
+        1759168
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1294706299,
+      "negative_prompt": "mutated hands, poorly drawn hands, missing fingers, extra fingers, fused fingers",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538317+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f3996852272bea765f4aee20ed75dcc4efa06b6035974421b89b21e455e572c3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996941 image ai-image-prompts best quality, baroque still life aesthetic, realistic photography with painterly chiaroscuro lighting, a bouquet of poinsettia blooms with velvety dark red petals, lavishly drizzled with glossy amber sauce, (caramel:1.1), melting, drippy, heavy viscous dripping strands cascading over a silver platter covered in winter frost, radiant warm golden glow reflecting off the sticky caramel, cold wintry palace window light in the background, exquisite detail, museum quality civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996941",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4440ce84-4688-47e1-85ac-c4d1616da588/original=true/4440ce84-4688-47e1-85ac-c4d1616da588.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996939",
+      "title": "Civitai prompt 151996939",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "best quality, cinematic still life photography, a regal dark red poinsettia bloom arranged in a carved ice chalice on a frosted marble table, heavy glossy amber sauce cascading over the dark red petals, (caramel:1.15), melting, drippy, long sticky dripping strands of liquid amber pooling onto the frost below, warm golden glow illuminating the translucent syrup like liquid sunlight, cold icy mist and crystalline reflections in the background, chiaroscuro lighting, photorealistic, intricate textures",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996939",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b89c5bbf-8d2c-4506-9eba-a467d4483438/original=true/b89c5bbf-8d2c-4506-9eba-a467d4483438.jpeg",
+      "model_version_ids": [
+        668049,
+        1619552,
+        1759168
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1038480844,
+      "negative_prompt": "mutated hands, poorly drawn hands, missing fingers, extra fingers, fused fingers",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538326+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "58ec8f53136e25a17a987da9d5517c5d48caf833ab2135ad75d024c771679ccf",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996939 image ai-image-prompts best quality, cinematic still life photography, a regal dark red poinsettia bloom arranged in a carved ice chalice on a frosted marble table, heavy glossy amber sauce cascading over the dark red petals, (caramel:1.15), melting, drippy, long sticky dripping strands of liquid amber pooling onto the frost below, warm golden glow illuminating the translucent syrup like liquid sunlight, cold icy mist and crystalline reflections in the background, chiaroscuro lighting, photorealistic, intricate textures civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996939",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b89c5bbf-8d2c-4506-9eba-a467d4483438/original=true/b89c5bbf-8d2c-4506-9eba-a467d4483438.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996836",
+      "title": "Civitai prompt 151996836",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A highly stylized, gothic illustration with flat colors, sharp quirky shapes, and a textured, hand-drawn aesthetic reminiscent of Tim Burton. A striking vampire woman stands holding an ornate, dark metal candelabra inside the grand, decaying foyer of a crooked gothic mansion. \n1girl, solo, a beautiful young european student with long red-brown hair with loose curtain bangs framing her face, she has a very cute face with llight brow eyes. she has a slightly pale skin and only a few freckles over her cheeks, rosy cheeks, slightly dark lips, lip gloss, seamless skin, parted lips, black and gold earrings\nIn her pale, thin hands, she holds a dark, twisted metal candelabra. The candelabra features curling, vine-like arms holding five tall, white candles with thick, melting wax and bright orange flames. A small, stylized black spider hangs from a single thread beneath the metal arms, and a dusty spiderweb stretches between the dark curves. \nThe interior of the mansion surrounds her with wildly crooked wooden beams, peeling dark damask wallpaper, heavy dusty velvet curtains, and a twisted, asymmetrical staircase rising into the shadows. Tall, narrow arched windows in the background reveal a cold, moody teal night sky. \nThe warm, flickering orange light from the candelabra strongly illuminates her pale face and the sharp angles of her dress from below, casting deep, theatrical, distorted shadows across the warped walls of the room, creating a stark contrast with the cold, eerie blue shadows of the mansion's interior.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996836",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47102eb8-b429-4ac1-b173-d81b6ea9ff96/original=true/47102eb8-b429-4ac1-b173-d81b6ea9ff96.jpeg",
+      "model_version_ids": [
+        3091481,
+        3113897,
+        3177668,
+        3416242
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1707751186,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538344+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1d4447aabd8b287d599b11676c44ef798354318e0d1871c5ba42d641e0508dcf",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996836 architecture ai-image-prompts a highly stylized, gothic illustration with flat colors, sharp quirky shapes, and a textured, hand-drawn aesthetic reminiscent of tim burton. a striking vampire woman stands holding an ornate, dark metal candelabra inside the grand, decaying foyer of a crooked gothic mansion. 1girl, solo, a beautiful young european student with long red-brown hair with loose curtain bangs framing her face, she has a very cute face with llight brow eyes. she has a slightly pale skin and only a few freckles over her cheeks, rosy cheeks, slightly dark lips, lip gloss, seamless skin, parted lips, black and gold earrings in her pale, thin hands, she holds a dark, twisted metal candelabra. the candelabra features curling, vine-like arms holding five tall, white candles with thick, melting wax and bright orange flames. a small, stylized black spider hangs from a single thread beneath the metal arms, and a dusty spiderweb stretches between the dark curves. the interior of the mansion surrounds her with wildly crooked wooden beams, peeling dark damask wallpaper, heavy dusty velvet curtains, and a twisted, asymmetrical staircase rising into the shadows. tall, narrow arched windows in the background reveal a cold, moody teal night sky. the warm, flickering orange light from the candelabra strongly illuminates her pale face and the sharp angles of her dress from below, casting deep, theatrical, distorted shadows across the warped walls of the room, creating a stark contrast with the cold, eerie blue shadows of the mansion's interior. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996836",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47102eb8-b429-4ac1-b173-d81b6ea9ff96/original=true/47102eb8-b429-4ac1-b173-d81b6ea9ff96.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151990846",
+      "title": "Civitai prompt 151990846",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Krusier_Art, masterpiece, best quality, a stylized anime character with wild, voluminous white hair framed by teal streaks stares intently forward, their face marked by striking heterochromatic eyes—one glowing cyan, the other pink, a small diamond highlight sits on the nose, and a faint scar traces the cheek, the figure wears dark, ribbed armor-like clothing edged with gold bands and pale green accents, gripping a luminous white blade that cuts diagonally across the composition, its hilt erupting in a brilliant burst of mint-green light, the background explodes into a dynamic collage of burnt orange, deep teal, and black, scattered with paint splatters, angular shards, golden ribbons, and star-like sparkles, sharp diagonal lines and fragmented geometric shapes radiate outward, creating a sense of motion and energy, the overall aesthetic blends manga-style character design with abstract, textured illustration, evoking a dramatic, battle-ready atmosphere,",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151990846",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/174934b3-a1fd-4d07-b16f-b3935423ae49/original=true/174934b3-a1fd-4d07-b16f-b3935423ae49.jpeg",
+      "model": "openmoss/MOSS-Image-SFT",
+      "model_version_ids": [],
+      "width": 1080,
+      "height": 1920,
+      "negative_prompt": "photorealism, semi-realism, 3D render, CGI, text, logo, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538362+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "4f996dede6d4e0fbd7d4da7f1e2c3b98d7e3e94a64e55b01c1bb502e76fdbcd6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151990846 image ai-image-prompts krusier_art, masterpiece, best quality, a stylized anime character with wild, voluminous white hair framed by teal streaks stares intently forward, their face marked by striking heterochromatic eyes—one glowing cyan, the other pink, a small diamond highlight sits on the nose, and a faint scar traces the cheek, the figure wears dark, ribbed armor-like clothing edged with gold bands and pale green accents, gripping a luminous white blade that cuts diagonally across the composition, its hilt erupting in a brilliant burst of mint-green light, the background explodes into a dynamic collage of burnt orange, deep teal, and black, scattered with paint splatters, angular shards, golden ribbons, and star-like sparkles, sharp diagonal lines and fragmented geometric shapes radiate outward, creating a sense of motion and energy, the overall aesthetic blends manga-style character design with abstract, textured illustration, evoking a dramatic, battle-ready atmosphere, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151990846",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/174934b3-a1fd-4d07-b16f-b3935423ae49/original=true/174934b3-a1fd-4d07-b16f-b3935423ae49.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996802",
+      "title": "Civitai prompt 151996802",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A 24-year-old woman with medium-length, meticulously styled hair, stands within a controlled studio setting, bathed in soft, diffused light. Her slender physique is partially adorned, revealing the delicate curve of her collarbone and a glimpse of her upper back. She wears a flowing, charcoal grey velvet gown that partially conceals her legs, hinting at the form beneath. Antique silver gears, polished to a muted sheen, are delicately interwoven into the fabric around her wrist, cascading down her forearm. Her porcelain-like skin glows under the key light, subtly airbrushed to emphasize texture. She holds a miniature brass chronometer in her hand, her fingers tracing its intricate details with quiet contemplation. Her gaze is fixed on a distant point, conveying a sense of serene introspection rather than invitation. A muted burgundy porcelain mask, intricately detailed with clockwork patterns, rests partially on her face, obscuring one eye. The composition is balanced, utilizing negative space to enhance the sense of isolation and highlighting the interplay between her form and the mechanical elements. The overall atmosphere is timeless, otherworldly, and imbued with a subtle melancholy, evoking a sense of quiet beauty. Shot with an 85mm prime lens, shallow depth of field, eye-level camera angle. The color palette is dominated by antique ivory, champagne, brushed silver, and deep golds. The lighting emphasizes texture and creates a luminous quality, minimizing shadows. This is a study of form and function, a delicate balance of humanity and technology. <lora:RealisticSnapshotKrea2V2:0.6>",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996802",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/90d19ab8-07e8-45ba-bd35-c8cf6e7ba3e1/original=true/90d19ab8-07e8-45ba-bd35-c8cf6e7ba3e1.jpeg",
+      "model": "gonzaLomoKrea2_v50_fp8.safetensors",
+      "model_version_ids": [
+        3297338,
+        3371723
+      ],
+      "width": 1968,
+      "height": 1104,
+      "seed": 6801877839965068000,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538391+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "014b85dc9dc1893b1bef55d359f1f617ff3c2441843c7830912d01d58742708b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996802 image ai-image-prompts a 24-year-old woman with medium-length, meticulously styled hair, stands within a controlled studio setting, bathed in soft, diffused light. her slender physique is partially adorned, revealing the delicate curve of her collarbone and a glimpse of her upper back. she wears a flowing, charcoal grey velvet gown that partially conceals her legs, hinting at the form beneath. antique silver gears, polished to a muted sheen, are delicately interwoven into the fabric around her wrist, cascading down her forearm. her porcelain-like skin glows under the key light, subtly airbrushed to emphasize texture. she holds a miniature brass chronometer in her hand, her fingers tracing its intricate details with quiet contemplation. her gaze is fixed on a distant point, conveying a sense of serene introspection rather than invitation. a muted burgundy porcelain mask, intricately detailed with clockwork patterns, rests partially on her face, obscuring one eye. the composition is balanced, utilizing negative space to enhance the sense of isolation and highlighting the interplay between her form and the mechanical elements. the overall atmosphere is timeless, otherworldly, and imbued with a subtle melancholy, evoking a sense of quiet beauty. shot with an 85mm prime lens, shallow depth of field, eye-level camera angle. the color palette is dominated by antique ivory, champagne, brushed silver, and deep golds. the lighting emphasizes texture and creates a luminous quality, minimizing shadows. this is a study of form and function, a delicate balance of humanity and technology. <lora:realisticsnapshotkrea2v2:0.6> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996802",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/90d19ab8-07e8-45ba-bd35-c8cf6e7ba3e1/original=true/90d19ab8-07e8-45ba-bd35-c8cf6e7ba3e1.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996381",
+      "title": "Civitai prompt 151996381",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "liquid_chrome_sculpture, empty scene, vertical architectural photograph on a 35mm lens. A concert grand piano with its lid propped open in the center of a minimalist concrete gallery, sculpted completely from thick, fluid liquid chrome pooling like heavy mercury across the floor. Cool overcast skylight reflects in crisp curved gradients across the metallic body and keys, 35mm film grain.",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996381",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/17e038b9-9709-462c-9e08-123acce13877/original=true/17e038b9-9709-462c-9e08-123acce13877.jpeg",
+      "model_version_ids": [
+        3072332,
+        3510320
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1247972376,
+      "negative_prompt": "(anime:1.2), (illustration:1.2), (3d render:1.1), CGI, plastic, matte grey paint, flat lighting, blown-out highlights, beauty filter, airbrushed, bad anatomy, deformed hands, extra fingers, low resolution, blurry",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538400+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "67dc713f294e6aab6e6192631d34f9cf42900202a9e1373b2744b3ce150e71d0",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996381 image ai-image-prompts liquid_chrome_sculpture, empty scene, vertical architectural photograph on a 35mm lens. a concert grand piano with its lid propped open in the center of a minimalist concrete gallery, sculpted completely from thick, fluid liquid chrome pooling like heavy mercury across the floor. cool overcast skylight reflects in crisp curved gradients across the metallic body and keys, 35mm film grain. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996381",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/17e038b9-9709-462c-9e08-123acce13877/original=true/17e038b9-9709-462c-9e08-123acce13877.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996753",
+      "title": "Civitai prompt 151996753",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Digital illustration of masterpiece,best quality,amazing quality,absurdres,  Retro cel animation style,hand-painted background, visible cel lines, muted  palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic,\n1girl, soft natural beauty, expressive big green eyes, straight bangs slightly parted, red hair tied back loosely with some loose strands framing the face, casual hairstyle, pretty, sneakers, multiple views, reference sheet, turnaround,School uniform, rough ink sketch, digital layers",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996753",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47758703-a3ff-46c0-bb24-1c70ed02e48b/original=true/47758703-a3ff-46c0-bb24-1c70ed02e48b.jpeg",
+      "model_version_ids": [
+        3072332,
+        3128819,
+        3192089,
+        3393550,
+        3425468,
+        3453149,
+        3456751
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1785861047,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538408+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "68e9a678739b26850e6a55c503a774eb6a7be03e06fcf9a924fdd02952cc1734",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996753 image ai-image-prompts digital illustration of masterpiece,best quality,amazing quality,absurdres, retro cel animation style,hand-painted background, visible cel lines, muted palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic, 1girl, soft natural beauty, expressive big green eyes, straight bangs slightly parted, red hair tied back loosely with some loose strands framing the face, casual hairstyle, pretty, sneakers, multiple views, reference sheet, turnaround,school uniform, rough ink sketch, digital layers civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996753",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47758703-a3ff-46c0-bb24-1c70ed02e48b/original=true/47758703-a3ff-46c0-bb24-1c70ed02e48b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996752",
+      "title": "Civitai prompt 151996752",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Digital illustration of masterpiece,best quality,amazing quality,absurdres,  Retro cel animation style,hand-painted, visible cel lines, muted  palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic,\n1girl, soft natural beauty, expressive big green eyes, straight bangs slightly parted, red hair tied back loosely with some loose strands framing the face, casual hairstyle, pretty, sneakers, multiple views, reference sheet, turnaround,School uniform, rough ink sketch, digital layers",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996752",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/85873b96-e0f5-4ce3-b70c-789900ef00e5/original=true/85873b96-e0f5-4ce3-b70c-789900ef00e5.jpeg",
+      "model_version_ids": [
+        3072332,
+        3128819,
+        3192089,
+        3393550,
+        3425468,
+        3453149,
+        3456751
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 2053363433,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538416+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9d0e2e29034627f1c0a3734df84a8dfa3442cd406a70fcf2aca03640397aa87c",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996752 image ai-image-prompts digital illustration of masterpiece,best quality,amazing quality,absurdres, retro cel animation style,hand-painted, visible cel lines, muted palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic, 1girl, soft natural beauty, expressive big green eyes, straight bangs slightly parted, red hair tied back loosely with some loose strands framing the face, casual hairstyle, pretty, sneakers, multiple views, reference sheet, turnaround,school uniform, rough ink sketch, digital layers civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996752",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/85873b96-e0f5-4ce3-b70c-789900ef00e5/original=true/85873b96-e0f5-4ce3-b70c-789900ef00e5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996750",
+      "title": "Civitai prompt 151996750",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Digital illustration of a retro cel animation character reference sheet, hand-painted with visible cel lines and a muted, vintage 1990s palette.\nA young girl with soft natural beauty, expressive large green eyes, straight bangs slightly parted, and red hair tied back loosely with a few loose strands framing her face.\nShe wears a standard school uniform and casual sneakers. The composition is a clean three-view turnaround (front, side, back) on a plain off-white background.\nSoft, even studio lighting from above; gentle, low-contrast illumination with a warm film-grain texture.\nRough ink sketch lines with visible brush strokes, subtle digital layering on a textured paper surface.\nDigital layers, vintage animation frame aesthetic, expressive character design.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996750",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e1bc456-b975-4d1c-a41b-752306d077a4/original=true/2e1bc456-b975-4d1c-a41b-752306d077a4.jpeg",
+      "model_version_ids": [
+        3072332,
+        3128819,
+        3192089,
+        3393550,
+        3425468,
+        3453149,
+        3456751
+      ],
+      "width": 1184,
+      "height": 896,
+      "seed": 1037813329,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538428+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "814c98f7afd6967d41cab148806ffa0cf22f6943e71326d80ce7baa0acfa65ec",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996750 image ai-image-prompts digital illustration of a retro cel animation character reference sheet, hand-painted with visible cel lines and a muted, vintage 1990s palette. a young girl with soft natural beauty, expressive large green eyes, straight bangs slightly parted, and red hair tied back loosely with a few loose strands framing her face. she wears a standard school uniform and casual sneakers. the composition is a clean three-view turnaround (front, side, back) on a plain off-white background. soft, even studio lighting from above; gentle, low-contrast illumination with a warm film-grain texture. rough ink sketch lines with visible brush strokes, subtle digital layering on a textured paper surface. digital layers, vintage animation frame aesthetic, expressive character design. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996750",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e1bc456-b975-4d1c-a41b-752306d077a4/original=true/2e1bc456-b975-4d1c-a41b-752306d077a4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996597",
+      "title": "Civitai prompt 151996597",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Photorealistic portrait of a 34-year-old woman embodying 'The Obsidian Bloom: Petrochemical Reverie.' She stands amidst a blurred industrial backdrop of gleaming black pipes and reflective metal surfaces, rendered with shallow depth of field. Dramatic, directional lighting casts harsh, fluorescent highlights across her smooth, slightly oiled skin, contrasting with the rough texture of a repurposed canvas jumpsuit partially exposing her shoulder and the curve of her neck. Her hair is sleek, pulled back tightly with metallic accents, showcasing sharp angles. Bold, graphic makeup featuring black and gunmetal geometric shapes emphasizes her eyes, and a subtle oil-slick iridescence catches the light. She wears a single, black leather glove on one hand, the other resting lightly on a polished steel plate. Her gaze is direct, stoic, conveying quiet strength and a hint of melancholy. A single carabiner clip hangs delicately from her jumpsuit, adding a subtle industrial detail. The composition utilizes the rule of thirds, with negative space around her emphasizing isolation. The color palette is predominantly black, charcoal, and metallic silver, with iridescent accents. The overall mood is captivating, evoking industrial melancholy and provocative beauty. The image suggests a deep, primal allure within a manufactured world. The focus is on textures – the juxtaposition of ultra-smooth skin against weathered metal – and the interplay of light and shadow, revealing the form of her exposed shoulder and the subtle curve of her back. The scene is subtly erotic, hinting at vulnerability and resilience within an unforgiving landscape. Shot with an 85mm prime lens, highlighting detail and form. <lora:RealisticSnapshotKrea2V2:0.6>",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996597",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/73910b93-6607-4785-8170-d84212e2b5c7/original=true/73910b93-6607-4785-8170-d84212e2b5c7.jpeg",
+      "model": "gonzaLomoKrea2_v50_fp8.safetensors",
+      "model_version_ids": [
+        3297338,
+        3371723
+      ],
+      "width": 1968,
+      "height": 1104,
+      "seed": 3109696488843564000,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538456+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "894e91fdb589687488ec25abed9cb2ce16235d538bc978c50e04c7ab737a60df",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151996597 photography ai-image-prompts photorealistic portrait of a 34-year-old woman embodying 'the obsidian bloom: petrochemical reverie.' she stands amidst a blurred industrial backdrop of gleaming black pipes and reflective metal surfaces, rendered with shallow depth of field. dramatic, directional lighting casts harsh, fluorescent highlights across her smooth, slightly oiled skin, contrasting with the rough texture of a repurposed canvas jumpsuit partially exposing her shoulder and the curve of her neck. her hair is sleek, pulled back tightly with metallic accents, showcasing sharp angles. bold, graphic makeup featuring black and gunmetal geometric shapes emphasizes her eyes, and a subtle oil-slick iridescence catches the light. she wears a single, black leather glove on one hand, the other resting lightly on a polished steel plate. her gaze is direct, stoic, conveying quiet strength and a hint of melancholy. a single carabiner clip hangs delicately from her jumpsuit, adding a subtle industrial detail. the composition utilizes the rule of thirds, with negative space around her emphasizing isolation. the color palette is predominantly black, charcoal, and metallic silver, with iridescent accents. the overall mood is captivating, evoking industrial melancholy and provocative beauty. the image suggests a deep, primal allure within a manufactured world. the focus is on textures – the juxtaposition of ultra-smooth skin against weathered metal – and the interplay of light and shadow, revealing the form of her exposed shoulder and the subtle curve of her back. the scene is subtly erotic, hinting at vulnerability and resilience within an unforgiving landscape. shot with an 85mm prime lens, highlighting detail and form. <lora:realisticsnapshotkrea2v2:0.6> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996597",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/73910b93-6607-4785-8170-d84212e2b5c7/original=true/73910b93-6607-4785-8170-d84212e2b5c7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151996542",
+      "title": "Civitai prompt 151996542",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "PRP34ST, 3d stylized digital render, octane render look, subsurface scattering skin shader, cinematic lighting, (high saturation, vibrant colors:1.2), (bright lighting, high key lighting:1.2), vivid, rich colors, brightly lit, (1girl, solo, green eyes, hair behind ear, hair ornament, hairclip, hairpin, lips, orange hair, short hair, stud earrings, swept bangs), bedroom eyes, medium breasts, (light smile:0.5), (front view, facing viewer, looking at viewer, direct gaze, eye contact, frontal, from front, face forward),\n(wearing a blue shirt, capri pants, collarbone, leggings, long sleeves, midriff, midriff peek, no socks, pants, raglan sleeves, shirt, shoes, tight clothes, tight pants, two-tone shirt, white pants, white shoes, yoga pants), seductive cute pose: sitting relaxed on a large dark brown couch, body slightly leaning back, knees together but legs angled, one hand gently touching her cheek, other hand resting on the couch, looking up at viewer with playful smile, high angle shot from above, three-quarter view, looking down at her, emphasizing her face, cleavage and body, luxurious modern interior, warm ambient lighting mixed with soft highlights, cinematic lighting, strong specular reflections on her glossy skin and outfit, soft shadows, detailed fabric texture, masterpiece, best quality, ultra detailed, absurdres, sharp focus, glossy, seductive, perfect",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151996542",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7f8f1cd4-c40e-4f5e-8a6c-a78722e7d4f3/original=true/7f8f1cd4-c40e-4f5e-8a6c-a78722e7d4f3.jpeg",
+      "model_version_ids": [
+        3414934,
+        3461305,
+        3514440
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1100093823,
+      "negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, deformed, ugly, bad proportions, extra limbs, cloned face, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers, too many fingers, long neck, username, cartoon, 3d render (low quality), abs, defined abs, six pack, abdominal muscles, toned abs, muscular abs, visible abs, ripped abs, chiseled abs, muscle definition, toned stomach, athletic abs, overexposed, underexposed, flat lighting, deformed eyes, asymmetrical eyes, nipples, areola Slip, 2d, flat color, painting (medium), painterly, sketch, lineart, anime screencap, official art, worst quality, low quality, bad anatomy, (desaturated, washed out, dull colors:1.2), underexposed, dark, gloomy, low contrast, monochrome, muted colors, blurry background, cropped head, cut off head, head out of frame, top of head cut off, cropped hair, out of frame, bad framing, centered bust, logo",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T18:30:54.538472+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "73909c20ac974cff951e8f002305f7cbdaf835441adbaa9e15ac370b3971f6e7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151996542 architecture ai-image-prompts prp34st, 3d stylized digital render, octane render look, subsurface scattering skin shader, cinematic lighting, (high saturation, vibrant colors:1.2), (bright lighting, high key lighting:1.2), vivid, rich colors, brightly lit, (1girl, solo, green eyes, hair behind ear, hair ornament, hairclip, hairpin, lips, orange hair, short hair, stud earrings, swept bangs), bedroom eyes, medium breasts, (light smile:0.5), (front view, facing viewer, looking at viewer, direct gaze, eye contact, frontal, from front, face forward), (wearing a blue shirt, capri pants, collarbone, leggings, long sleeves, midriff, midriff peek, no socks, pants, raglan sleeves, shirt, shoes, tight clothes, tight pants, two-tone shirt, white pants, white shoes, yoga pants), seductive cute pose: sitting relaxed on a large dark brown couch, body slightly leaning back, knees together but legs angled, one hand gently touching her cheek, other hand resting on the couch, looking up at viewer with playful smile, high angle shot from above, three-quarter view, looking down at her, emphasizing her face, cleavage and body, luxurious modern interior, warm ambient lighting mixed with soft highlights, cinematic lighting, strong specular reflections on her glossy skin and outfit, soft shadows, detailed fabric texture, masterpiece, best quality, ultra detailed, absurdres, sharp focus, glossy, seductive, perfect civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151996542",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7f8f1cd4-c40e-4f5e-8a6c-a78722e7d4f3/original=true/7f8f1cd4-c40e-4f5e-8a6c-a78722e7d4f3.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-12T07:44:32.000782+00:00",
-  "prompt_count": 4129,
+  "generated_at": "2026-12-12T18:30:59.118550+00:00",
+  "prompt_count": 4147,
   "translation": {
     "language": "ar",
     "translated_count": 0,
     "skipped_count": 4106,
-    "failed_count": 23,
-    "updated_at": "2026-12-12T07:44:30Z"
+    "failed_count": 41,
+    "updated_at": "2026-12-12T18:30:58Z"
   }
 }
