@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -188908,15 +188908,745 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5f0ebdf3-9983-43ea-9981-1fbd0fad3ebc/original=true/5f0ebdf3-9983-43ea-9981-1fbd0fad3ebc.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-151951480",
+      "title": "Civitai prompt 151951480",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Taiga, slim, scar on nose, facial scar only, no scars on body,<lora:Taiga_XL_V10_ILL:1>, (multicolored hair,red hair and blonde hair:1.4),\nsolo, male focus,\nbare chest, exposed muscular torso,slim athletic physique,defined chest muscles,natural abdominal muscle definition,toned shoulders, defined arms,realistic male anatomy,\nwearing a plain white short-sleeved school uniform shirt, pure white shirt, solid white fabric, no patterns, no logos, black long trousers,belt,\n(all shirt buttons completely undone:1.4), fully unbuttoned shirt,   exposed bare shoulders, exposed upper chest, open neckline, relaxed disheveled school uniform style\nsitting naturally on a classroom chair, relaxed seated posture, both hands resting naturally on his thighs, natural arm position,\ncocky smirk, mischievous grin, arrogant look, defiant face, taunting eyes, rebellious expression,\n(waist up:1.4), upper body, character fills most of the frame, eye-level view,\ninside a clean classroom, classroom desks and chairs, large classroom windows,\n(strong morning sunlight streaming through the windows:1.4), bright sunlight illuminating the classroom, warm natural sunlight, distinct sunlight beams, sunlight falling across his face and upper body, bright airy atmosphere,\n(masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, intricate details, masterful composition",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951480",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b99c9600-8d14-4af4-8b41-47fe37813ea7/original=true/b99c9600-8d14-4af4-8b41-47fe37813ea7.jpeg",
+      "model_version_ids": [
+        1410435,
+        1492275
+      ],
+      "width": 768,
+      "height": 1344,
+      "seed": 2024165780,
+      "negative_prompt": "sketch, comic, meme, digits, poorly drawn, simple background, big head, watercolor, lowres, low detail, blurry, bad anatomy, bad proportions, deformed, deformed anatomy, deformed fingers, deformed arms, deformed hands, glitch, deformed face, necklace, collar, realistic, 3d, facial hair, bald, EasyNegativeV2, ng_deepnegative_v1_75t, female, girl, woman, breast, boobs, tits, vagina, pussy, poozle, extra fingers, deformed hands, polydactyl:1.5,scars on chest:1.2,\nbad proportions, malformed limbs,twisted arms, twisted legs, dislocated joints,unnatural pose, broken pose, distorted anatomy,extra arms, extra legs, missing hands, missing feet,deformed hands, deformed feet, mutated limbs, fused limbs:1.5",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.066917+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "35feefdb4fe9b361b2ee8612a530dfbf178943795ac5b07300b5480cd60f3f56",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151951480 food ai-image-prompts taiga, slim, scar on nose, facial scar only, no scars on body,<lora:taiga_xl_v10_ill:1>, (multicolored hair,red hair and blonde hair:1.4), solo, male focus, bare chest, exposed muscular torso,slim athletic physique,defined chest muscles,natural abdominal muscle definition,toned shoulders, defined arms,realistic male anatomy, wearing a plain white short-sleeved school uniform shirt, pure white shirt, solid white fabric, no patterns, no logos, black long trousers,belt, (all shirt buttons completely undone:1.4), fully unbuttoned shirt, exposed bare shoulders, exposed upper chest, open neckline, relaxed disheveled school uniform style sitting naturally on a classroom chair, relaxed seated posture, both hands resting naturally on his thighs, natural arm position, cocky smirk, mischievous grin, arrogant look, defiant face, taunting eyes, rebellious expression, (waist up:1.4), upper body, character fills most of the frame, eye-level view, inside a clean classroom, classroom desks and chairs, large classroom windows, (strong morning sunlight streaming through the windows:1.4), bright sunlight illuminating the classroom, warm natural sunlight, distinct sunlight beams, sunlight falling across his face and upper body, bright airy atmosphere, (masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, intricate details, masterful composition civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951480",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b99c9600-8d14-4af4-8b41-47fe37813ea7/original=true/b99c9600-8d14-4af4-8b41-47fe37813ea7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951466",
+      "title": "Civitai prompt 151951466",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Taiga, slim, scar on nose, facial scar only, no scars on body,<lora:Taiga_XL_V10_ILL:1>, (multicolored hair,red hair and blonde hair:1.4),\nsolo, male focus,\nbare chest, exposed muscular torso,slim athletic physique,defined chest muscles,natural abdominal muscle definition,toned shoulders, defined arms,realistic male anatomy,\nwearing a plain white short-sleeved school uniform shirt, pure white shirt, solid white fabric, no patterns, no logos, black long trousers,belt,\n(all shirt buttons completely undone:1.4), fully unbuttoned shirt, shirt worn completely open, shirt hanging loosely off both shoulders, exposed bare shoulders, exposed upper chest, open neckline, relaxed disheveled school uniform style\nsitting naturally on a classroom chair, relaxed seated posture, both hands resting naturally on his thighs, natural arm position,\ncocky smirk, mischievous grin, arrogant look, defiant face, taunting eyes, rebellious expression,\n(waist up:1.4), upper body, character fills most of the frame, eye-level view,\ninside a clean classroom, classroom desks and chairs, large classroom windows,\n(strong morning sunlight streaming through the windows:1.4), bright sunlight illuminating the classroom, warm natural sunlight, distinct sunlight beams, sunlight falling across his face and upper body, bright airy atmosphere,\n(masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, intricate details, masterful composition",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951466",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/528f8048-9c37-43a9-9af4-c3e4199b5ac6/original=true/528f8048-9c37-43a9-9af4-c3e4199b5ac6.jpeg",
+      "model_version_ids": [
+        1410435,
+        1492275
+      ],
+      "width": 768,
+      "height": 1344,
+      "seed": 970853641,
+      "negative_prompt": "sketch, comic, meme, digits, poorly drawn, simple background, big head, watercolor, lowres, low detail, blurry, bad anatomy, bad proportions, deformed, deformed anatomy, deformed fingers, deformed arms, deformed hands, glitch, deformed face, necklace, collar, realistic, 3d, facial hair, bald, EasyNegativeV2, ng_deepnegative_v1_75t, female, girl, woman, breast, boobs, tits, vagina, pussy, poozle, extra fingers, deformed hands, polydactyl:1.5,scars on chest:1.2,\nbad proportions, malformed limbs,twisted arms, twisted legs, dislocated joints,unnatural pose, broken pose, distorted anatomy,extra arms, extra legs, missing hands, missing feet,deformed hands, deformed feet, mutated limbs, fused limbs:1.5",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.066960+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "17fa941035e28ed3fe69e675d3f9fb4799344ad993300e3387a62899c32dfaa2",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151951466 food ai-image-prompts taiga, slim, scar on nose, facial scar only, no scars on body,<lora:taiga_xl_v10_ill:1>, (multicolored hair,red hair and blonde hair:1.4), solo, male focus, bare chest, exposed muscular torso,slim athletic physique,defined chest muscles,natural abdominal muscle definition,toned shoulders, defined arms,realistic male anatomy, wearing a plain white short-sleeved school uniform shirt, pure white shirt, solid white fabric, no patterns, no logos, black long trousers,belt, (all shirt buttons completely undone:1.4), fully unbuttoned shirt, shirt worn completely open, shirt hanging loosely off both shoulders, exposed bare shoulders, exposed upper chest, open neckline, relaxed disheveled school uniform style sitting naturally on a classroom chair, relaxed seated posture, both hands resting naturally on his thighs, natural arm position, cocky smirk, mischievous grin, arrogant look, defiant face, taunting eyes, rebellious expression, (waist up:1.4), upper body, character fills most of the frame, eye-level view, inside a clean classroom, classroom desks and chairs, large classroom windows, (strong morning sunlight streaming through the windows:1.4), bright sunlight illuminating the classroom, warm natural sunlight, distinct sunlight beams, sunlight falling across his face and upper body, bright airy atmosphere, (masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, intricate details, masterful composition civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951466",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/528f8048-9c37-43a9-9af4-c3e4199b5ac6/original=true/528f8048-9c37-43a9-9af4-c3e4199b5ac6.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951463",
+      "title": "Civitai prompt 151951463",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Taiga, slim, scar on nose, facial scar only, no scars on body,<lora:Taiga_XL_V10_ILL:1>, (multicolored hair,red hair and blonde hair:1.4),\nsolo, male focus,\nbare chest, exposed muscular torso, slim athletic physique, defined chest muscles, natural abdominal muscle definition, toned shoulders, defined arms, realistic male anatomy,\nwearing a plain white short-sleeved school uniform shirt, pure white shirt, solid white fabric, no patterns, no logos, black long trousers, belt,abs,\n(all shirt buttons completely undone:1.4), fully unbuttoned shirt, shirt worn open, shirt hanging naturally on both sides of the torso, exposed upper chest, untucked shirt, shirt hem hanging freely outside the trousers, shirt sleeves covering both shoulders,\nsitting naturally on a classroom chair, relaxed seated posture,\n(both arms raised overhead:1.4), (stretching both arms upward:1.4), natural morning stretching pose, arms extended upward, relaxed stretching posture,\n(yawning:1.5), (mouth wide open while yawning:1.4), sleepy expression, eyes nearly closed, drowsy eyes, relaxed facial muscles, just woke up, natural tired expression,\nfull body,character fills most of the frame, eye-level view,\ninside a clean classroom, classroom desks and chairs, large classroom windows,\n(strong morning sunlight streaming through the windows:1.4), bright sunlight illuminating the classroom, warm natural sunlight, distinct sunlight beams, sunlight falling across his face and upper body, bright airy atmosphere,\n(masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, intricate details, masterful composition",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951463",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3b186a69-f1df-4cb0-a6f8-647240def12e/original=true/3b186a69-f1df-4cb0-a6f8-647240def12e.jpeg",
+      "model_version_ids": [
+        1410435,
+        1492275
+      ],
+      "width": 768,
+      "height": 1344,
+      "seed": 1361223008,
+      "negative_prompt": "sketch, comic, meme, digits, poorly drawn, simple background, big head, watercolor, lowres, low detail, blurry, bad anatomy, bad proportions, deformed, deformed anatomy, deformed fingers, deformed arms, deformed hands, glitch, deformed face, necklace, collar, realistic, 3d, facial hair, bald, EasyNegativeV2, ng_deepnegative_v1_75t, female, girl, woman, breast, boobs, tits, vagina, pussy, poozle, extra fingers, deformed hands, polydactyl:1.5,scars on chest:1.2,\nbad proportions, malformed limbs,twisted arms, twisted legs, dislocated joints,unnatural pose, broken pose, distorted anatomy,extra arms, extra legs, missing hands, missing feet,deformed hands, deformed feet, mutated limbs, fused limbs:1.5",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.066988+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1dec4c30378caaf5147d226fa8d46ae5a1e78eef7d801bc476ac49da51b115b8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951463 image ai-image-prompts taiga, slim, scar on nose, facial scar only, no scars on body,<lora:taiga_xl_v10_ill:1>, (multicolored hair,red hair and blonde hair:1.4), solo, male focus, bare chest, exposed muscular torso, slim athletic physique, defined chest muscles, natural abdominal muscle definition, toned shoulders, defined arms, realistic male anatomy, wearing a plain white short-sleeved school uniform shirt, pure white shirt, solid white fabric, no patterns, no logos, black long trousers, belt,abs, (all shirt buttons completely undone:1.4), fully unbuttoned shirt, shirt worn open, shirt hanging naturally on both sides of the torso, exposed upper chest, untucked shirt, shirt hem hanging freely outside the trousers, shirt sleeves covering both shoulders, sitting naturally on a classroom chair, relaxed seated posture, (both arms raised overhead:1.4), (stretching both arms upward:1.4), natural morning stretching pose, arms extended upward, relaxed stretching posture, (yawning:1.5), (mouth wide open while yawning:1.4), sleepy expression, eyes nearly closed, drowsy eyes, relaxed facial muscles, just woke up, natural tired expression, full body,character fills most of the frame, eye-level view, inside a clean classroom, classroom desks and chairs, large classroom windows, (strong morning sunlight streaming through the windows:1.4), bright sunlight illuminating the classroom, warm natural sunlight, distinct sunlight beams, sunlight falling across his face and upper body, bright airy atmosphere, (masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, intricate details, masterful composition civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951463",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3b186a69-f1df-4cb0-a6f8-647240def12e/original=true/3b186a69-f1df-4cb0-a6f8-647240def12e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951549",
+      "title": "Civitai prompt 151951549",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Candid medium shot of realistic, Korean woman with short dark brown bob hair, dancing energetically in a crowded nightclub, looking back over her shoulder at the camera with a bright radiant smile, wearing a form-fitting deep burgundy velvet spaghetti-strap dress and a thin black choker, vibrant purple and blue neon club lighting, volumetric spotlights, laser beams, slight motion blur in the background, blurred dancing crowd, 35mm lens, f/1.4, natural skin texture with subtle sheen, realistic nightlife photography",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951549",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/edd4a7e4-6a53-4a40-8519-42445d216f19/original=true/edd4a7e4-6a53-4a40-8519-42445d216f19.jpeg",
+      "model_version_ids": [
+        3066073,
+        3072332,
+        3174267
+      ],
+      "width": 1152,
+      "height": 2048,
+      "seed": 1346800554,
+      "negative_prompt": "plastic skin, overly smooth skin, static pose, stiff body, bad anatomy, deformed hands, extra fingers, distorted face, blurry face, low light noise, grainy, cartoon, 3d render, watermark, text",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067003+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6beb8f931bd13c02585d8727d244b257fcb3100c05a04baab130ee28a9e98d0f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951549 image ai-image-prompts candid medium shot of realistic, korean woman with short dark brown bob hair, dancing energetically in a crowded nightclub, looking back over her shoulder at the camera with a bright radiant smile, wearing a form-fitting deep burgundy velvet spaghetti-strap dress and a thin black choker, vibrant purple and blue neon club lighting, volumetric spotlights, laser beams, slight motion blur in the background, blurred dancing crowd, 35mm lens, f/1.4, natural skin texture with subtle sheen, realistic nightlife photography civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951549",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/edd4a7e4-6a53-4a40-8519-42445d216f19/original=true/edd4a7e4-6a53-4a40-8519-42445d216f19.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951560",
+      "title": "Civitai prompt 151951560",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A cinematic, hyper-realistic oil painting with a tactile, photorealistic finish. A vertical composition emphasizing a wondrous extreme scale contrast. In the lower left foreground, a tiny young girl wearing a vibrant red coat stands on a sunlit grassy hill dotted with realistic yellow and orange wildflowers. She looks up, gently reaching her small hand upward.\nDescending from the top right is a colossal, magnificent forest entity. The entity is a massive creature made of thick, realistic tree bark, green moss, and leaves. It wears a large, distinct wooden mask that rests directly over the front of its head as a separate shield, completely covering its face. The mask is a heavy object featuring deep, hollow eye holes and hyper-detailed carved swirls. The entity's massive hand reaches down, the tip of a giant, bark-textured finger gently touching the girl's raised hand. \nThe tiny girl, her red coat, the giant's fingertip, the separate wooden mask resting on its head, and the intricate textures of the bark and leaves on the giant's hand are captured in razor-sharp focus with photorealistic, lifelike textures.\nIn contrast, the lush, misty forest background, the soft, hazy sky, and the vast, gentle presence of the giant's leafy body are rendered with deep atmospheric perspective, volumetric fog, and intricate environmental details that fade smoothly into the distance.\nDramatic, cinematic lighting: a soft, magical, volumetric sunlight filters through the misty canopy, brightly illuminating the girl's red coat, the vivid wildflowers, and the rich, earthy, three-dimensional textures of the giant's wooden mask and leafy skin. Photorealistic soft shadows rest in the deep grooves of the bark and the dense foliage. Shot on 35mm lens, depth of field.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951560",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/217f3b01-597a-4aa6-9a20-edc155380f8d/original=true/217f3b01-597a-4aa6-9a20-edc155380f8d.jpeg",
+      "model_version_ids": [
+        3091481,
+        3113897,
+        3378645,
+        3416242
+      ],
+      "width": 928,
+      "height": 1152,
+      "seed": 1333120773,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067030+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "cc86dce07c3955b41adcce7051f03ec3a561694a2552ba710abc54251477b9a3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151951560 photography ai-image-prompts a cinematic, hyper-realistic oil painting with a tactile, photorealistic finish. a vertical composition emphasizing a wondrous extreme scale contrast. in the lower left foreground, a tiny young girl wearing a vibrant red coat stands on a sunlit grassy hill dotted with realistic yellow and orange wildflowers. she looks up, gently reaching her small hand upward. descending from the top right is a colossal, magnificent forest entity. the entity is a massive creature made of thick, realistic tree bark, green moss, and leaves. it wears a large, distinct wooden mask that rests directly over the front of its head as a separate shield, completely covering its face. the mask is a heavy object featuring deep, hollow eye holes and hyper-detailed carved swirls. the entity's massive hand reaches down, the tip of a giant, bark-textured finger gently touching the girl's raised hand. the tiny girl, her red coat, the giant's fingertip, the separate wooden mask resting on its head, and the intricate textures of the bark and leaves on the giant's hand are captured in razor-sharp focus with photorealistic, lifelike textures. in contrast, the lush, misty forest background, the soft, hazy sky, and the vast, gentle presence of the giant's leafy body are rendered with deep atmospheric perspective, volumetric fog, and intricate environmental details that fade smoothly into the distance. dramatic, cinematic lighting: a soft, magical, volumetric sunlight filters through the misty canopy, brightly illuminating the girl's red coat, the vivid wildflowers, and the rich, earthy, three-dimensional textures of the giant's wooden mask and leafy skin. photorealistic soft shadows rest in the deep grooves of the bark and the dense foliage. shot on 35mm lens, depth of field. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951560",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/217f3b01-597a-4aa6-9a20-edc155380f8d/original=true/217f3b01-597a-4aa6-9a20-edc155380f8d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951538",
+      "title": "Civitai prompt 151951538",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, very aesthetic, absurdres, solo,\n<lora:ANI-OCEdd:1.0>\nOCEdd, 1boy, male focus, short hair, orange hair, freckles, blue eyes,\nLeaning against a weathered stone pillar with arms loosely crossed, wearing a sophisticated dark leather adventurer outfit with silver clasps, layered fabric and a dramatic hooded mantle, the grand interior of an abandoned gothic cathedral with shattered stained-glass windows, symmetrical composition, cold moonlight illuminating drifting dust, subtle crimson reflections, cinematic dark fantasy lighting.\n<lora:Turbo-ANIMA-v4:1>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951538",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/29a1ae97-6e10-4c57-abb9-d90a8bd8968a/original=true/29a1ae97-6e10-4c57-abb9-d90a8bd8968a.jpeg",
+      "model": "azureCrimsonMixAnima_v10",
+      "model_version_ids": [
+        3264407,
+        3334160
+      ],
+      "width": 896,
+      "height": 1344,
+      "seed": 2277717277,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration, extra arms, extra legs, extra fingers, missing fingers, child, chibi, loli",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067044+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6a2615d45389554f59bc587ba792e356e6b87c68441982a65178050ec001427b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951538 architecture ai-image-prompts masterpiece, very aesthetic, absurdres, solo, <lora:ani-ocedd:1.0> ocedd, 1boy, male focus, short hair, orange hair, freckles, blue eyes, leaning against a weathered stone pillar with arms loosely crossed, wearing a sophisticated dark leather adventurer outfit with silver clasps, layered fabric and a dramatic hooded mantle, the grand interior of an abandoned gothic cathedral with shattered stained-glass windows, symmetrical composition, cold moonlight illuminating drifting dust, subtle crimson reflections, cinematic dark fantasy lighting. <lora:turbo-anima-v4:1> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951538",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/29a1ae97-6e10-4c57-abb9-d90a8bd8968a/original=true/29a1ae97-6e10-4c57-abb9-d90a8bd8968a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951534",
+      "title": "Civitai prompt 151951534",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, very aesthetic, highres, absurdres, newest, solo,<lora:Turbo-ANIMA-v4:1>\n<lora:ANI-OCEdd:1.0>\nOCEdd, 1boy, male focus, short hair, orange hair, freckles, blue eyes,\nA handsome young man with a cold and intimidating presence, standing with one shoulder resting against a rain-soaked brick wall, one hand buried in the pocket of his tailored black trousers, his head slightly lowered as his sharp gaze peers forward, wearing a fitted black turtleneck beneath a long charcoal overcoat, narrow city alley illuminated by distant neon signs, reflections shimmering across wet pavement, dramatic low-angle perspective, moody blue lighting contrasted by warm amber highlights, cinematic urban atmosphere, intricate environmental details, shallow depth of field",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951534",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/934c921e-0351-4eb6-89b0-f7297824746b/original=true/934c921e-0351-4eb6-89b0-f7297824746b.jpeg",
+      "model": "Lazt.safetensors_00001_",
+      "model_version_ids": [
+        3334160,
+        3494140
+      ],
+      "width": 896,
+      "height": 1344,
+      "seed": 1864348778,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration, extra arms, extra legs, extra fingers, missing fingers, child, chibi, loli",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067061+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5b29b2fad4828e64ae9ad941cb299b7b6e75c0eb91d6f0b588079343ef8eb59a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951534 image ai-image-prompts masterpiece, best quality, very aesthetic, highres, absurdres, newest, solo,<lora:turbo-anima-v4:1> <lora:ani-ocedd:1.0> ocedd, 1boy, male focus, short hair, orange hair, freckles, blue eyes, a handsome young man with a cold and intimidating presence, standing with one shoulder resting against a rain-soaked brick wall, one hand buried in the pocket of his tailored black trousers, his head slightly lowered as his sharp gaze peers forward, wearing a fitted black turtleneck beneath a long charcoal overcoat, narrow city alley illuminated by distant neon signs, reflections shimmering across wet pavement, dramatic low-angle perspective, moody blue lighting contrasted by warm amber highlights, cinematic urban atmosphere, intricate environmental details, shallow depth of field civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951534",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/934c921e-0351-4eb6-89b0-f7297824746b/original=true/934c921e-0351-4eb6-89b0-f7297824746b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951495",
+      "title": "Civitai prompt 151951495",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, very aesthetic, absurdres, solo,\n<lora:ANI-OCL0in4:1.0>\nOCL0in4, long hair, blonde hair, dark skin, grey eyes,\nSitting at a traditional Japanese tea house counter, one elbow resting on the wooden surface while holding a delicate ceramic teacup, wearing a refined dark kimono with subtle embroidered details, warm wooden interiors with shoji screens overlooking a Japanese courtyard, close three-quarter composition, soft golden candlelight mixed with cool moonlight, intimate shadows, sophisticated cinematic color grading.\n<lora:Turbo-ANIMA-v4:1>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951495",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/87a4f53d-ef68-4942-b62a-7d13e76294c1/original=true/87a4f53d-ef68-4942-b62a-7d13e76294c1.jpeg",
+      "model": "azureCrimsonMixAnima_v10",
+      "model_version_ids": [
+        3264407,
+        3334160
+      ],
+      "width": 896,
+      "height": 1344,
+      "seed": 417024885,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration, extra arms, extra legs, extra fingers, missing fingers, child, chibi, loli",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067074+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2e8a53a5d14e563542937c799d06f7052cf397c3bbd0e41e0ba791945ee0bcc7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951495 architecture ai-image-prompts masterpiece, very aesthetic, absurdres, solo, <lora:ani-ocl0in4:1.0> ocl0in4, long hair, blonde hair, dark skin, grey eyes, sitting at a traditional japanese tea house counter, one elbow resting on the wooden surface while holding a delicate ceramic teacup, wearing a refined dark kimono with subtle embroidered details, warm wooden interiors with shoji screens overlooking a japanese courtyard, close three-quarter composition, soft golden candlelight mixed with cool moonlight, intimate shadows, sophisticated cinematic color grading. <lora:turbo-anima-v4:1> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951495",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/87a4f53d-ef68-4942-b62a-7d13e76294c1/original=true/87a4f53d-ef68-4942-b62a-7d13e76294c1.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951415",
+      "title": "Civitai prompt 151951415",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "MASTERPIECE, BEST QUALITY, VERY AESTHETIC, ABSURDRES, SCENERY, DETAILED BACKGROUND, DETAILED HAIR, DEPTH OF FIELD, VOLUMETRIC LIGHTING, FURRY, ANTHRO, solo, high angle, dutch angle,\n1boy, caracal male, hazel eyes, beige fur, long ears, medium tail, caracal tail, ginger hair, slicked back hair, spiky hair, medium hair, goatee, toned body, slim body, black clothes, Victorian frock coat, silver buttons, white ruffled cravat, dark trousers, standing tall, composed noble posture, calm serious expression, dimly lit gothic cathedral interior, stained glass windows, flickering candles, shafts of cold moonlight, dust motes, dramatic chiaroscuro lighting,\ntsamill,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951415",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b19db647-da92-461b-bfd7-700c963bc6a8/original=true/b19db647-da92-461b-bfd7-700c963bc6a8.jpeg",
+      "model_version_ids": [
+        125843,
+        2746768,
+        2805959,
+        3096113
+      ],
+      "width": 1248,
+      "height": 1824,
+      "seed": 2093468129,
+      "negative_prompt": "worst quality, old, early, low quality, lowres, signature, username, logo, bad hands, mutated hands, watermark, extra fingers, bad anatomy, navel,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067088+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6431288dac174fb5f8dfd8156991d1ebb531adfbb781d4b3e37147e97a6d02e0",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951415 architecture ai-image-prompts masterpiece, best quality, very aesthetic, absurdres, scenery, detailed background, detailed hair, depth of field, volumetric lighting, furry, anthro, solo, high angle, dutch angle, 1boy, caracal male, hazel eyes, beige fur, long ears, medium tail, caracal tail, ginger hair, slicked back hair, spiky hair, medium hair, goatee, toned body, slim body, black clothes, victorian frock coat, silver buttons, white ruffled cravat, dark trousers, standing tall, composed noble posture, calm serious expression, dimly lit gothic cathedral interior, stained glass windows, flickering candles, shafts of cold moonlight, dust motes, dramatic chiaroscuro lighting, tsamill, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951415",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b19db647-da92-461b-bfd7-700c963bc6a8/original=true/b19db647-da92-461b-bfd7-700c963bc6a8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951402",
+      "title": "Civitai prompt 151951402",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A woman with long, dark wavy hair wears a turquoise thin-strapped top and holds a large pale-green, big-eared plush in a tan robe close to her face, puckering her lips toward it while looking at the camera. A ring and thin dark wristband are visible on her hand and wrist. The close, slightly angled portrait frames her upper body and the plush; other stuffed toys are scattered in the softly focused background. Strong red-orange light falls across the woman and plush, with cooler, dimmer light in the room.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951402",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/59749bd8-efd8-4541-aa2c-7f83771fc5f3/original=true/59749bd8-efd8-4541-aa2c-7f83771fc5f3.jpeg",
+      "model": "kromoss_bf16.safetensors",
+      "model_version_ids": [],
+      "width": 2496,
+      "height": 3360,
+      "seed": 2980504383919860,
+      "negative_prompt": "(overexposed, illustration, cartoon eyes, cartoon,render,pixar, plastic skin, airbrushed skin,ai filter,edited photo,blown out highlights, child, kid, teen, shiny skin. acne:1.35), chubby face, fat face, butt chin, cleft chin, blown out highlights, distorted.bokeh.over-processed.airbrushed.unrealistic skin.plastic skin.waxy skin.waxy appearance.porcelain skin.synthetic.fake.artificial.unnatural lighting.doll-like.CGI.oversaturated.",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067102+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ae617e17cdc48bfdfd1b1910bf78e297ababeb5934b0a836b94d06a84957d077",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951402 image ai-image-prompts a woman with long, dark wavy hair wears a turquoise thin-strapped top and holds a large pale-green, big-eared plush in a tan robe close to her face, puckering her lips toward it while looking at the camera. a ring and thin dark wristband are visible on her hand and wrist. the close, slightly angled portrait frames her upper body and the plush; other stuffed toys are scattered in the softly focused background. strong red-orange light falls across the woman and plush, with cooler, dimmer light in the room. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951402",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/59749bd8-efd8-4541-aa2c-7f83771fc5f3/original=true/59749bd8-efd8-4541-aa2c-7f83771fc5f3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151950969",
+      "title": "Civitai prompt 151950969",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "1boy, Hiro, slim, orange hair, ember eyes, <lora:Hiro_XL_V10_ILL:1.2>,\nsolo, male focus,\n exposed muscular torso,slim athletic physique,defined chest muscles,natural abdominal muscle definition,toned shoulders, defined arms,realistic male anatomy,\n1boy, male focus, solo,charcoal gray suit, light gray tailored coat, gray formal suit, structured silhouette,beige inner vest, cream beige accents, light beige dress shirt, taupe color details, subtle warm neutral tones, gray and beige color palette, beige pocket square, elegant gray formal suit design,\ncowboy shot, eye level, editorial photography, fashion magazine style, photoshoot, cinematic framing, rule of thirds,\nsitting on a hotel room sofa after a formal banquet,\nconfident smile, self-assured smile, relaxed confident expression, calm eyes, composed expression,\nleaning back against the sofa, upper body relaxed, relaxed shoulders,\nboth arms spread apart, both arms extended outward along the sofa,\nboth hands resting on the sofa, hands placed on the sofa cushions beside him,\nopen relaxed posture, confident body language, relaxed seated pose,\ntop shirt buttons undone, shirt collar open, open dress shirt collar, upper chest exposed, visible chest muscle definition, subtle pectoral muscle lines, natural chest contours,\nslightly loosened dress shirt, slightly disheveled formal attire, suit jacket relaxed and slightly open,\nluxurious hotel room, elegant upscale hotel interior, comfortable hotel sofa, refined hotel lounge area, warm bedside lighting, elegant interior decorations, large hotel room, sophisticated atmosphere,\npost-banquet atmosphere, quiet hotel room, peaceful late-night atmosphere, feeling of returning to the hotel after a long formal event,\nsoft warm ambient lighting, diffused light, soft shadows, gentle highlights, shallow depth of field, sharp focus on subject, blurred background,\n(masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, masterful composition, cinematic lighting",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151950969",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ca6ac19a-d8db-4c7d-be7d-86fa1bc8cc63/original=true/ca6ac19a-d8db-4c7d-be7d-86fa1bc8cc63.jpeg",
+      "model_version_ids": [
+        1410435,
+        1478722
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1875206147,
+      "negative_prompt": "sketch, comic, meme, digits, poorly drawn, simple background, big head, watercolor, lowres, low detail, blurry, bad anatomy, bad proportions, deformed, deformed anatomy, deformed fingers, deformed arms, deformed hands, glitch, deformed face, realistic, 3d, facial hair, bald, EasyNegativeV2, ng_deepnegative_v1_75t, female, girl, woman, breast, boobs, tits, vagina, pussy, poozle, extra fingers, deformed hands, polydactyl:1.5",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067127+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "19c3b3cdff33740ae7fbc70208a92933c78e5e3b7ad0c77d190ab5bdaf3f195e",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151950969 architecture ai-image-prompts 1boy, hiro, slim, orange hair, ember eyes, <lora:hiro_xl_v10_ill:1.2>, solo, male focus, exposed muscular torso,slim athletic physique,defined chest muscles,natural abdominal muscle definition,toned shoulders, defined arms,realistic male anatomy, 1boy, male focus, solo,charcoal gray suit, light gray tailored coat, gray formal suit, structured silhouette,beige inner vest, cream beige accents, light beige dress shirt, taupe color details, subtle warm neutral tones, gray and beige color palette, beige pocket square, elegant gray formal suit design, cowboy shot, eye level, editorial photography, fashion magazine style, photoshoot, cinematic framing, rule of thirds, sitting on a hotel room sofa after a formal banquet, confident smile, self-assured smile, relaxed confident expression, calm eyes, composed expression, leaning back against the sofa, upper body relaxed, relaxed shoulders, both arms spread apart, both arms extended outward along the sofa, both hands resting on the sofa, hands placed on the sofa cushions beside him, open relaxed posture, confident body language, relaxed seated pose, top shirt buttons undone, shirt collar open, open dress shirt collar, upper chest exposed, visible chest muscle definition, subtle pectoral muscle lines, natural chest contours, slightly loosened dress shirt, slightly disheveled formal attire, suit jacket relaxed and slightly open, luxurious hotel room, elegant upscale hotel interior, comfortable hotel sofa, refined hotel lounge area, warm bedside lighting, elegant interior decorations, large hotel room, sophisticated atmosphere, post-banquet atmosphere, quiet hotel room, peaceful late-night atmosphere, feeling of returning to the hotel after a long formal event, soft warm ambient lighting, diffused light, soft shadows, gentle highlights, shallow depth of field, sharp focus on subject, blurred background, (masterpiece:1.35), (very aesthetic, best quality:1.3), detailed shading, detailed skin, realistic shading, highly detailed, masterful composition, cinematic lighting civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151950969",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ca6ac19a-d8db-4c7d-be7d-86fa1bc8cc63/original=true/ca6ac19a-d8db-4c7d-be7d-86fa1bc8cc63.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151950148",
+      "title": "Civitai prompt 151950148",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "The camera is positioned directly in front at eye level, capturing the subject from the knees up. The scene features one woman alone. she has relaxed eyes, slightly raised eyebrows and parted lips. Rapunzel has extremely long, flowing golden blonde hair. She has large emerald green eyes, fair skin, delicate freckles across her nose and cheeks, and softly rounded facial features. She wears beige underbust corset worn over an opaque fitted blouse that fully covers her chest, yellow layered mini skirt. She is reclining on her back with both arms stretched overhead, one knee raised and angled outward. The setting is a lakeshore. The surroundings feature calm water, grassy bank and distant tree line. deep shadow lighting, subtle ambient illumination, naturally obscured background. Render the entire scene as a photorealistic live-action photograph. Depict any characters as real people with natural facial proportions, lifelike eyes, and subtle skin texture. Depict the scene as a true-to-life color photograph. Each material has its own recognizable texture and responds naturally to the light. Detailed Emotions and Expressions.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151950148",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3d5720ed-8998-4fd9-9dde-654745562430/original=true/3d5720ed-8998-4fd9-9dde-654745562430.jpeg",
+      "model": "lustify-v10-krea-turbo-fp8.safetensors",
+      "model_version_ids": [
+        3112728,
+        3132956,
+        3193133,
+        3203775
+      ],
+      "width": 4096,
+      "height": 6144,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067147+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "7aa1892f1287546d6ad08c46696e2d9f6c8dad78004cd619f749c707ea149ab9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151950148 image ai-image-prompts the camera is positioned directly in front at eye level, capturing the subject from the knees up. the scene features one woman alone. she has relaxed eyes, slightly raised eyebrows and parted lips. rapunzel has extremely long, flowing golden blonde hair. she has large emerald green eyes, fair skin, delicate freckles across her nose and cheeks, and softly rounded facial features. she wears beige underbust corset worn over an opaque fitted blouse that fully covers her chest, yellow layered mini skirt. she is reclining on her back with both arms stretched overhead, one knee raised and angled outward. the setting is a lakeshore. the surroundings feature calm water, grassy bank and distant tree line. deep shadow lighting, subtle ambient illumination, naturally obscured background. render the entire scene as a photorealistic live-action photograph. depict any characters as real people with natural facial proportions, lifelike eyes, and subtle skin texture. depict the scene as a true-to-life color photograph. each material has its own recognizable texture and responds naturally to the light. detailed emotions and expressions. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151950148",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3d5720ed-8998-4fd9-9dde-654745562430/original=true/3d5720ed-8998-4fd9-9dde-654745562430.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951269",
+      "title": "Civitai prompt 151951269",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A large dark red poinsettia bloom resting in a carved crystal ice chalice, with an ornate gold pitcher pouring thick, glossy amber caramel sauce over the sharp-edged crimson petals. The warm golden glow illuminates the translucent caramel as it cascades into long, viscous dripping strands suspended mid-air, pooling onto a frosted dark marble table. Studio macro photograph shot on Hasselblad X2D, 100mm lens, f/2.8. A royal winter still life in a dark candlelit ice palace, with fine white frost crystals dusting the petals and deep cold shadows contrasting against the luminous, sunlit quality of the caramel.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951269",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0b9e937f-9378-42cf-9f1d-a77a0005cd80/original=true/0b9e937f-9378-42cf-9f1d-a77a0005cd80.jpeg",
+      "model_version_ids": [
+        699279
+      ],
+      "width": 1216,
+      "height": 832,
+      "seed": 771008872,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067163+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e072e999bb353820881c4f77310134416e7f4d5ec0eff6587c654f9e375f8767",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951269 image ai-image-prompts a large dark red poinsettia bloom resting in a carved crystal ice chalice, with an ornate gold pitcher pouring thick, glossy amber caramel sauce over the sharp-edged crimson petals. the warm golden glow illuminates the translucent caramel as it cascades into long, viscous dripping strands suspended mid-air, pooling onto a frosted dark marble table. studio macro photograph shot on hasselblad x2d, 100mm lens, f/2.8. a royal winter still life in a dark candlelit ice palace, with fine white frost crystals dusting the petals and deep cold shadows contrasting against the luminous, sunlit quality of the caramel. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951269",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0b9e937f-9378-42cf-9f1d-a77a0005cd80/original=true/0b9e937f-9378-42cf-9f1d-a77a0005cd80.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151677360",
+      "title": "Civitai prompt 151677360",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Medium-wide shot from a slightly high angle in the manner of Anton Corbijn, of a beautiful 25-year-old woman with long, loose, tangled ash-blonde hair with grown-out dark roots and very pale skin with fine pores, completely barefoot with bare feet and toes clearly visible on cold bare floorboards, in an artistic pose sitting on the sill of a huge broken window with one knee drawn up, her arm wrapped around it and her head resting against the frame, in the top-floor room of an abandoned grand mansion with peeling blue wallpaper, a collapsed ceiling open to the sky, drifting curtains and a rain-wet city view beyond. Black-ink tattoos of stars, a crescent moon and a long delicate branch cover her arms and legs; her grey eyes look into the lens with a quiet, tired, tender expression. She wears a lace-trimmed white cotton nightshirt falling to mid-thigh, the cotton soft and faintly translucent in the light. Cold grey window light with a rim of pale gold gives a saturated palette of white, wallpaper blue, grey rain light and warm wood, strong tonal contrast. Gritty full-color photograph, coarse film grain, cinematic and moody, raw documentary rock-portrait composition.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151677360",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c6d5cbe2-b397-457b-a2c5-03504bef5125/original=true/c6d5cbe2-b397-457b-a2c5-03504bef5125.jpeg",
+      "model": "serendipity_v20",
+      "model_version_ids": [
+        3068874,
+        3110766,
+        3116962,
+        3238489
+      ],
+      "width": 1088,
+      "height": 1600,
+      "seed": 2323697826,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067183+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "275168623d6f32520e1527e506f3a32e24225dcabf461adbdde7212799c9bb42",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151677360 image ai-image-prompts medium-wide shot from a slightly high angle in the manner of anton corbijn, of a beautiful 25-year-old woman with long, loose, tangled ash-blonde hair with grown-out dark roots and very pale skin with fine pores, completely barefoot with bare feet and toes clearly visible on cold bare floorboards, in an artistic pose sitting on the sill of a huge broken window with one knee drawn up, her arm wrapped around it and her head resting against the frame, in the top-floor room of an abandoned grand mansion with peeling blue wallpaper, a collapsed ceiling open to the sky, drifting curtains and a rain-wet city view beyond. black-ink tattoos of stars, a crescent moon and a long delicate branch cover her arms and legs; her grey eyes look into the lens with a quiet, tired, tender expression. she wears a lace-trimmed white cotton nightshirt falling to mid-thigh, the cotton soft and faintly translucent in the light. cold grey window light with a rim of pale gold gives a saturated palette of white, wallpaper blue, grey rain light and warm wood, strong tonal contrast. gritty full-color photograph, coarse film grain, cinematic and moody, raw documentary rock-portrait composition. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151677360",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c6d5cbe2-b397-457b-a2c5-03504bef5125/original=true/c6d5cbe2-b397-457b-a2c5-03504bef5125.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151677359",
+      "title": "Civitai prompt 151677359",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Eye-level medium shot of a beautiful 25-year-old woman, completely barefoot, sitting on the edge of a quiet swimming pool at night with her legs hanging over the tiled lip, the pool walls glowing aquamarine from underwater lights and a second ghost exposure of rippling water light spreading across her dress and the dark sky, in the style of Erwin Blumenfeld's glamorous, surreal, poolside fashion photography with water light, reflections, double exposures and bold, saturated color against darkness, rendered in vivid, saturated, shifted color with aquamarine, hot pink, deep blue and white. She has smooth fair skin with natural pores and fine peach fuzz striped with rippling caustic light, clear blue eyes with a languid, direct look into the lens, glossy hot-pink lips and thick brunette hair in glossy chestnut-brown waves slicked back and damp. She wears a ruched satin mini dress in hot pink with a single strap over one shoulder, a gathered, fitted bodice and a short skirt, the glossy satin catching sliding ripples of aquamarine light. Her bare feet are fully visible dangling over the pool edge with slender toes and arches, a wet footprint on the tile beside her and the turquoise light dancing across her soles. Around her, a rectangular pool of luminous turquoise water with white tile edges, a row of white lounge chairs in the background, tall palm silhouettes against a deep blue night sky, a glass of pink cocktail on the tile beside her, a ghosted veil of rippling light patterns across the dark sky and a thin line of solarized pink tracing her silhouette create a cool, shimmering, nocturnal space. Cool, glowing aquamarine light from the pool below with warm pink accents from a neon sign out of frame, moving ripples of caustic light across her skin and dress and deep indigo shadows gives the scene a glamorous, languid, nocturnal mood. Fully photorealistic photograph shot on a medium-format camera with a 70mm lens and multiple exposure effects, real human skin with visible pores, real satin, tile, water and palm leaves, crisp focus on her face and the dress, fine photographic grain, vertical composition.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151677359",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b8ffdeaf-23b9-4e54-8a0f-36d705872603/original=true/b8ffdeaf-23b9-4e54-8a0f-36d705872603.jpeg",
+      "model": "SICK_OLLIE_Krea2_BF16",
+      "model_version_ids": [
+        3068874,
+        3110766,
+        3116962,
+        3154408
+      ],
+      "width": 1088,
+      "height": 1600,
+      "seed": 2103518386,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067213+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "27ea819f83131edb4ad38120c7ec9c9fcec9e4604c256dabd3593f74f792caab",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151677359 fashion ai-image-prompts eye-level medium shot of a beautiful 25-year-old woman, completely barefoot, sitting on the edge of a quiet swimming pool at night with her legs hanging over the tiled lip, the pool walls glowing aquamarine from underwater lights and a second ghost exposure of rippling water light spreading across her dress and the dark sky, in the style of erwin blumenfeld's glamorous, surreal, poolside fashion photography with water light, reflections, double exposures and bold, saturated color against darkness, rendered in vivid, saturated, shifted color with aquamarine, hot pink, deep blue and white. she has smooth fair skin with natural pores and fine peach fuzz striped with rippling caustic light, clear blue eyes with a languid, direct look into the lens, glossy hot-pink lips and thick brunette hair in glossy chestnut-brown waves slicked back and damp. she wears a ruched satin mini dress in hot pink with a single strap over one shoulder, a gathered, fitted bodice and a short skirt, the glossy satin catching sliding ripples of aquamarine light. her bare feet are fully visible dangling over the pool edge with slender toes and arches, a wet footprint on the tile beside her and the turquoise light dancing across her soles. around her, a rectangular pool of luminous turquoise water with white tile edges, a row of white lounge chairs in the background, tall palm silhouettes against a deep blue night sky, a glass of pink cocktail on the tile beside her, a ghosted veil of rippling light patterns across the dark sky and a thin line of solarized pink tracing her silhouette create a cool, shimmering, nocturnal space. cool, glowing aquamarine light from the pool below with warm pink accents from a neon sign out of frame, moving ripples of caustic light across her skin and dress and deep indigo shadows gives the scene a glamorous, languid, nocturnal mood. fully photorealistic photograph shot on a medium-format camera with a 70mm lens and multiple exposure effects, real human skin with visible pores, real satin, tile, water and palm leaves, crisp focus on her face and the dress, fine photographic grain, vertical composition. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151677359",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b8ffdeaf-23b9-4e54-8a0f-36d705872603/original=true/b8ffdeaf-23b9-4e54-8a0f-36d705872603.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151951119",
+      "title": "Civitai prompt 151951119",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, very aesthetic, absurdres, solo,\n<lora:ANI-OCP30n4:1.0>\nOCP30n4, Alien, white hair, Long hair, yellow eyes, pink Skin,\nSitting on the edge of a grand marble fountain with legs crossed at the ankles, leaning forward with elbows resting lightly on the knees, wearing an elegant sleeveless dress with a flowing skirt and delicate accessories, surrounded by classical architecture and blooming wisteria, soft morning mist, diffused sunlight, eye-level portrait composition, ethereal cinematic lighting\n<lora:Turbo-ANIMA-v4:1>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151951119",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2da2a519-dabc-42b8-b94e-3303ecab6669/original=true/2da2a519-dabc-42b8-b94e-3303ecab6669.jpeg",
+      "model": "azureCrimsonMixAnima_v10",
+      "model_version_ids": [
+        3264407,
+        3334160
+      ],
+      "width": 896,
+      "height": 1344,
+      "seed": 766036362,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration, extra arms, extra legs, extra fingers, missing fingers, child, chibi, loli",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-12T07:44:28.067226+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "848bafd77c6143d14a652202718269240c9b3119e31f549054f56caa785eefb0",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151951119 architecture ai-image-prompts masterpiece, very aesthetic, absurdres, solo, <lora:ani-ocp30n4:1.0> ocp30n4, alien, white hair, long hair, yellow eyes, pink skin, sitting on the edge of a grand marble fountain with legs crossed at the ankles, leaning forward with elbows resting lightly on the knees, wearing an elegant sleeveless dress with a flowing skirt and delicate accessories, surrounded by classical architecture and blooming wisteria, soft morning mist, diffused sunlight, eye-level portrait composition, ethereal cinematic lighting <lora:turbo-anima-v4:1> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151951119",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2da2a519-dabc-42b8-b94e-3303ecab6669/original=true/2da2a519-dabc-42b8-b94e-3303ecab6669.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-11T19:48:46.288402+00:00",
-  "prompt_count": 4113,
+  "generated_at": "2026-12-12T07:44:32.000782+00:00",
+  "prompt_count": 4129,
   "translation": {
     "language": "ar",
-    "translated_count": 75,
-    "skipped_count": 4031,
-    "failed_count": 7,
-    "updated_at": "2026-12-11T19:48:45Z"
+    "translated_count": 0,
+    "skipped_count": 4106,
+    "failed_count": 23,
+    "updated_at": "2026-12-12T07:44:30Z"
   }
 }
