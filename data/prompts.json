@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests",
+      "translation_error": "HTTP Error 400: Bad Request",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -196353,15 +196353,757 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d23180bd-9f91-4a40-9339-719c8f30cc55/original=true/d23180bd-9f91-4a40-9339-719c8f30cc55.jpeg"
         }
       ]
+    },
+    {
+      "id": "gh-14655352ae77",
+      "title": "OpenMontageInc/OpenMontage README prompt",
+      "category": "prompt-engineering",
+      "tags": [
+        "github",
+        "review"
+      ],
+      "prompt": "Each stage has a dedicated **director skill** — a markdown instruction file that teaches the agent exactly how to execute that stage. The agent reads the skill, uses the tools, self-reviews, checkpoints state, and asks for human approval at creative decision points.\n\n> **Web research is a first-class stage.** Before writing a single word of script, the agent searches YouTube, Reddit, Hacker News, news sites, and academic sources. It gathers data points, audience questions, trending angles, and visual references — then cites everything in a structured research brief. Your videos are grounded in real, current information, not hallucinated facts.\n\n---\n\n## Why OpenMontage?\n\nMost AI video tools give you a single clip from a prompt. OpenMontage gives you an **end-to-end production pipeline** — the same structured process a real production team follows, automated by your AI agent.\n\nMost \"free AI video\" stacks quietly mean \"animate still images.\" OpenMontage can do that too, but it can also build a finished video from **real footage** pulled from free/open sources, ranked semantically, edited intentionally, and rendered as a proper timeline.\n\nEdit your own talking-head footage. Generate a fully animated explainer from scratch. Cut a 2-hour podcast into a dozen social clips. Translate and dub your content into 10 languages. Build a cinematic brand teaser from stock footage and AI-generated scenes. **If a production team can make it, OpenMontage can orchestrate it.**\n\n- **10+ production pipelines** — explainers, talking heads, screen demos, cinematic trailers, animations, podcasts, localization, documentary montages, character animation, and more\n- **100+ production tools** — spanning video generation, image creation, text-to-speech, music, audio mixing, subtitles, enhancement, and analysis\n- **60+ provider integrations** — cloud APIs, local models, stock libraries, open archives, and production runtimes behind one scored selection layer\n- **700+ agent skill and production-knowledge files** — pipeline directors, creative techniques, quality checklists, and deep technology knowledge packs that teach the agent how to use every tool like an expert\n- **Reference-driven creation** — paste a video you like and the agent turns it into a grounded, differentiated production plan instead of forcing you to invent the perfect prompt from scratch\n- **Real-footage documentary creation without paid video models** — build actual edited videos from free/open motion footage and archival sources, not just Ken Burns over images\n- **Live web research built in** — before writing a single word of script, the agent runs 15-25+ web searches across YouTube, Reddit, news sites, and academic sources to ground your video in real, current data\n- **Both free/local AND cloud providers** — every capability supports open-source local alternatives alongside premium APIs. Use what you have.\n- **No vendor lock-in** — swap providers freely. The scored selector ranks every provider across 7 dimensions (task fit, output quality, control, reliability, cost efficiency, latency, continuity) and picks the best match automatically.\n- **Production-grade quality gates** — delivery promise enforcement blocks slideshow-looking renders, pre-compose validation catches broken plans before wasting GPU time, and mandatory post-render self-review (ffprobe + frame extraction + audio analysis) ensures the agent never presents garbage. Every provider choice, style decision, and fallback gets logged in an auditable decision trail.\n- **Budget governance built in** — cost estimation before execution, spend caps, per-action approval thresholds. No surprise bills.\n\n---\n\n## How It Works\n\nOpenMontage uses an **agent-first architecture**. There is no code orchestrator. Your AI coding assistant IS the orchestrator.",
+      "quality_score": 8.0,
+      "source": "GitHub",
+      "source_id": "github",
+      "source_repository": "OpenMontageInc/OpenMontage",
+      "source_url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md",
+      "license": "AGPL-3.0",
+      "imported_at": "2026-12-15T12:00:40.737163+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "14655352ae774fd58a18bf907e751b2fe10fe6944cf574af2e63ec46b271bd0f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "prompt-engineering",
+      "modality": "text",
+      "models": [],
+      "search_text": "openmontageinc/openmontage readme prompt prompt-engineering each stage has a dedicated **director skill** — a markdown instruction file that teaches the agent exactly how to execute that stage. the agent reads the skill, uses the tools, self-reviews, checkpoints state, and asks for human approval at creative decision points. > **web research is a first-class stage.** before writing a single word of script, the agent searches youtube, reddit, hacker news, news sites, and academic sources. it gathers data points, audience questions, trending angles, and visual references — then cites everything in a structured research brief. your videos are grounded in real, current information, not hallucinated facts. --- ## why openmontage? most ai video tools give you a single clip from a prompt. openmontage gives you an **end-to-end production pipeline** — the same structured process a real production team follows, automated by your ai agent. most \"free ai video\" stacks quietly mean \"animate still images.\" openmontage can do that too, but it can also build a finished video from **real footage** pulled from free/open sources, ranked semantically, edited intentionally, and rendered as a proper timeline. edit your own talking-head footage. generate a fully animated explainer from scratch. cut a 2-hour podcast into a dozen social clips. translate and dub your content into 10 languages. build a cinematic brand teaser from stock footage and ai-generated scenes. **if a production team can make it, openmontage can orchestrate it.** - **10+ production pipelines** — explainers, talking heads, screen demos, cinematic trailers, animations, podcasts, localization, documentary montages, character animation, and more - **100+ production tools** — spanning video generation, image creation, text-to-speech, music, audio mixing, subtitles, enhancement, and analysis - **60+ provider integrations** — cloud apis, local models, stock libraries, open archives, and production runtimes behind one scored selection layer - **700+ agent skill and production-knowledge files** — pipeline directors, creative techniques, quality checklists, and deep technology knowledge packs that teach the agent how to use every tool like an expert - **reference-driven creation** — paste a video you like and the agent turns it into a grounded, differentiated production plan instead of forcing you to invent the perfect prompt from scratch - **real-footage documentary creation without paid video models** — build actual edited videos from free/open motion footage and archival sources, not just ken burns over images - **live web research built in** — before writing a single word of script, the agent runs 15-25+ web searches across youtube, reddit, news sites, and academic sources to ground your video in real, current data - **both free/local and cloud providers** — every capability supports open-source local alternatives alongside premium apis. use what you have. - **no vendor lock-in** — swap providers freely. the scored selector ranks every provider across 7 dimensions (task fit, output quality, control, reliability, cost efficiency, latency, continuity) and picks the best match automatically. - **production-grade quality gates** — delivery promise enforcement blocks slideshow-looking renders, pre-compose validation catches broken plans before wasting gpu time, and mandatory post-render self-review (ffprobe + frame extraction + audio analysis) ensures the agent never presents garbage. every provider choice, style decision, and fallback gets logged in an auditable decision trail. - **budget governance built in** — cost estimation before execution, spend caps, per-action approval thresholds. no surprise bills. --- ## how it works openmontage uses an **agent-first architecture**. there is no code orchestrator. your ai coding assistant is the orchestrator. github review",
+      "sources": [
+        {
+          "source": "GitHub",
+          "source_id": "github",
+          "source_url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md",
+          "source_repository": "OpenMontageInc/OpenMontage",
+          "license": "AGPL-3.0"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152056297",
+      "title": "Civitai prompt 152056297",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, inspotwo, backlighting,, 1girl, sweater, black hair, freckles, closed eyes, leaning against boy, blanket, cuddling, head against chest,\n1boy, blonde hair, arm around girl, smiling down at girl, brown eyes,  big sweater, , couch, firelight, night time, warm light, warm lit,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152056297",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d7356126-fec5-4ed9-85b9-cc403fa7f704/original=true/d7356126-fec5-4ed9-85b9-cc403fa7f704.jpeg",
+      "model_version_ids": [
+        2864868,
+        3515305
+      ],
+      "width": 1536,
+      "height": 2304,
+      "seed": 246816302554561,
+      "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, jpeg artifacts, signature, watermark, text, logo, artist name, extra digits, blurry",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737531+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "84cd8f89b412e15d029f209d3f91119514ffb8bd51954f8cd6b113bff95f881f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152056297 image ai-image-prompts masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, inspotwo, backlighting,, 1girl, sweater, black hair, freckles, closed eyes, leaning against boy, blanket, cuddling, head against chest, 1boy, blonde hair, arm around girl, smiling down at girl, brown eyes, big sweater, , couch, firelight, night time, warm light, warm lit, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152056297",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d7356126-fec5-4ed9-85b9-cc403fa7f704/original=true/d7356126-fec5-4ed9-85b9-cc403fa7f704.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152056296",
+      "title": "Civitai prompt 152056296",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, from above, wide shot, light rays, sunbeam, inspotwo, , 1girl, college student, brown hair, kneeling, picking up papers, holding papers, dropped books, brown hair, glasses, looking up at viewer, petite, rope_braid, green eyes, jeans, sweater, parted lips, backpack, blazer, light blush, flustered,, stone pavement, grass,",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152056296",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/04d2a5a3-4dc9-4d08-a528-98d66a914620/original=true/04d2a5a3-4dc9-4d08-a528-98d66a914620.jpeg",
+      "model_version_ids": [
+        2864868,
+        3515305
+      ],
+      "width": 1536,
+      "height": 2304,
+      "seed": 744027531508351,
+      "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, jpeg artifacts, signature, watermark, text, logo, artist name, extra digits, blurry",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737555+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2c8161667078a243cafb9376795ba4120e22c61417aaecfe5e0caf6c214f67b3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152056296 image ai-image-prompts masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, from above, wide shot, light rays, sunbeam, inspotwo, , 1girl, college student, brown hair, kneeling, picking up papers, holding papers, dropped books, brown hair, glasses, looking up at viewer, petite, rope_braid, green eyes, jeans, sweater, parted lips, backpack, blazer, light blush, flustered,, stone pavement, grass, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152056296",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/04d2a5a3-4dc9-4d08-a528-98d66a914620/original=true/04d2a5a3-4dc9-4d08-a528-98d66a914620.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152056295",
+      "title": "Civitai prompt 152056295",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, inspotwo, backlighting, light rays, sunbeam, , 1girl, holding hands, blonde hair,  blushing, wedding dress, gold rings, petite, rope_braid, blue eyes,\n1boy, suit,  short black hair, smiling from ear to ear, looking at each other, teary, brown eyes,, church, wedding, altar, priest, stained glass,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152056295",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a33a9ee7-dba4-4312-be93-59d1de32ce5b/original=true/a33a9ee7-dba4-4312-be93-59d1de32ce5b.jpeg",
+      "model_version_ids": [
+        2864868,
+        3515305
+      ],
+      "width": 1536,
+      "height": 2304,
+      "seed": 951921882943961,
+      "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, jpeg artifacts, signature, watermark, text, logo, artist name, extra digits, blurry",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737570+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3295ab5dffc27cf0db114f3336f87691cbfee0db5346b8bafb4ec35c2de4a272",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152056295 image ai-image-prompts masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, inspotwo, backlighting, light rays, sunbeam, , 1girl, holding hands, blonde hair, blushing, wedding dress, gold rings, petite, rope_braid, blue eyes, 1boy, suit, short black hair, smiling from ear to ear, looking at each other, teary, brown eyes,, church, wedding, altar, priest, stained glass, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152056295",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a33a9ee7-dba4-4312-be93-59d1de32ce5b/original=true/a33a9ee7-dba4-4312-be93-59d1de32ce5b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152056294",
+      "title": "Civitai prompt 152056294",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, inspotwo, 1girl, 1boy, short hair, umbrella, blonde hair, black hair, laughing, glasses, white sweater, jeans, suit, wet clothes, arm in arm, walking, smile, laughing, looking at each other, upper body, outdoors, city street, raining, evening, warm light, dim",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152056294",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4488b786-f600-47dd-bb00-6638ab5f06d6/original=true/4488b786-f600-47dd-bb00-6638ab5f06d6.jpeg",
+      "model_version_ids": [
+        2864868,
+        3515305
+      ],
+      "width": 1536,
+      "height": 2304,
+      "seed": 51140282394810,
+      "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, jpeg artifacts, signature, watermark, text, logo, artist name, extra digits, blurry",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737587+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "193e346634fc3f11933c338b369b56bd0ab8a6251893a905ab61738be42eda7f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152056294 image ai-image-prompts masterpiece, best quality, amazing quality, very aesthetic, absurdres, high res, extremely detailed, intricate details, high detailed skin, detailed eyes, (finely detailed face), sharp focus, year 2025, newest, inspotwo, 1girl, 1boy, short hair, umbrella, blonde hair, black hair, laughing, glasses, white sweater, jeans, suit, wet clothes, arm in arm, walking, smile, laughing, looking at each other, upper body, outdoors, city street, raining, evening, warm light, dim civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152056294",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4488b786-f600-47dd-bb00-6638ab5f06d6/original=true/4488b786-f600-47dd-bb00-6638ab5f06d6.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151945694",
+      "title": "Civitai prompt 151945694",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Subject:\nExactly one person in the whole image. Extreme close-up of a glass snow globe on a wooden desk filling the whole image: inside the globe is a tiny orange mirror desert with glittering sand swirling like snow, a tiny tortoise carrying tents, and the tiny young woman standing on a tiny dune waving her red scarf.\n\nPerson:\na young woman in her early twenties with adult proportions and a slender feminine build, a cute feminine grown-up face, long wavy auburn hair in a loose side braid, bright emerald eyes, sun-kissed cheeks with a light dusting of freckles.\n\nOutfit:\na cream linen hooded cape with orange embroidered trim, a sleeveless rust-orange tunic dress with a wide leather belt full of small pouches, a long red scarf, brass sun goggles pushed up on her forehead, brown leather knee boots.\n\nEnvironment:\nA wooden desk in warm afternoon light.\n\nComposition:\nThe object fills the whole image, shallow depth of field. No text, letters, signs or logos.\n\nLighting:\nWarm sunlight through the globe, glitter.\n\nMood:\na world in a globe.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151945694",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/41898d40-e1c5-40a4-81e8-2d7ae3b58f31/original=true/41898d40-e1c5-40a4-81e8-2d7ae3b58f31.jpeg",
+      "model": "krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 293833418,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737608+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "cfe0786f6320a367f77f8e580ab8ba867c684ac177eea80bba633d568dcec771",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151945694 fashion ai-image-prompts subject: exactly one person in the whole image. extreme close-up of a glass snow globe on a wooden desk filling the whole image: inside the globe is a tiny orange mirror desert with glittering sand swirling like snow, a tiny tortoise carrying tents, and the tiny young woman standing on a tiny dune waving her red scarf. person: a young woman in her early twenties with adult proportions and a slender feminine build, a cute feminine grown-up face, long wavy auburn hair in a loose side braid, bright emerald eyes, sun-kissed cheeks with a light dusting of freckles. outfit: a cream linen hooded cape with orange embroidered trim, a sleeveless rust-orange tunic dress with a wide leather belt full of small pouches, a long red scarf, brass sun goggles pushed up on her forehead, brown leather knee boots. environment: a wooden desk in warm afternoon light. composition: the object fills the whole image, shallow depth of field. no text, letters, signs or logos. lighting: warm sunlight through the globe, glitter. mood: a world in a globe. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151945694",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/41898d40-e1c5-40a4-81e8-2d7ae3b58f31/original=true/41898d40-e1c5-40a4-81e8-2d7ae3b58f31.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151945693",
+      "title": "Civitai prompt 151945693",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Subject:\nExactly one person in the whole image. She pulls her brass goggles down over her eyes; the round lenses reflect the mirror desert and the sun, and she grins.\n\nPerson:\na young woman in her early twenties with adult proportions and a slender feminine build, a cute feminine grown-up face, long wavy auburn hair in a loose side braid, bright emerald eyes, sun-kissed cheeks with a light dusting of freckles.\n\nOutfit:\na cream linen hooded cape with orange embroidered trim, a sleeveless rust-orange tunic dress with a wide leather belt full of small pouches, a long red scarf, brass sun goggles pushed up on her forehead, brown leather knee boots.\n\nEnvironment:\nKaruna, a desert where every grain of sand is tiny mirror glass, so the still dunes reflect the sky like a mirror.\n\nComposition:\nClose-up portrait from the shoulders up. No text, letters, signs or logos.\n\nLighting:\nBright desert sun.\n\nMood:\nthe light of the desert.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151945693",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/548874c4-5e69-4567-aa37-ad2566f343b8/original=true/548874c4-5e69-4567-aa37-ad2566f343b8.jpeg",
+      "model": "krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 717925624,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737627+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5bb9527c2bee66ef2d693d13f97cb22ce90d8f1aaef39b74ab9a4c77798b579f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151945693 fashion ai-image-prompts subject: exactly one person in the whole image. she pulls her brass goggles down over her eyes; the round lenses reflect the mirror desert and the sun, and she grins. person: a young woman in her early twenties with adult proportions and a slender feminine build, a cute feminine grown-up face, long wavy auburn hair in a loose side braid, bright emerald eyes, sun-kissed cheeks with a light dusting of freckles. outfit: a cream linen hooded cape with orange embroidered trim, a sleeveless rust-orange tunic dress with a wide leather belt full of small pouches, a long red scarf, brass sun goggles pushed up on her forehead, brown leather knee boots. environment: karuna, a desert where every grain of sand is tiny mirror glass, so the still dunes reflect the sky like a mirror. composition: close-up portrait from the shoulders up. no text, letters, signs or logos. lighting: bright desert sun. mood: the light of the desert. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151945693",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/548874c4-5e69-4567-aa37-ad2566f343b8/original=true/548874c4-5e69-4567-aa37-ad2566f343b8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-151945690",
+      "title": "Civitai prompt 151945690",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Subject:\nExactly one person in the whole image. She holds a glass water sphere right in front of her face so a rainbow falls across her eyes and nose, smiling through it.\n\nPerson:\na young woman in her early twenties with adult proportions and a slender feminine build, a cute feminine grown-up face, long wavy auburn hair in a loose side braid, bright emerald eyes, sun-kissed cheeks with a light dusting of freckles.\n\nOutfit:\na cream linen hooded cape with orange embroidered trim, a sleeveless rust-orange tunic dress with a wide leather belt full of small pouches, a long red scarf, brass sun goggles pushed up on her forehead, brown leather knee boots.\n\nEnvironment:\nKaruna, a desert where every grain of sand is tiny mirror glass, so the still dunes reflect the sky like a mirror.\n\nComposition:\nClose-up portrait from the shoulders up. No text, letters, signs or logos.\n\nLighting:\nHard bright sun refracted into a rainbow on her face.\n\nMood:\nthe light of the desert.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151945690",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9483f321-c833-4945-bd2d-08a39c7e4029/original=true/9483f321-c833-4945-bd2d-08a39c7e4029.jpeg",
+      "model": "krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 1785812150,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737644+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "0eb1dcc0c3bbe367327ac413eeaf1c51fe67e72c7bb3373783b98b50b7093f34",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 151945690 fashion ai-image-prompts subject: exactly one person in the whole image. she holds a glass water sphere right in front of her face so a rainbow falls across her eyes and nose, smiling through it. person: a young woman in her early twenties with adult proportions and a slender feminine build, a cute feminine grown-up face, long wavy auburn hair in a loose side braid, bright emerald eyes, sun-kissed cheeks with a light dusting of freckles. outfit: a cream linen hooded cape with orange embroidered trim, a sleeveless rust-orange tunic dress with a wide leather belt full of small pouches, a long red scarf, brass sun goggles pushed up on her forehead, brown leather knee boots. environment: karuna, a desert where every grain of sand is tiny mirror glass, so the still dunes reflect the sky like a mirror. composition: close-up portrait from the shoulders up. no text, letters, signs or logos. lighting: hard bright sun refracted into a rainbow on her face. mood: the light of the desert. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151945690",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9483f321-c833-4945-bd2d-08a39c7e4029/original=true/9483f321-c833-4945-bd2d-08a39c7e4029.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152277024",
+      "title": "Civitai prompt 152277024",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:DARKSIDERS_v1:1> Style and Aesthetic A medieval apocalypse rendered as brutal science fantasy. The visual style is a painterly dark fantasy illustration with heavy industrial design and ancient religious iconography. The palette is muted iron and ash, punctuated by vibrant radioactive green and deep crimson. The image features bold exaggerated character design, intricate linework, and high contrast. DARKSANGUINE, in the style of Joe Madureira, illustration, digital painting, dark fantasy, deep colors., Subject and action: A breakdancer, a stocky man in his forties with a grey goatee, a red tracksuit with white stripes and white sneakers, spins upside down on his head on the hatch of a tank turret, his legs split wide in the air, one hand flat on the steel. His brows are lifted. His eyes are wide and focused. His mouth is curled in a grin. His head is pressed into a folded red beanie on the hatch. At the same instant the tank fires its main gun, a ring of smoke and dust bursting from the muzzle. Setting and composition: A high angle over a war-torn city square, the tank at the centre with its long gun pointing to the right and the dancer on top. Soldiers from both sides stand around the square in olive and grey uniforms with their rifles slung or dropped on the cobbles, cheering, clapping and holding up phones. A boombox sits on the tank's front plate. Rubble, a toppled statue and burned-out cars ring the square. Lighting and atmosphere: Overcast morning, soft grey light, the muzzle blast throwing a hard white flash across the cobbles and lighting the tracksuit from the side. Dust, smoke and torn paper swirl. Olive drab, tracksuit red and concrete grey. Absurd, rhythmic and defiant. Texture and detail: Pitted olive armour plate with chipped paint, road wheels caked in mud, a scuffed red beanie, glossy nylon tracksuit, a chrome boombox with big round speakers, cracked cobblestones and puddles.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152277024",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f05b1398-1909-421e-ba75-b3ab186bdbb8/original=true/f05b1398-1909-421e-ba75-b3ab186bdbb8.jpeg",
+      "model": "lustifyNSFWCheckpoint_v10Krea2_2996235",
+      "model_version_ids": [
+        3112728,
+        3456985
+      ],
+      "width": 1280,
+      "height": 1856,
+      "seed": 2441601906,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737705+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "25bc66602bc3da2cecc60bf1568dd634502c7d1b07392c3fa3088787e633d86f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152277024 image ai-image-prompts <lora:darksiders_v1:1> style and aesthetic a medieval apocalypse rendered as brutal science fantasy. the visual style is a painterly dark fantasy illustration with heavy industrial design and ancient religious iconography. the palette is muted iron and ash, punctuated by vibrant radioactive green and deep crimson. the image features bold exaggerated character design, intricate linework, and high contrast. darksanguine, in the style of joe madureira, illustration, digital painting, dark fantasy, deep colors., subject and action: a breakdancer, a stocky man in his forties with a grey goatee, a red tracksuit with white stripes and white sneakers, spins upside down on his head on the hatch of a tank turret, his legs split wide in the air, one hand flat on the steel. his brows are lifted. his eyes are wide and focused. his mouth is curled in a grin. his head is pressed into a folded red beanie on the hatch. at the same instant the tank fires its main gun, a ring of smoke and dust bursting from the muzzle. setting and composition: a high angle over a war-torn city square, the tank at the centre with its long gun pointing to the right and the dancer on top. soldiers from both sides stand around the square in olive and grey uniforms with their rifles slung or dropped on the cobbles, cheering, clapping and holding up phones. a boombox sits on the tank's front plate. rubble, a toppled statue and burned-out cars ring the square. lighting and atmosphere: overcast morning, soft grey light, the muzzle blast throwing a hard white flash across the cobbles and lighting the tracksuit from the side. dust, smoke and torn paper swirl. olive drab, tracksuit red and concrete grey. absurd, rhythmic and defiant. texture and detail: pitted olive armour plate with chipped paint, road wheels caked in mud, a scuffed red beanie, glossy nylon tracksuit, a chrome boombox with big round speakers, cracked cobblestones and puddles. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152277024",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f05b1398-1909-421e-ba75-b3ab186bdbb8/original=true/f05b1398-1909-421e-ba75-b3ab186bdbb8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152276966",
+      "title": "Civitai prompt 152276966",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:krea2-masterpieces-v51:1.5>, <lora:Nippon_krea2_v1:0.7>, <lora:ErenARIK_v1:0.65>, Lighting and atmosphere: Dramatic chiaroscuro lighting cuts through the gloom, emphasizing high-contrast colors. The scene is bathed in a blue and purple themed lighting, creating a dreamlike aesthetic. The interplay between light and shadow highlights the scebe, with subtle lens flares adding to the atmospheric depth. Material and texture detail: The visual style is a high-concept digital painting that retains the rich, visceral textures of oil painting. Expressive painterly strokes and chaotic brushwork suggest movement and data flow. The glitch elements exhibit a glossy, iridescent finish. The overall texture is gritty and detailed, with a sense of depth and dimensionality. Aesthetic / film stock / artistic reference: The image evokes a Nippon-inspired dreamscape, blending traditional Japanese artistic sensibilities with fantasy. The aesthetic is reminiscent of classic cyberpunk manga and anime, with a touch of modern digital art. The color palette is dominated by deep blues and purples, with accents of neon pink and cyan. The overall mood is mysterious, intense, and visually striking., Subject and action: A samurai, a wiry man in his sixties with a white topknot, a lined, calm face and a long white moustache, stands at the end of a single sword stroke, his long sword held out level to his right, his left hand resting on the black scabbard at his hip. He is bare-chested under an open black haori jacket, with grey hakama trousers and straw sandals. His brows are relaxed and level. His eyes are half closed. His mouth is a straight, closed line. His head is upright, chin slightly raised. On either side of him the two halves of an iron battleship are falling away, the cut through its hull as clean and bright as a mirror. Setting and composition: A grey stone harbour quay, the horizon set low behind his knees, so the samurai stands small at the centre and the ship halves tower over both sides of the frame. Each half is as big as a city block, its gun turrets, funnels and portholes tilting as the left half falls left and the right half falls right into the harbour, throwing up white walls of spray. Lighting and atmosphere: A huge crimson sunset directly behind him turns him into a dark figure edged with red light, and the sun glares on the polished cut faces of the steel. Spray, rivets and torn chains hang in the air. Crimson, gunmetal and ivory. Serene, monumental and absolute. Texture and detail: Grey riveted hull plates streaked with rust, a mirror-bright line along the cut, smoke from the funnels bending two ways, the fine ripples in the blade's steel, wet stone of the quay.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152276966",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/eba4c388-b14d-414c-81b9-da36e1c2e763/original=true/eba4c388-b14d-414c-81b9-da36e1c2e763.jpeg",
+      "model": "lustifyNSFWCheckpoint_v10Krea2_2996235",
+      "model_version_ids": [
+        3077110,
+        3112728,
+        3374947,
+        3378645
+      ],
+      "width": 2304,
+      "height": 1280,
+      "seed": 2790071507,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737743+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "32bb70d885dbd9628835ee242ec370b13bffcda8a70f8a5da928b43790f45698",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152276966 image ai-image-prompts <lora:krea2-masterpieces-v51:1.5>, <lora:nippon_krea2_v1:0.7>, <lora:erenarik_v1:0.65>, lighting and atmosphere: dramatic chiaroscuro lighting cuts through the gloom, emphasizing high-contrast colors. the scene is bathed in a blue and purple themed lighting, creating a dreamlike aesthetic. the interplay between light and shadow highlights the scebe, with subtle lens flares adding to the atmospheric depth. material and texture detail: the visual style is a high-concept digital painting that retains the rich, visceral textures of oil painting. expressive painterly strokes and chaotic brushwork suggest movement and data flow. the glitch elements exhibit a glossy, iridescent finish. the overall texture is gritty and detailed, with a sense of depth and dimensionality. aesthetic / film stock / artistic reference: the image evokes a nippon-inspired dreamscape, blending traditional japanese artistic sensibilities with fantasy. the aesthetic is reminiscent of classic cyberpunk manga and anime, with a touch of modern digital art. the color palette is dominated by deep blues and purples, with accents of neon pink and cyan. the overall mood is mysterious, intense, and visually striking., subject and action: a samurai, a wiry man in his sixties with a white topknot, a lined, calm face and a long white moustache, stands at the end of a single sword stroke, his long sword held out level to his right, his left hand resting on the black scabbard at his hip. he is bare-chested under an open black haori jacket, with grey hakama trousers and straw sandals. his brows are relaxed and level. his eyes are half closed. his mouth is a straight, closed line. his head is upright, chin slightly raised. on either side of him the two halves of an iron battleship are falling away, the cut through its hull as clean and bright as a mirror. setting and composition: a grey stone harbour quay, the horizon set low behind his knees, so the samurai stands small at the centre and the ship halves tower over both sides of the frame. each half is as big as a city block, its gun turrets, funnels and portholes tilting as the left half falls left and the right half falls right into the harbour, throwing up white walls of spray. lighting and atmosphere: a huge crimson sunset directly behind him turns him into a dark figure edged with red light, and the sun glares on the polished cut faces of the steel. spray, rivets and torn chains hang in the air. crimson, gunmetal and ivory. serene, monumental and absolute. texture and detail: grey riveted hull plates streaked with rust, a mirror-bright line along the cut, smoke from the funnels bending two ways, the fine ripples in the blade's steel, wet stone of the quay. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152276966",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/eba4c388-b14d-414c-81b9-da36e1c2e763/original=true/eba4c388-b14d-414c-81b9-da36e1c2e763.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152276486",
+      "title": "Civitai prompt 152276486",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, very aesthetic, best quality, highres, ladyjanets, 1girl, solo, adult, mature female, human, black hair, short hair, bob cut, brown eyes, eyeshadow, makeup, red lips, lipstick, red nails, nail polish, medium breasts, curvy, wide hips, red high heels, 3d, 3dcg, cgi, 3d render, highly detailed, intricate details, detailed clothes, detailed hair, detailed background, volumetric lighting, walking, looking back over shoulder, from side, grey fur coat, open coat, tight red dress, side slit, leg out of slit, red high heels, 1930s chicago street, vintage car, brick buildings, wet pavement, rain, street lamp, reflections, night, outdoors, (detailed background:1.2), scenery, full body",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152276486",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/709d48b0-bf91-484f-a89a-3ccfaab12690/original=true/709d48b0-bf91-484f-a89a-3ccfaab12690.jpeg",
+      "model_version_ids": [
+        2983680,
+        3518317
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 2128202714,
+      "negative_prompt": "worst quality, low quality, lowres, blurry, jpeg artifacts, bad anatomy, bad hands, extra fingers, deformed, watermark, signature, artist name, username, text, logo, title, child, simple background, monochrome, greyscale, border, black border, frame, framed, letterboxing, 1boy, male, child, loli, shota, aged down, petite, flat chest, long hair, blonde hair, ponytail, nude, nipples, real person, anime screencap, flat color, cel shading, 2d, sketch, lineart, photo, traditional media, figurine, pedestal, black background, studio background, multiple girls, umbrella, modern car, border, white border, frame, framed, vignette, white background, sticker",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737759+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "078102a752281c28b4956156d5e61075a4a440dbcc4ba971a23f9301988fb6b3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152276486 architecture ai-image-prompts masterpiece, very aesthetic, best quality, highres, ladyjanets, 1girl, solo, adult, mature female, human, black hair, short hair, bob cut, brown eyes, eyeshadow, makeup, red lips, lipstick, red nails, nail polish, medium breasts, curvy, wide hips, red high heels, 3d, 3dcg, cgi, 3d render, highly detailed, intricate details, detailed clothes, detailed hair, detailed background, volumetric lighting, walking, looking back over shoulder, from side, grey fur coat, open coat, tight red dress, side slit, leg out of slit, red high heels, 1930s chicago street, vintage car, brick buildings, wet pavement, rain, street lamp, reflections, night, outdoors, (detailed background:1.2), scenery, full body civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152276486",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/709d48b0-bf91-484f-a89a-3ccfaab12690/original=true/709d48b0-bf91-484f-a89a-3ccfaab12690.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152277018",
+      "title": "Civitai prompt 152277018",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Jed-CornK, a close-up of a cartoon lego minifigure terminator head made of corn kernels, the round cylinder head (densely tiled with individual golden yellow corn kernels:1.2) with creamy white kernels mixed in, a chrome metal skull face with deep eye sockets holding two small glowing red eyes, a row of square white icing teeth, thin piped white icing lines tracing the cheekbones, a dark brown baked gingerbread collar at the bottom edge of the frame, straight-on view, plain wash of warm amber behind, sharp focus, macro detail, each kernel a separate grain, soft clean light",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152277018",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/11a0cd14-f710-4175-87d8-838555ccabf2/original=true/11a0cd14-f710-4175-87d8-838555ccabf2.jpeg",
+      "model": "SDXX\\sd_xl_base_1.0_0.9vae",
+      "model_version_ids": [],
+      "width": 1216,
+      "height": 832,
+      "seed": 260329973889365,
+      "negative_prompt": "worst quality, low quality, normal quality, blurry, jpeg artifacts,\nwatermark, text, signature, logo, bad anatomy, deformed, mutated,\nextra fingers, realistic human, photorealistic skin, monochrome,\nsketch, plain white wall, flat lay, top down view, scattered objects\n",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737774+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "086a303ba35ce45deb2c82a2efc203cd18401e8ee62655e9985e49f889b6e222",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152277018 image ai-image-prompts jed-cornk, a close-up of a cartoon lego minifigure terminator head made of corn kernels, the round cylinder head (densely tiled with individual golden yellow corn kernels:1.2) with creamy white kernels mixed in, a chrome metal skull face with deep eye sockets holding two small glowing red eyes, a row of square white icing teeth, thin piped white icing lines tracing the cheekbones, a dark brown baked gingerbread collar at the bottom edge of the frame, straight-on view, plain wash of warm amber behind, sharp focus, macro detail, each kernel a separate grain, soft clean light civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152277018",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/11a0cd14-f710-4175-87d8-838555ccabf2/original=true/11a0cd14-f710-4175-87d8-838555ccabf2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152277020",
+      "title": "Civitai prompt 152277020",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "a gingerbread gateway made of corn kernels, one wide round archway fully covered in individual golden yellow corn kernels, pale white kernels mixed in, three broad steps of dark brown baked gingerbread descending toward the camera, each step edged with a thin glossy line of white icing, a door of red and green hard candies inside the arch, striped candy canes standing beside the columns, round sugar pearls along the step edges, close shot, soft blur of warm amber and deep brown behind, sharp focus, macro detail, warm low light",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152277020",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c7eb6958-6b0c-46ea-8c7c-eb1d79d424c2/original=true/c7eb6958-6b0c-46ea-8c7c-eb1d79d424c2.jpeg",
+      "model": "SDXX\\sd_xl_base_1.0_0.9vae",
+      "model_version_ids": [],
+      "width": 1216,
+      "height": 832,
+      "seed": 1085208104657125,
+      "negative_prompt": "worst quality, low quality, lowres, blurry, jpeg artifacts, bad anatomy, bad hands, extra fingers, missing fingers, extra digits, fewer digits, deformed, disfigured, extra limbs, malformed limbs, text, logo, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737787+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a1c4688116fefab5597a5efa0acfcda492980ca719da25a1a435a62d234104be",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152277020 image ai-image-prompts a gingerbread gateway made of corn kernels, one wide round archway fully covered in individual golden yellow corn kernels, pale white kernels mixed in, three broad steps of dark brown baked gingerbread descending toward the camera, each step edged with a thin glossy line of white icing, a door of red and green hard candies inside the arch, striped candy canes standing beside the columns, round sugar pearls along the step edges, close shot, soft blur of warm amber and deep brown behind, sharp focus, macro detail, warm low light civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152277020",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c7eb6958-6b0c-46ea-8c7c-eb1d79d424c2/original=true/c7eb6958-6b0c-46ea-8c7c-eb1d79d424c2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152277019",
+      "title": "Civitai prompt 152277019",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Jed-CornK, a cartoon lego minifigure of a terminator made of corn kernels standing in three-quarter view, its block torso and thick legs (densely tiled with individual golden yellow corn kernels:1.2) with pale creamy white kernels mixed in, a square chest plate of dark brown baked gingerbread with round stud bumps on the shoulders, a round cylinder head with a chrome metal skull face and one glowing red eye visible, smooth glossy white icing piped in thin lines along the chest plate edges and around the studs, waist-up framing, plain soft wash of deep teal behind, sharp focus, macro detail, hard clean side light",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152277019",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9ae4f44c-67c1-4db4-9d97-88b4fdafc688/original=true/9ae4f44c-67c1-4db4-9d97-88b4fdafc688.jpeg",
+      "model": "SDXX\\sd_xl_base_1.0_0.9vae",
+      "model_version_ids": [],
+      "width": 1216,
+      "height": 832,
+      "seed": 640780725395978,
+      "negative_prompt": "worst quality, low quality, normal quality, blurry, jpeg artifacts,\nwatermark, text, signature, logo, bad anatomy, deformed, mutated,\nextra fingers, realistic human, photorealistic skin, monochrome,\nsketch, plain white wall, flat lay, top down view, scattered objects\n",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737801+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3f52c61e6eb22b1ed9d1aa943bd580974aa791a208ba82ad70717f3d70517bc5",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152277019 image ai-image-prompts jed-cornk, a cartoon lego minifigure of a terminator made of corn kernels standing in three-quarter view, its block torso and thick legs (densely tiled with individual golden yellow corn kernels:1.2) with pale creamy white kernels mixed in, a square chest plate of dark brown baked gingerbread with round stud bumps on the shoulders, a round cylinder head with a chrome metal skull face and one glowing red eye visible, smooth glossy white icing piped in thin lines along the chest plate edges and around the studs, waist-up framing, plain soft wash of deep teal behind, sharp focus, macro detail, hard clean side light civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152277019",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9ae4f44c-67c1-4db4-9d97-88b4fdafc688/original=true/9ae4f44c-67c1-4db4-9d97-88b4fdafc688.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152277002",
+      "title": "Civitai prompt 152277002",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Jed-CornK, corn kernels, masterpiece, best quality, ultra detailed 3D fantasy architectural artwork.  An enormous magnificent royal gingerbread palace, an extravagant fairytale confectionery castle with dozens of towering spires, intricate turrets, gigantic tiered towers, elegant golden domes, elaborate archways, balconies, bridges and monumental staircases.  The entire palace architecture is constructed from dark brown baked gingerbread and completely covered in an extremely dense mosaic of individual corn kernels. Every wall, roof, tower, dome, balcony, arch and architectural decoration is covered with thousands of tightly packed, clearly distinguishable golden yellow and creamy white corn kernels. The individual kernels create a rich raised bumpy texture, intricate repeating patterns and beautiful dimensional depth.  Golden yellow kernels dominate the surfaces, with countless ivory-white kernels forming beautiful alternating geometric mosaics. Dark baked gingerbread remains subtly visible between architectural sections and around structural edges.  Beautiful smooth glossy white royal icing forms delicate ornamental piping, intricate borders, elegant snowflake patterns and elaborate decorative flourishes. Colorful candy jewels, peppermint decorations, gumdrops, sugar pearls and lollipops embellish the architecture.  A monumental central entrance, symmetrical castle towers, extremely elaborate rooftops and layered architectural details. A spectacular candy garden surrounds the palace.  Wide cinematic frontal composition, slightly low camera angle emphasizing the monumental architecture, beautiful warm golden lighting, subtle magical atmosphere, sharp focus, sophisticated confectionery craftsmanship, physically detailed surfaces, professional 3D render, extraordinary architectural complexity, masterpiece.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152277002",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c7742972-b630-42f2-ba05-9848eaf308e2/original=true/c7742972-b630-42f2-ba05-9848eaf308e2.jpeg",
+      "model_version_ids": [
+        135867,
+        606637,
+        1759168
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1764704761,
+      "negative_prompt": "watermark, logo, signature, nsfw, boobs, underboob, nipples, artist name,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737829+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "31d9ea69716d3d5ce5b90628f2defaba6bbfbd96b996d31675bf5bc564c1cb6d",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152277002 architecture ai-image-prompts jed-cornk, corn kernels, masterpiece, best quality, ultra detailed 3d fantasy architectural artwork. an enormous magnificent royal gingerbread palace, an extravagant fairytale confectionery castle with dozens of towering spires, intricate turrets, gigantic tiered towers, elegant golden domes, elaborate archways, balconies, bridges and monumental staircases. the entire palace architecture is constructed from dark brown baked gingerbread and completely covered in an extremely dense mosaic of individual corn kernels. every wall, roof, tower, dome, balcony, arch and architectural decoration is covered with thousands of tightly packed, clearly distinguishable golden yellow and creamy white corn kernels. the individual kernels create a rich raised bumpy texture, intricate repeating patterns and beautiful dimensional depth. golden yellow kernels dominate the surfaces, with countless ivory-white kernels forming beautiful alternating geometric mosaics. dark baked gingerbread remains subtly visible between architectural sections and around structural edges. beautiful smooth glossy white royal icing forms delicate ornamental piping, intricate borders, elegant snowflake patterns and elaborate decorative flourishes. colorful candy jewels, peppermint decorations, gumdrops, sugar pearls and lollipops embellish the architecture. a monumental central entrance, symmetrical castle towers, extremely elaborate rooftops and layered architectural details. a spectacular candy garden surrounds the palace. wide cinematic frontal composition, slightly low camera angle emphasizing the monumental architecture, beautiful warm golden lighting, subtle magical atmosphere, sharp focus, sophisticated confectionery craftsmanship, physically detailed surfaces, professional 3d render, extraordinary architectural complexity, masterpiece. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152277002",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c7742972-b630-42f2-ba05-9848eaf308e2/original=true/c7742972-b630-42f2-ba05-9848eaf308e2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152045205",
+      "title": "Civitai prompt 152045205",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A modern anime style illustration in vibrant clean cel-shaded artwork with crisp detailed line art of mature 36-year-old orc woman, deep olive-green skin, small upward tusks, amber eyes, powerful curvy physique, strong adult facial structure, dark green skin, heavy black curls tied into a high ponytail, wearing heavy full plate, Iron Mammoth Siege Matriarch set: open-face heavy helmet with a broad ivory-metal brow ridge and forged tusk-shaped cheek plates, fully enclosed ribbed iron cuirass embossed with mammoth imagery, colossal rounded shoulder shells built from concentric overlapping rings, thick abdominal plates, articulated waist and broad hip shells, enclosed cuisses, heavy elbow guards and gauntlets, huge rounded knee cops with spiral etching, layered shin shells and broad reinforced sabatons, standing in a snow-covered industrial mountain pass, arms at sides, soft snowfall, strong warm light from distant furnace openings, wide cinematic full-body character design shot, entire figure visible from top of head to soles of feet with generous framing, unmistakably mature adult facial proportions, premium endgame MMORPG armor craftsmanship, finely engraved metal relief, realistic articulated plate construction, carefully differentiated materials, readable armor silhouette, natural matte skin, detailed eyes and hair, clean separation from background, armor made entirely from rigid forged metal and enamel with metal hinges and fasteners, no fabric, no cloth, no cape, no skirt, no tabard, no ribbons, no leather, no weapons, no shield, no books, empty hands, no text, masterpiece, best quality <lora:wil1_krea2_lora_v1:0.8> wil1lora",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152045205",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d2c80d58-6786-46cf-869b-e978880a0481/original=true/d2c80d58-6786-46cf-869b-e978880a0481.jpeg",
+      "model": "Krea Premium Anime v3 Inkriot UWU",
+      "model_version_ids": [
+        3402243,
+        3503761
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 4090993773,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737852+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "813962d0c9b3e09db658bbf9b5447ea7a4abbc57b8beb0a12235b278707fde8e",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152045205 photography ai-image-prompts a modern anime style illustration in vibrant clean cel-shaded artwork with crisp detailed line art of mature 36-year-old orc woman, deep olive-green skin, small upward tusks, amber eyes, powerful curvy physique, strong adult facial structure, dark green skin, heavy black curls tied into a high ponytail, wearing heavy full plate, iron mammoth siege matriarch set: open-face heavy helmet with a broad ivory-metal brow ridge and forged tusk-shaped cheek plates, fully enclosed ribbed iron cuirass embossed with mammoth imagery, colossal rounded shoulder shells built from concentric overlapping rings, thick abdominal plates, articulated waist and broad hip shells, enclosed cuisses, heavy elbow guards and gauntlets, huge rounded knee cops with spiral etching, layered shin shells and broad reinforced sabatons, standing in a snow-covered industrial mountain pass, arms at sides, soft snowfall, strong warm light from distant furnace openings, wide cinematic full-body character design shot, entire figure visible from top of head to soles of feet with generous framing, unmistakably mature adult facial proportions, premium endgame mmorpg armor craftsmanship, finely engraved metal relief, realistic articulated plate construction, carefully differentiated materials, readable armor silhouette, natural matte skin, detailed eyes and hair, clean separation from background, armor made entirely from rigid forged metal and enamel with metal hinges and fasteners, no fabric, no cloth, no cape, no skirt, no tabard, no ribbons, no leather, no weapons, no shield, no books, empty hands, no text, masterpiece, best quality <lora:wil1_krea2_lora_v1:0.8> wil1lora civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152045205",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d2c80d58-6786-46cf-869b-e978880a0481/original=true/d2c80d58-6786-46cf-869b-e978880a0481.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152276953",
+      "title": "Civitai prompt 152276953",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, highly detailed, sharp focus, Jed-CornK, corn kernels, a breathtaking, surrealist medieval fortress where the laws of architecture have been replaced by the art of confectionery, centered around a sprawling castle crafted from deep, mahogany-brown gingerbread. The massive curtain walls and towering keeps are reinforced with a staggering, tactile \"kernel texture,\" where millions of vibrant yellow and creamy white corn kernels are embedded into the gingerbread like golden mosaic tiles, creating a dense, bumpy surface that glows under a warm, cinematic light. Intricate white icing pipes the edges of the battlements and window frames with a glossy, liquid precision, while colossal candy decorations—translucent ruby-red gummy gems and oversized peppermint discs—are integrated into the stone-work as ornate gargoyles and structural accents. Standing on a bridge of crystallized sugar is a striking female character, a \"Pastry Alchemist\" dressed in flowing gowns of spun-sugar lace and velvet cocoa, her expression one of regal command as she overlooks her edible empire. The scene is a masterclass in contrast, pitting the rustic, earthy tones of the baked gingerbread against the neon brilliance of the corn kernels and the pristine, shimmering white of the frosting, all captured in a hyper-realistic macro style that makes the viewer almost smell the sweet, buttery aroma of the stronghold.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152276953",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/62ec8a6d-6a4b-4620-b926-5cf6c952021f/original=true/62ec8a6d-6a4b-4620-b926-5cf6c952021f.jpeg",
+      "model_version_ids": [
+        606637,
+        2514955
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 878820540,
+      "negative_prompt": "low quality, blurry, distorted, extra limbs, watermark, text, deformed hands, static, cluttered, flat lighting, soft focus, distorted perspective, overexposed, underexposed, cartoonish, illustration, painting, 3d render, cgi, plastic skin, unnatural colors, low resolution, pixelated, signature, logo",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-15T12:00:40.737888+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "86fdda46957f880e2cbbb5bc85222f14a662fe587621e2a6c65ae823a36acb89",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152276953 architecture ai-image-prompts masterpiece, best quality, highly detailed, sharp focus, jed-cornk, corn kernels, a breathtaking, surrealist medieval fortress where the laws of architecture have been replaced by the art of confectionery, centered around a sprawling castle crafted from deep, mahogany-brown gingerbread. the massive curtain walls and towering keeps are reinforced with a staggering, tactile \"kernel texture,\" where millions of vibrant yellow and creamy white corn kernels are embedded into the gingerbread like golden mosaic tiles, creating a dense, bumpy surface that glows under a warm, cinematic light. intricate white icing pipes the edges of the battlements and window frames with a glossy, liquid precision, while colossal candy decorations—translucent ruby-red gummy gems and oversized peppermint discs—are integrated into the stone-work as ornate gargoyles and structural accents. standing on a bridge of crystallized sugar is a striking female character, a \"pastry alchemist\" dressed in flowing gowns of spun-sugar lace and velvet cocoa, her expression one of regal command as she overlooks her edible empire. the scene is a masterclass in contrast, pitting the rustic, earthy tones of the baked gingerbread against the neon brilliance of the corn kernels and the pristine, shimmering white of the frosting, all captured in a hyper-realistic macro style that makes the viewer almost smell the sweet, buttery aroma of the stronghold. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152276953",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/62ec8a6d-6a4b-4620-b926-5cf6c952021f/original=true/62ec8a6d-6a4b-4620-b926-5cf6c952021f.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-14T19:36:39.359494+00:00",
-  "prompt_count": 4273,
+  "generated_at": "2026-12-15T12:00:48.201296+00:00",
+  "prompt_count": 4290,
   "translation": {
     "language": "ar",
     "translated_count": 0,
     "skipped_count": 4189,
-    "failed_count": 84,
-    "updated_at": "2026-12-14T19:36:38Z"
+    "failed_count": 101,
+    "updated_at": "2026-12-15T12:00:46Z"
   }
 }
