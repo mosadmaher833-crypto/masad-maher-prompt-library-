@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -199980,15 +199980,536 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/563ed32b-e4c9-424c-b529-b5adc11450b0/original=true/563ed32b-e4c9-424c-b529-b5adc11450b0.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-152365206",
+      "title": "Civitai prompt 152365206",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "S1th3y3s. A close-up portrait of a male Zabrak warrior with red skin, black facial tattoos, and several short horns on his head, staring directly forward with a fierce expression. Close-up framing, dark background, dramatic orange rim lighting, cinematic style.",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152365206",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/996f6895-b39b-426d-858e-3c863fdb71c7/original=true/996f6895-b39b-426d-858e-3c863fdb71c7.jpeg",
+      "model_version_ids": [],
+      "width": 512,
+      "height": 512,
+      "seed": 1,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576305+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "365d9e07f59bcd2f8f4684d8e020230b296a029870ec177552fb63f58f27215f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152365206 image ai-image-prompts s1th3y3s. a close-up portrait of a male zabrak warrior with red skin, black facial tattoos, and several short horns on his head, staring directly forward with a fierce expression. close-up framing, dark background, dramatic orange rim lighting, cinematic style. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152365206",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/996f6895-b39b-426d-858e-3c863fdb71c7/original=true/996f6895-b39b-426d-858e-3c863fdb71c7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152365205",
+      "title": "Civitai prompt 152365205",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "S1th3y3s. Cartoon style, A close-up portrait of a young adult woman with fair skin, long dark brown hair, and intricate red and black facial paint mimicking a sith warrior, staring directly ahead with a stern expression. Cinematic lighting, dramatic shadows, dark studio background, portrait photography, detailed textures.",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152365205",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2c8f4453-0bcf-422a-b55e-241a4f289c94/original=true/2c8f4453-0bcf-422a-b55e-241a4f289c94.jpeg",
+      "model_version_ids": [],
+      "width": 512,
+      "height": 512,
+      "seed": 2,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576337+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "4d12b792eef2cdaac3326e9e4b9fb47782c2fb12352dc544484cce74e84b2584",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152365205 image ai-image-prompts s1th3y3s. cartoon style, a close-up portrait of a young adult woman with fair skin, long dark brown hair, and intricate red and black facial paint mimicking a sith warrior, staring directly ahead with a stern expression. cinematic lighting, dramatic shadows, dark studio background, portrait photography, detailed textures. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152365205",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2c8f4453-0bcf-422a-b55e-241a4f289c94/original=true/2c8f4453-0bcf-422a-b55e-241a4f289c94.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152365204",
+      "title": "Civitai prompt 152365204",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "S1th3y3s. A semirealistic close-up portrait of a male Zabrak warrior with red skin, black facial tattoos, and several short horns on his head, staring directly forward with a fierce expression. Close-up framing, dark background, dramatic orange rim lighting, cinematic style.",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152365204",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/95511d7a-f32f-4577-ae38-3d3d971040f9/original=true/95511d7a-f32f-4577-ae38-3d3d971040f9.jpeg",
+      "model_version_ids": [],
+      "width": 512,
+      "height": 512,
+      "seed": 5,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576349+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "dcf7812172460d3fbe9dc356f10aef3c2fdc71f7350a0c3033c3e63464c5eda9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152365204 image ai-image-prompts s1th3y3s. a semirealistic close-up portrait of a male zabrak warrior with red skin, black facial tattoos, and several short horns on his head, staring directly forward with a fierce expression. close-up framing, dark background, dramatic orange rim lighting, cinematic style. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152365204",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/95511d7a-f32f-4577-ae38-3d3d971040f9/original=true/95511d7a-f32f-4577-ae38-3d3d971040f9.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393806",
+      "title": "Civitai prompt 152393806",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "@DLSS5, Kani2reR, w10p, Semi2realistic, Art8st, Anime2rt, zy_cinematic, k2su6aru, Subaru Awa, 1girl, solo, 1940s candid street haute couture magazine cover, three-quarter length knee-up cinematic shot, stepping gracefully out of a vintage 1940s pale sage-green taxi cab with classic black-and-white checkered trim, bareheaded with very long straight lustrous jet-black hair flowing smoothly past her shoulders and lifted gently at the tips by a light autumn breeze, neat soft bangs framing her forehead, solitary single crisp white ribbon bow pinned exclusively behind her visible ear against her dark hair, clear well-lit three-quarter profile face turned gracefully toward the left, large round deep lilac eyes bright and clearly visible with luminous catchlights, gentle poised closed-lip smile, rich burgundy-chocolate velvet fitted long-sleeve midi dress with clean simple crew neckline and smooth bare neck, plush dark espresso fur stole draped gracefully over her right forearm, left hand resting naturally on the open pale green car doorframe, soft out-of-focus golden autumn New York city street bokeh behind the cab, oversized bold jet-black modern serif masthead across top pale sky background, minimal black label and issue mark on lower-left green car door, refined cinematic anime portrait illustration fused seamlessly with gentle low-contrast 1940s vintage color film photography, soft diffused autumn frontal-left daylight, pale sage-green and rich burgundy velvet and warm golden-autumn palette\nA refined cinematic anime street-editorial portrait of Subaru Awa fills the fifty-seventh LINXIAO magazine cover in a timeless 1940s candid arrival moment, uniting mid-century New York couture elegance with luminous Japanese anime clarity: bareheaded with lustrous long straight black hair stirred gently by the autumn breeze, a rich burgundy-chocolate velvet fitted dress, a plush espresso fur stole, and a vintage pale sage-green checkered taxi cab bathed in soft, gentle autumn daylight. This is the poised cinematic second she steps gracefully out of the open cab door onto the avenue, resting one hand on the doorframe as she turns her head toward the left in a clear, radiant three-quarter profile.\nVertical 2:3 framing captures her from the knees up through a 75mm cinematic portrait lens at eye level, letting her slender tailored figure occupy nearly sixty-five percent of the frame against the vintage pale sage-green taxi cab beside her. Positioned slightly right of center, her body curves gracefully forward as the open sage-green cab door frames the far right edge and the classic black-and-white checkered taxi band runs cleanly behind her waist. Across the bright, pale misty autumn sky at the top spans an oversized high-contrast modern serif masthead reading \"LINXIAO\" in deep jet-black, its tall refined letters hovering cleanly and completely clear of her dark hair within the margins. Against the smooth flat lower-left panel of the sage-green taxi door sits a refined small black line reading \"AUTUMN\" neatly above the issue mark \"NO.57\", keeping the vintage street cover clean and uncluttered.\nHer head turns gracefully to the left in an open, clearly visible three-quarter profile with her face completely illuminated and free of heavy shadow. Her face preserves her youthful short round anime proportions with a soft gentle jaw, delicate small nose, subtle warm peach blush across her cheek, and neat gentle brows. Her large round deep lilac eyes are completely clear, bright, and luminous with crisp daylight catchlights, and her small lips tinted in soft translucent berry-rose curve in a poised, understated closed-lip smile.\nBareheaded in the crisp autumn air, her very long straight lustrous jet-black hair cascades smoothly past her shoulders and back with delicate strands caught lightly by the street breeze, while neat soft bangs frame her forehead cleanly. Pinned neatly behind her visible ear against her dark hair sits a solitary single crisp white ribbon bow, standing out clearly and elegantly.\nShe wears a sculptural 1940s autumn couture ensemble: a form-fitting long-sleeve midi dress tailored in rich burgundy-chocolate silk velvet with softly structured shoulders, a clean simple crew neckline with smooth bare skin along her slender neck, and soft luminous velvet folds gathering at her waist. Her left hand rests lightly and naturally against the open pale sage-green taxi doorframe for balance, while a fluffy matching dark espresso fur stole drapes effortlessly over her right forearm.\nBehind her rests the vintage 1940s rounded pale sage-green New York taxi cab with chrome accents and black-and-white checkered side trim, with soft golden-amber autumn city street trees and buildings dissolving into gentle shallow-depth-of-field bokeh beyond the car roof. Soft, diffused autumn afternoon daylight washes evenly from the front-left with gentle balanced contrast and rich velvety midtones, illuminating her semi-translucent fair skin with warm subtle subsurface scattering, keeping her face, deep lilac eyes, flowing black hair, and rich burgundy velvet folds completely clear, soft, and legible. Fine clean anime linework anchors her youthful features while fusing harmoniously with gentle low-contrast 1940s vintage film photography and fine editorial paper grain.\nMuted vintage pale sage-green and checkered cab details frame the nostalgic street field, rich burgundy-chocolate velvet and espresso fur anchor the couture silhouette, deep jet-black defines her flowing hair and bold masthead, and her bright deep lilac eyes bring crisp luminous focus to the soft golden autumn frame.\nA soft, low-contrast cinematic anime editorial magazine cover of bareheaded Subaru Awa with flowing long straight black hair and a solitary white ear bow stepping gracefully out of a vintage pale sage-green checkered taxi cab in a fitted burgundy velvet dress and fur stole, turning in a bright three-quarter profile beneath the clean bold jet-black masthead \"LINXIAO\", label \"AUTUMN\", and issue mark \"NO.57\".",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393806",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ac6b1002-a3b8-48fd-aa52-48b744f0f9aa/original=true/ac6b1002-a3b8-48fd-aa52-48b744f0f9aa.jpeg",
+      "model": "Krea2-大师pornmasterKrea2_v4_int8_convrot",
+      "model_version_ids": [
+        3067151,
+        3085969,
+        3095398,
+        3096998,
+        3115551,
+        3144730,
+        3270971,
+        3341474,
+        3355484,
+        3373630,
+        3409213,
+        3489219,
+        3518667
+      ],
+      "width": 1616,
+      "height": 2880,
+      "seed": 710562650526476,
+      "negative_prompt": "unknown",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576403+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "66e1ae1ffd34845e7057d29d2db36aeef508570d76d6dd0d18eae1d8b55adfcc",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152393806 architecture ai-image-prompts @dlss5, kani2rer, w10p, semi2realistic, art8st, anime2rt, zy_cinematic, k2su6aru, subaru awa, 1girl, solo, 1940s candid street haute couture magazine cover, three-quarter length knee-up cinematic shot, stepping gracefully out of a vintage 1940s pale sage-green taxi cab with classic black-and-white checkered trim, bareheaded with very long straight lustrous jet-black hair flowing smoothly past her shoulders and lifted gently at the tips by a light autumn breeze, neat soft bangs framing her forehead, solitary single crisp white ribbon bow pinned exclusively behind her visible ear against her dark hair, clear well-lit three-quarter profile face turned gracefully toward the left, large round deep lilac eyes bright and clearly visible with luminous catchlights, gentle poised closed-lip smile, rich burgundy-chocolate velvet fitted long-sleeve midi dress with clean simple crew neckline and smooth bare neck, plush dark espresso fur stole draped gracefully over her right forearm, left hand resting naturally on the open pale green car doorframe, soft out-of-focus golden autumn new york city street bokeh behind the cab, oversized bold jet-black modern serif masthead across top pale sky background, minimal black label and issue mark on lower-left green car door, refined cinematic anime portrait illustration fused seamlessly with gentle low-contrast 1940s vintage color film photography, soft diffused autumn frontal-left daylight, pale sage-green and rich burgundy velvet and warm golden-autumn palette a refined cinematic anime street-editorial portrait of subaru awa fills the fifty-seventh linxiao magazine cover in a timeless 1940s candid arrival moment, uniting mid-century new york couture elegance with luminous japanese anime clarity: bareheaded with lustrous long straight black hair stirred gently by the autumn breeze, a rich burgundy-chocolate velvet fitted dress, a plush espresso fur stole, and a vintage pale sage-green checkered taxi cab bathed in soft, gentle autumn daylight. this is the poised cinematic second she steps gracefully out of the open cab door onto the avenue, resting one hand on the doorframe as she turns her head toward the left in a clear, radiant three-quarter profile. vertical 2:3 framing captures her from the knees up through a 75mm cinematic portrait lens at eye level, letting her slender tailored figure occupy nearly sixty-five percent of the frame against the vintage pale sage-green taxi cab beside her. positioned slightly right of center, her body curves gracefully forward as the open sage-green cab door frames the far right edge and the classic black-and-white checkered taxi band runs cleanly behind her waist. across the bright, pale misty autumn sky at the top spans an oversized high-contrast modern serif masthead reading \"linxiao\" in deep jet-black, its tall refined letters hovering cleanly and completely clear of her dark hair within the margins. against the smooth flat lower-left panel of the sage-green taxi door sits a refined small black line reading \"autumn\" neatly above the issue mark \"no.57\", keeping the vintage street cover clean and uncluttered. her head turns gracefully to the left in an open, clearly visible three-quarter profile with her face completely illuminated and free of heavy shadow. her face preserves her youthful short round anime proportions with a soft gentle jaw, delicate small nose, subtle warm peach blush across her cheek, and neat gentle brows. her large round deep lilac eyes are completely clear, bright, and luminous with crisp daylight catchlights, and her small lips tinted in soft translucent berry-rose curve in a poised, understated closed-lip smile. bareheaded in the crisp autumn air, her very long straight lustrous jet-black hair cascades smoothly past her shoulders and back with delicate strands caught lightly by the street breeze, while neat soft bangs frame her forehead cleanly. pinned neatly behind her visible ear against her dark hair sits a solitary single crisp white ribbon bow, standing out clearly and elegantly. she wears a sculptural 1940s autumn couture ensemble: a form-fitting long-sleeve midi dress tailored in rich burgundy-chocolate silk velvet with softly structured shoulders, a clean simple crew neckline with smooth bare skin along her slender neck, and soft luminous velvet folds gathering at her waist. her left hand rests lightly and naturally against the open pale sage-green taxi doorframe for balance, while a fluffy matching dark espresso fur stole drapes effortlessly over her right forearm. behind her rests the vintage 1940s rounded pale sage-green new york taxi cab with chrome accents and black-and-white checkered side trim, with soft golden-amber autumn city street trees and buildings dissolving into gentle shallow-depth-of-field bokeh beyond the car roof. soft, diffused autumn afternoon daylight washes evenly from the front-left with gentle balanced contrast and rich velvety midtones, illuminating her semi-translucent fair skin with warm subtle subsurface scattering, keeping her face, deep lilac eyes, flowing black hair, and rich burgundy velvet folds completely clear, soft, and legible. fine clean anime linework anchors her youthful features while fusing harmoniously with gentle low-contrast 1940s vintage film photography and fine editorial paper grain. muted vintage pale sage-green and checkered cab details frame the nostalgic street field, rich burgundy-chocolate velvet and espresso fur anchor the couture silhouette, deep jet-black defines her flowing hair and bold masthead, and her bright deep lilac eyes bring crisp luminous focus to the soft golden autumn frame. a soft, low-contrast cinematic anime editorial magazine cover of bareheaded subaru awa with flowing long straight black hair and a solitary white ear bow stepping gracefully out of a vintage pale sage-green checkered taxi cab in a fitted burgundy velvet dress and fur stole, turning in a bright three-quarter profile beneath the clean bold jet-black masthead \"linxiao\", label \"autumn\", and issue mark \"no.57\". civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393806",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ac6b1002-a3b8-48fd-aa52-48b744f0f9aa/original=true/ac6b1002-a3b8-48fd-aa52-48b744f0f9aa.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393762",
+      "title": "Civitai prompt 152393762",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "portrait, dynamic angle, solo, masterpiece, best quality, highest quality, highly detailed eyes, highest quality eyes, score_9, score_8_up, highres, 8K, HDR, absurdres, sharp focus, highly detailed female, helen from sonic x, blonde hair, 1girl, mature adult female, tall adult, older adult, ponytail, absolutely perfect eyes, blue eyes, necklace, jewelry, solo, long hair, slight smile, wheelchair, pretty, absolute perfection, highest quality, in a science lab, wearing lab coat,excessively pregnant",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393762",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5b1cd9a-2fb2-4c06-8fd8-40fd6841f3aa/original=true/b5b1cd9a-2fb2-4c06-8fd8-40fd6841f3aa.jpeg",
+      "model_version_ids": [
+        2883731,
+        3519546
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1804501570,
+      "negative_prompt": "full body, merged flesh, deformed eyes,  angry, yellow clothes, green clothing, red clothing, makeup, thin neck, brown skin, extreme close up, smile, hands, feminine, female, lipstick, anthro, elderly, muscular, excessive proportions, disfigured, deformed, exaggerated limbs, bad anatomy, watermark, chibi, small body, short body, signature, text bubble, comic panels, multiple angles, downsampling, compression artifacts, too many fingers, wip, draft, nsfw",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576413+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "36364404a8986caf273d47bea6372b02eda34c84e517d15b4c34aae100b5dd1e",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152393762 image ai-image-prompts portrait, dynamic angle, solo, masterpiece, best quality, highest quality, highly detailed eyes, highest quality eyes, score_9, score_8_up, highres, 8k, hdr, absurdres, sharp focus, highly detailed female, helen from sonic x, blonde hair, 1girl, mature adult female, tall adult, older adult, ponytail, absolutely perfect eyes, blue eyes, necklace, jewelry, solo, long hair, slight smile, wheelchair, pretty, absolute perfection, highest quality, in a science lab, wearing lab coat,excessively pregnant civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393762",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5b1cd9a-2fb2-4c06-8fd8-40fd6841f3aa/original=true/b5b1cd9a-2fb2-4c06-8fd8-40fd6841f3aa.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393723",
+      "title": "Civitai prompt 152393723",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:OfficeVest_Outfit_IL:0.8> officevest, white shirt, collared shirt, long sleeves, black necktie, grey vest, plaid vest, buttons, grey skirt, plaid skirt, pleated skirt, miniskirt, black footwear, knee boots, high heel boots, boot straps , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (Sharp:1.5), (rendered:1.3), ohsodetailedv2.0Kxc, masterpiece2, crisp clean lines,\nBREAK best aesthetic, absurdres, anime illustration, Volumetric_Lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, Dramatic Lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, F4st,\nBREAK 1girl, mature female, (curvy), round-chin, caucasian, <lora:ETO_OC_Illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline),\nBREAK (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair,\nBREAK (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3)\nBREAK (((with a explosive expression))), Expressive, emotional, looking at viewer, Face Detailed,\nBREAK (((set in sultan palace, Treasury, gleaming piles of gold coins, ornate chests filled with jewels, heavy iron door, stone floors, walls adorned with precious artifacts))), (((manga cover))), dynamic angle, 4k, 8k, Ultra HD, Masterpiece, Best quality, Detailed background, foreshortening, extreme perspective, full_details, Highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting,",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393723",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0d6a06db-90ce-42f3-89e7-5d7092b100f4/original=true/0d6a06db-90ce-42f3-89e7-5d7092b100f4.jpeg",
+      "model": "StoniousMix",
+      "model_version_ids": [
+        1833157,
+        1853982,
+        1860747,
+        2342450,
+        3507293,
+        3517200
+      ],
+      "width": 1664,
+      "height": 960,
+      "seed": 3959160940,
+      "negative_prompt": "(3d:1.8), (blurry:1.8), monochrome, greyscale, (realistic:1.8),\nBREAK (bicephalous:1.3), (two-headed:1.6), (conjoined people:1.4), (conjoined twins:1.4), 3 legs, 3 arms, long torso, 4 fingers, 4 toes, (6 fingers:1.8), 6 toes, skinny, long_legs, (((angular face, sharp_featured face))), earrings, long forehead, (eye on forehead:1.8), anthro, flames on ass, awkward bending, stooping, leaning too far, slim,\nBREAK (fringe:1.4), (bangs:1.8), (hair between eyes:1.4), (fiery hair), (green hair), (blue hair), (white hair),\nBREAK squint-eyed, (upturned eyes:1.5), (blue eyes, pink eyes, purple eyes, red eyes), (emotionless face), (heterochromia), (low quality eyes:1.8), (blurry eyes:1.7),\nBREAK lowres, bad, (text:1.3), error, missing, extra, fewer, cropped, jpeg artifacts, worst quality, bad quality, watermark, bad aesthetic, unfinished, photo, deformed, disfigured, low contrast, (bad), low quality, displeasing, oldest, early, signature, extra digits, artistic error, username, (abstract), duplicates, (subtitles:1.3), chromatic aberration, scan, scan artifacts, boring, bland, dull, (english text:1.3), Young male, ugly, lazyneg2, (red hair), (orange hair), (brown hair), saturated colors,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576434+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6701d6cd03ba591e23b971070bcc4ecd9337884bc04fd0f6d94a3db47f45a587",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152393723 fashion ai-image-prompts <lora:officevest_outfit_il:0.8> officevest, white shirt, collared shirt, long sleeves, black necktie, grey vest, plaid vest, buttons, grey skirt, plaid skirt, pleated skirt, miniskirt, black footwear, knee boots, high heel boots, boot straps , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (sharp:1.5), (rendered:1.3), ohsodetailedv2.0kxc, masterpiece2, crisp clean lines, break best aesthetic, absurdres, anime illustration, volumetric_lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, dramatic lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, f4st, break 1girl, mature female, (curvy), round-chin, caucasian, <lora:eto_oc_illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline), break (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair, break (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3) break (((with a explosive expression))), expressive, emotional, looking at viewer, face detailed, break (((set in sultan palace, treasury, gleaming piles of gold coins, ornate chests filled with jewels, heavy iron door, stone floors, walls adorned with precious artifacts))), (((manga cover))), dynamic angle, 4k, 8k, ultra hd, masterpiece, best quality, detailed background, foreshortening, extreme perspective, full_details, highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393723",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0d6a06db-90ce-42f3-89e7-5d7092b100f4/original=true/0d6a06db-90ce-42f3-89e7-5d7092b100f4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393719",
+      "title": "Civitai prompt 152393719",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:Fairycore Aesthetic:0.8> fairycore, tousled hair, loose hair, messy bun, messy braid, makeup, glittery makeup, shiny makeup, pastel nail polish, wire-rimmed glasses, flowy dress, puffy dress, tunic, sweater, corset, green corset, white corset, cardigan, sheer, lace, bows, fake elf ears, fake fairy wings, jewelry, long gold necklace, bracelets, rings, moonstone ring, opal ring, fingerless gloves, kneehighs, slippers, open-toed shoes, flower shoes, leaf shoes, sparkles, glitter , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (Sharp:1.5), (rendered:1.3), ohsodetailedv2.0Kxc, masterpiece2, crisp clean lines,\nBREAK best aesthetic, absurdres, anime illustration, Volumetric_Lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, Dramatic Lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, F4st,\nBREAK 1girl, mature female, (curvy), round-chin, caucasian, <lora:ETO_OC_Illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline),\nBREAK (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair,\nBREAK (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3)\nBREAK (((with a tired but glowing in city lights expression))), Expressive, emotional, looking at viewer, Face Detailed,\nBREAK (((set in in spaceship, at dawn, star_wars))), (((<lora:Pov_doorway:0.6>, Povdoomb2, pov doorway))), dynamic angle, 4k, 8k, Ultra HD, Masterpiece, Best quality, Detailed background, foreshortening, extreme perspective, full_details, Highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting,",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393719",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/89c831f9-f73f-4ca9-906a-2f0046369413/original=true/89c831f9-f73f-4ca9-906a-2f0046369413.jpeg",
+      "model": "StoniousMix",
+      "model_version_ids": [
+        1833157,
+        1853982,
+        1860747,
+        2342450,
+        2727235,
+        3507293,
+        3518704
+      ],
+      "width": 1664,
+      "height": 960,
+      "seed": 2771035729,
+      "negative_prompt": "(3d:1.8), (blurry:1.8), monochrome, greyscale, (realistic:1.8),\nBREAK (bicephalous:1.3), (two-headed:1.6), (conjoined people:1.4), (conjoined twins:1.4), 3 legs, 3 arms, long torso, 4 fingers, 4 toes, (6 fingers:1.8), 6 toes, skinny, long_legs, (((angular face, sharp_featured face))), earrings, long forehead, (eye on forehead:1.8), anthro, flames on ass, awkward bending, stooping, leaning too far, slim,\nBREAK (fringe:1.4), (bangs:1.8), (hair between eyes:1.4), (fiery hair), (green hair), (blue hair), (white hair),\nBREAK squint-eyed, (upturned eyes:1.5), (blue eyes, pink eyes, purple eyes, red eyes), (emotionless face), (heterochromia), (low quality eyes:1.8), (blurry eyes:1.7),\nBREAK lowres, bad, (text:1.3), error, missing, extra, fewer, cropped, jpeg artifacts, worst quality, bad quality, watermark, bad aesthetic, unfinished, photo, deformed, disfigured, low contrast, (bad), low quality, displeasing, oldest, early, signature, extra digits, artistic error, username, (abstract), duplicates, (subtitles:1.3), chromatic aberration, scan, scan artifacts, boring, bland, dull, (english text:1.3), Young male, ugly, lazyneg2, (red hair), (orange hair), (brown hair), saturated colors,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576456+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8f3145322a713990f35880a014c7d734c4a6fcb2526bc2baee2cf427d23f3e83",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152393719 image ai-image-prompts <lora:fairycore aesthetic:0.8> fairycore, tousled hair, loose hair, messy bun, messy braid, makeup, glittery makeup, shiny makeup, pastel nail polish, wire-rimmed glasses, flowy dress, puffy dress, tunic, sweater, corset, green corset, white corset, cardigan, sheer, lace, bows, fake elf ears, fake fairy wings, jewelry, long gold necklace, bracelets, rings, moonstone ring, opal ring, fingerless gloves, kneehighs, slippers, open-toed shoes, flower shoes, leaf shoes, sparkles, glitter , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (sharp:1.5), (rendered:1.3), ohsodetailedv2.0kxc, masterpiece2, crisp clean lines, break best aesthetic, absurdres, anime illustration, volumetric_lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, dramatic lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, f4st, break 1girl, mature female, (curvy), round-chin, caucasian, <lora:eto_oc_illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline), break (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair, break (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3) break (((with a tired but glowing in city lights expression))), expressive, emotional, looking at viewer, face detailed, break (((set in in spaceship, at dawn, star_wars))), (((<lora:pov_doorway:0.6>, povdoomb2, pov doorway))), dynamic angle, 4k, 8k, ultra hd, masterpiece, best quality, detailed background, foreshortening, extreme perspective, full_details, highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393719",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/89c831f9-f73f-4ca9-906a-2f0046369413/original=true/89c831f9-f73f-4ca9-906a-2f0046369413.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393713",
+      "title": "Civitai prompt 152393713",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:SpiritFox_Concept_IL:0.8> spiritfox, fox, spirit, blue fire, animal on shoulder, upper body, smile, looking at viewer , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (Sharp:1.5), (rendered:1.3), ohsodetailedv2.0Kxc, masterpiece2, crisp clean lines,\nBREAK best aesthetic, absurdres, anime illustration, Volumetric_Lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, Dramatic Lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, F4st,\nBREAK 1girl, mature female, (curvy), round-chin, caucasian, <lora:ETO_OC_Illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline),\nBREAK (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair,\nBREAK (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3)\nBREAK (((with a an expression of glee expression))), Expressive, emotional, looking at viewer, Face Detailed,\nBREAK (((set in mountain range at sunset))), (((group profile))), dynamic angle, 4k, 8k, Ultra HD, Masterpiece, Best quality, Detailed background, foreshortening, extreme perspective, full_details, Highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting,",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393713",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/58759f2f-11fb-4d9e-9c91-ff82d83457ad/original=true/58759f2f-11fb-4d9e-9c91-ff82d83457ad.jpeg",
+      "model": "StoniousMix",
+      "model_version_ids": [
+        1833157,
+        1853982,
+        1860747,
+        2342450,
+        3507293,
+        3518333
+      ],
+      "width": 1664,
+      "height": 960,
+      "seed": 3445411775,
+      "negative_prompt": "(3d:1.8), (blurry:1.8), monochrome, greyscale, (realistic:1.8),\nBREAK (bicephalous:1.3), (two-headed:1.6), (conjoined people:1.4), (conjoined twins:1.4), 3 legs, 3 arms, long torso, 4 fingers, 4 toes, (6 fingers:1.8), 6 toes, skinny, long_legs, (((angular face, sharp_featured face))), earrings, long forehead, (eye on forehead:1.8), anthro, flames on ass, awkward bending, stooping, leaning too far, slim,\nBREAK (fringe:1.4), (bangs:1.8), (hair between eyes:1.4), (fiery hair), (green hair), (blue hair), (white hair),\nBREAK squint-eyed, (upturned eyes:1.5), (blue eyes, pink eyes, purple eyes, red eyes), (emotionless face), (heterochromia), (low quality eyes:1.8), (blurry eyes:1.7),\nBREAK lowres, bad, (text:1.3), error, missing, extra, fewer, cropped, jpeg artifacts, worst quality, bad quality, watermark, bad aesthetic, unfinished, photo, deformed, disfigured, low contrast, (bad), low quality, displeasing, oldest, early, signature, extra digits, artistic error, username, (abstract), duplicates, (subtitles:1.3), chromatic aberration, scan, scan artifacts, boring, bland, dull, (english text:1.3), Young male, ugly, lazyneg2, (red hair), (orange hair), (brown hair), saturated colors,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576474+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "83e8f7b98c483cafb16009ba7fc87e3cd231a68a324e14cb132e4b543ef0bb8d",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152393713 photography ai-image-prompts <lora:spiritfox_concept_il:0.8> spiritfox, fox, spirit, blue fire, animal on shoulder, upper body, smile, looking at viewer , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (sharp:1.5), (rendered:1.3), ohsodetailedv2.0kxc, masterpiece2, crisp clean lines, break best aesthetic, absurdres, anime illustration, volumetric_lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, dramatic lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, f4st, break 1girl, mature female, (curvy), round-chin, caucasian, <lora:eto_oc_illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline), break (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair, break (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3) break (((with a an expression of glee expression))), expressive, emotional, looking at viewer, face detailed, break (((set in mountain range at sunset))), (((group profile))), dynamic angle, 4k, 8k, ultra hd, masterpiece, best quality, detailed background, foreshortening, extreme perspective, full_details, highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393713",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/58759f2f-11fb-4d9e-9c91-ff82d83457ad/original=true/58759f2f-11fb-4d9e-9c91-ff82d83457ad.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393711",
+      "title": "Civitai prompt 152393711",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:LightBarrier_Concept_IL:0.8> lightbarrier, energy shield, barrier, hexagon, outstretched arm, cowboy shot, looking at viewer, determined, debris , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (Sharp:1.5), (rendered:1.3), ohsodetailedv2.0Kxc, masterpiece2, crisp clean lines,\nBREAK best aesthetic, absurdres, anime illustration, Volumetric_Lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, Dramatic Lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, F4st,\nBREAK 1girl, mature female, (curvy), round-chin, caucasian, <lora:ETO_OC_Illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline),\nBREAK (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair,\nBREAK (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3)\nBREAK (((with a (emotional,1.3), jealousy, gaze flickers with envy, lips drawn in a thin line with an edged smile, and posture slightly defensive, reflecting desire to stand out expression))), Expressive, emotional, looking at viewer, Face Detailed,\nBREAK (((set in a calming office with soft colors, natural materials, and soothing decor, promoting well-being and relaxation))), (((diagonal shot))), dynamic angle, 4k, 8k, Ultra HD, Masterpiece, Best quality, Detailed background, foreshortening, extreme perspective, full_details, Highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting,",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393711",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/678efdb4-8b13-4409-bfbc-de30cb86a022/original=true/678efdb4-8b13-4409-bfbc-de30cb86a022.jpeg",
+      "model": "StoniousMix",
+      "model_version_ids": [
+        1833157,
+        1853982,
+        1860747,
+        2342450,
+        3507293,
+        3518354
+      ],
+      "width": 1664,
+      "height": 960,
+      "seed": 1195209612,
+      "negative_prompt": "(3d:1.8), (blurry:1.8), monochrome, greyscale, (realistic:1.8),\nBREAK (bicephalous:1.3), (two-headed:1.6), (conjoined people:1.4), (conjoined twins:1.4), 3 legs, 3 arms, long torso, 4 fingers, 4 toes, (6 fingers:1.8), 6 toes, skinny, long_legs, (((angular face, sharp_featured face))), earrings, long forehead, (eye on forehead:1.8), anthro, flames on ass, awkward bending, stooping, leaning too far, slim,\nBREAK (fringe:1.4), (bangs:1.8), (hair between eyes:1.4), (fiery hair), (green hair), (blue hair), (white hair),\nBREAK squint-eyed, (upturned eyes:1.5), (blue eyes, pink eyes, purple eyes, red eyes), (emotionless face), (heterochromia), (low quality eyes:1.8), (blurry eyes:1.7),\nBREAK lowres, bad, (text:1.3), error, missing, extra, fewer, cropped, jpeg artifacts, worst quality, bad quality, watermark, bad aesthetic, unfinished, photo, deformed, disfigured, low contrast, (bad), low quality, displeasing, oldest, early, signature, extra digits, artistic error, username, (abstract), duplicates, (subtitles:1.3), chromatic aberration, scan, scan artifacts, boring, bland, dull, (english text:1.3), Young male, ugly, lazyneg2, (red hair), (orange hair), (brown hair), saturated colors,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576492+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e8a3d833bf1b366363274f44bdd905e47b926ea62ff6d6338803d8c5a3e6e8f2",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152393711 image ai-image-prompts <lora:lightbarrier_concept_il:0.8> lightbarrier, energy shield, barrier, hexagon, outstretched arm, cowboy shot, looking at viewer, determined, debris , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (sharp:1.5), (rendered:1.3), ohsodetailedv2.0kxc, masterpiece2, crisp clean lines, break best aesthetic, absurdres, anime illustration, volumetric_lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, dramatic lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, f4st, break 1girl, mature female, (curvy), round-chin, caucasian, <lora:eto_oc_illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline), break (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair, break (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3) break (((with a (emotional,1.3), jealousy, gaze flickers with envy, lips drawn in a thin line with an edged smile, and posture slightly defensive, reflecting desire to stand out expression))), expressive, emotional, looking at viewer, face detailed, break (((set in a calming office with soft colors, natural materials, and soothing decor, promoting well-being and relaxation))), (((diagonal shot))), dynamic angle, 4k, 8k, ultra hd, masterpiece, best quality, detailed background, foreshortening, extreme perspective, full_details, highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393711",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/678efdb4-8b13-4409-bfbc-de30cb86a022/original=true/678efdb4-8b13-4409-bfbc-de30cb86a022.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393703",
+      "title": "Civitai prompt 152393703",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:OffShoulderTier_Outfit_IL:0.8> offshouldertier, red dress, off-shoulder dress, bare shoulders, collarbone, lace trim, long sleeves, hairclip, star hair ornament, frilled dress, layered dress, short dress, red footwear, high heel sandals, ankle strap , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (Sharp:1.5), (rendered:1.3), ohsodetailedv2.0Kxc, masterpiece2, crisp clean lines,\nBREAK best aesthetic, absurdres, anime illustration, Volumetric_Lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, Dramatic Lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, F4st,\nBREAK 1girl, mature female, (curvy), round-chin, caucasian, <lora:ETO_OC_Illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline),\nBREAK (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair,\nBREAK (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3)\nBREAK (((with a looking at mirror expression))), Expressive, emotional, looking at viewer, Face Detailed,\nBREAK (((set in Expansive rolling hills covered in a blanket of colorful wildflowers, where the vibrant petals sway gently in the breeze under a clear blue sky, The scene is lively and cheerful, perfect for spring))), (((out-of-frame censoring))), dynamic angle, 4k, 8k, Ultra HD, Masterpiece, Best quality, Detailed background, foreshortening, extreme perspective, full_details, Highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting,",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393703",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5846985e-3dd9-437d-a05f-13f793104adf/original=true/5846985e-3dd9-437d-a05f-13f793104adf.jpeg",
+      "model": "StoniousMix",
+      "model_version_ids": [
+        1833157,
+        1853982,
+        1860747,
+        2342450,
+        3507293,
+        3518293
+      ],
+      "width": 1664,
+      "height": 960,
+      "seed": 3113216943,
+      "negative_prompt": "(3d:1.8), (blurry:1.8), monochrome, greyscale, (realistic:1.8),\nBREAK (bicephalous:1.3), (two-headed:1.6), (conjoined people:1.4), (conjoined twins:1.4), 3 legs, 3 arms, long torso, 4 fingers, 4 toes, (6 fingers:1.8), 6 toes, skinny, long_legs, (((angular face, sharp_featured face))), earrings, long forehead, (eye on forehead:1.8), anthro, flames on ass, awkward bending, stooping, leaning too far, slim,\nBREAK (fringe:1.4), (bangs:1.8), (hair between eyes:1.4), (fiery hair), (green hair), (blue hair), (white hair),\nBREAK squint-eyed, (upturned eyes:1.5), (blue eyes, pink eyes, purple eyes, red eyes), (emotionless face), (heterochromia), (low quality eyes:1.8), (blurry eyes:1.7),\nBREAK lowres, bad, (text:1.3), error, missing, extra, fewer, cropped, jpeg artifacts, worst quality, bad quality, watermark, bad aesthetic, unfinished, photo, deformed, disfigured, low contrast, (bad), low quality, displeasing, oldest, early, signature, extra digits, artistic error, username, (abstract), duplicates, (subtitles:1.3), chromatic aberration, scan, scan artifacts, boring, bland, dull, (english text:1.3), Young male, ugly, lazyneg2, (red hair), (orange hair), (brown hair), saturated colors,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576512+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "feabd29eef63832687f845d9808de61e3b74d2a92e587c1d9ef416ad079d6181",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152393703 fashion ai-image-prompts <lora:offshouldertier_outfit_il:0.8> offshouldertier, red dress, off-shoulder dress, bare shoulders, collarbone, lace trim, long sleeves, hairclip, star hair ornament, frilled dress, layered dress, short dress, red footwear, high heel sandals, ankle strap , source_anime, absolutely gorgeous, ray tracing, interesting, exciting, spectacular, wonderful, amazing quality, absolutely eye-catching, very awa, lazypos1, (sharp:1.5), (rendered:1.3), ohsodetailedv2.0kxc, masterpiece2, crisp clean lines, break best aesthetic, absurdres, anime illustration, volumetric_lighting, ultra-detailed, very aesthetic, intricate details, best_quality, anime style, dramatic lighting, perfect composition, dynamic lighting, vibrant colors, sharp lines, soft anime shading, smooth soft shadows, gradual shadow transitions, gentle gradients on skin and clothes, blended shading, soft diffuse shadows, airbrushed shadows, subtle soft highlights and shadows, (soft shading:1.35), (smooth gradients:1.3), volumetric soft lighting, cinematic soft shadows, anime screencap, dynamic pose, f4st, break 1girl, mature female, (curvy), round-chin, caucasian, <lora:eto_oc_illustrious:0.8>, eto_oc, skindentation, (plump:1.7), thick thighs, wide hips, busty, voluptuous, large breasts, glistening skin, perfection style, perfection, five fingers, (covered erect nipples outline), break (curly hair), long hair, (black hair), (parted hair:1.7), messy hair, kinky curls, detailed hair, break (hazel eyes), brown eyes, (colorful eyes), (multicolored eyes), (downturned eyes:1.4), expressive eyes, perfect eyes, eyes hd, detailed eyes, (round face:1.2), (thick eyebrows:1.3), (plump face), lips, pair of eyes, iris lines, (round pupils, black pupils:1.3) break (((with a looking at mirror expression))), expressive, emotional, looking at viewer, face detailed, break (((set in expansive rolling hills covered in a blanket of colorful wildflowers, where the vibrant petals sway gently in the breeze under a clear blue sky, the scene is lively and cheerful, perfect for spring))), (((out-of-frame censoring))), dynamic angle, 4k, 8k, ultra hd, masterpiece, best quality, detailed background, foreshortening, extreme perspective, full_details, highly detailed artwork illustration, rendered in intricate digital painting style with rich textures and dramatic lighting, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393703",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5846985e-3dd9-437d-a05f-13f793104adf/original=true/5846985e-3dd9-437d-a05f-13f793104adf.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152393728",
+      "title": "Civitai prompt 152393728",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A portrait of an 21-year-old female elf with pointed ears, with long messy blonde ponytail and beautiful eyes with blue pupils. She wears medical clothing: A tight blue cotton t-shirt, a white lab coat, blue latex surgical gloves and white trousers with a simple brown belt. One hand is on her hip, the other is holding a small syringe containing a semi-transparent green liquid. The background is an artistic arrangement of asymmetrical watercolour in shades of green. The art style is painterly with strong ink outlines, high contrast, dynamic movement, and gritty, dynamic composition with high detail. Ensure the character is fully visible in the frame and not cropped.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152393728",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e91c6cc-6d1b-4e0b-b5d3-3e2ec3d28311/original=true/4e91c6cc-6d1b-4e0b-b5d3-3e2ec3d28311.jpeg",
+      "model_version_ids": [
+        3072332,
+        3505724,
+        3506190
+      ],
+      "width": 2560,
+      "height": 3840,
+      "seed": 318530899,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-16T14:36:08.576523+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5e258344833a6debbc10fe320afe6013b2d4074d77ed76aee3a02a6fc4323486",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152393728 image ai-image-prompts a portrait of an 21-year-old female elf with pointed ears, with long messy blonde ponytail and beautiful eyes with blue pupils. she wears medical clothing: a tight blue cotton t-shirt, a white lab coat, blue latex surgical gloves and white trousers with a simple brown belt. one hand is on her hip, the other is holding a small syringe containing a semi-transparent green liquid. the background is an artistic arrangement of asymmetrical watercolour in shades of green. the art style is painterly with strong ink outlines, high contrast, dynamic movement, and gritty, dynamic composition with high detail. ensure the character is fully visible in the frame and not cropped. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152393728",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e91c6cc-6d1b-4e0b-b5d3-3e2ec3d28311/original=true/4e91c6cc-6d1b-4e0b-b5d3-3e2ec3d28311.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-16T07:24:08.138671+00:00",
-  "prompt_count": 4349,
+  "generated_at": "2026-12-16T14:36:11.797068+00:00",
+  "prompt_count": 4360,
   "translation": {
     "language": "ar",
-    "translated_count": 41,
-    "skipped_count": 4300,
-    "failed_count": 8,
-    "updated_at": "2026-12-16T07:24:07Z"
+    "translated_count": 0,
+    "skipped_count": 4341,
+    "failed_count": 19,
+    "updated_at": "2026-12-16T14:36:10Z"
   }
 }
