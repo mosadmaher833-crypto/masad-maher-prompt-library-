@@ -5783,7 +5783,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-3e1458fb343e",
@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -202997,15 +202997,233 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/70f451d5-0085-4acf-9642-3d52115e79b8/original=true/70f451d5-0085-4acf-9642-3d52115e79b8.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-152526224",
+      "title": "Civitai prompt 152526224",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Close-up portrait of a 18 year old woman with blonde hair and light blue eyes seen in 7/8 profile, head turned toward the camera but eyes looking upward and to the left. Her mouth is open and her tongue is out, and an erect penis is near the tip of her tongue. She has white, viscous semen coating the end of her tongue with one drip about to fall. She also has a line of semen just under the right side of her bottom lip that extends to her chin. She has a small earring. Background is out of focus, suggesting an indoor setting. Natural lighting with soft shadows. Skin texture visible. Style: intimate, candid, shallow depth of field. Color palette: warm, neutral tones.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152526224",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/12dfd3eb-3fea-442f-ac87-468c0d8f70f7/original=true/12dfd3eb-3fea-442f-ac87-468c0d8f70f7.jpeg",
+      "model_version_ids": [
+        128078
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 7869,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T19:46:21.876800+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "35ccec538f3fb4d963aaf01578434f219cf1298937b97878eec0d1fc59536e15",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152526224 image ai-image-prompts close-up portrait of a 18 year old woman with blonde hair and light blue eyes seen in 7/8 profile, head turned toward the camera but eyes looking upward and to the left. her mouth is open and her tongue is out, and an erect penis is near the tip of her tongue. she has white, viscous semen coating the end of her tongue with one drip about to fall. she also has a line of semen just under the right side of her bottom lip that extends to her chin. she has a small earring. background is out of focus, suggesting an indoor setting. natural lighting with soft shadows. skin texture visible. style: intimate, candid, shallow depth of field. color palette: warm, neutral tones. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152526224",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/12dfd3eb-3fea-442f-ac87-468c0d8f70f7/original=true/12dfd3eb-3fea-442f-ac87-468c0d8f70f7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152523997",
+      "title": "Civitai prompt 152523997",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "uz_74k,A cinematic, hyper-detailed shot of a heavily modified armored uz_74k  van in a neon-lit cyberpunk megacity at night, aggressive off-road brush guards, custom lifted suspension, vibrant electric cyan and hot pink neon accents, glowing headlights piercing through thick atmospheric fog, slick wet asphalt reflecting bright cyberpunk signs, rich saturated color grading, photorealistic textures, dramatic action movie framing, 8k resolution",
+      "quality_score": 8.4,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152523997",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8af9d6d0-97f4-4d47-9bae-7a095ac1f910/original=true/8af9d6d0-97f4-4d47-9bae-7a095ac1f910.jpeg",
+      "model": "Krea\\krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1536,
+      "seed": 713292024238200,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T19:46:21.876832+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f04c61fc75cd3d10be6906589bbf7d5899c567a620838293aa9b43f2f53cef72",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152523997 image ai-image-prompts uz_74k,a cinematic, hyper-detailed shot of a heavily modified armored uz_74k van in a neon-lit cyberpunk megacity at night, aggressive off-road brush guards, custom lifted suspension, vibrant electric cyan and hot pink neon accents, glowing headlights piercing through thick atmospheric fog, slick wet asphalt reflecting bright cyberpunk signs, rich saturated color grading, photorealistic textures, dramatic action movie framing, 8k resolution civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152523997",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8af9d6d0-97f4-4d47-9bae-7a095ac1f910/original=true/8af9d6d0-97f4-4d47-9bae-7a095ac1f910.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152526072",
+      "title": "Civitai prompt 152526072",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "BurstDaal A close-up portrait of a 22-years-old young woman gazes directly into the camera with an intense, unsmiling stare, her head turned slightly and her chin lowered as her green eyes lock onto the viewer, rendered as a loose, expressive hand-drawn digital illustration floating inside an abstract void of hyper-saturated splatter and liquid paint motion, the surrounding space filled with aggressive splashes, ink drops, and dripping strokes of neon magenta, electric cyan, acid green, molten orange, and ultraviolet blue exploding outward in all directions around her shoulders and hair, some paint droplets mid-fall and others streaking past her face with motion blur.\nThe camera sits at a slightly low, close eye-level angle, a tight medium close-up cropping her at the upper chest and shoulders, her face occupying the center of the frame while the blurred lower portion of her torso, shoulders, and black off-shoulder garment fade into the painted void below, the shallow depth of field leaving her face sharp and luminous while the splattered background dissolves into soft abstract fields of color.\nHer expression is calm but piercing and confident, lips full and slightly parted under glossy saturated red, eyelids open and steady with long dark lashes, brows relaxed in a neutral arch, no smile, a quiet confrontational gaze; her head tilts minimally, chin slightly down, neck long and upright, bare shoulders lifted and drawn slightly inward, one shoulder nearer the camera, the black ruffled garment slipping low across her collarbone area.\nShe appears to be in her early twenties with a delicate heart-shaped face, smooth porcelain-pale skin, soft cheekbones, a small rounded nose, and striking vivid green irises with dark limbal rings, thick naturally arched brows, and voluminous jet-black hair piled messily atop her head in a loose updo, long wispy strands escaping in curling tendrils across her forehead, cheeks, and neck, some strands catching cyan rim light.\nShe wears a black spaghetti-strap top with ruffled, gathered fringed trim along the neckline and straps, the matte black fabric breaking up into painterly brushstrokes and dripping into the painted void at the bottom of the frame, the straps crossing her pale shoulders with visible ruffle texture, no jewelry or other accessories visible.\nAround her the void churns with gestural splatter physics, hyper-saturated ink blooms bleeding into one another, wet paint splashes radiating outward from behind her silhouette, splatters of magenta and cyan concentrated near her dark hair, droplets and flicks of paint frozen mid-air, loose expressive brushwork dominating the entire perimeter of the composition while her face remains the only clean, resolved zone.\nThe background is a pure abstract void with no environment, only layered washes of oversaturated color, energetic impasto-style texture, and glowing neon gradients where cyan and magenta strokes overlap into violet fields, the light seemingly emitted by the paint itself, cool blue-white illumination washing over her face from the front-left while warmer amber tones glow along her right side near the jaw and neck, strong contrast between the crisp lit face and the explosive saturated chaos around it.\nThe overall style is abstract expressionist digital painting blended with visceral impasto texture and cinematic neon glow, a hybrid of photorealistic painted portraiture and loose impressionistic splash-painting, aggressive contrast, rich painterly grain, and a dominant palette of black hair and garment set against electric cyan, hot magenta, acid green, and molten orange splatters, rendered as a high-detail digital illustration.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152526072",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/24c4eafc-1180-465f-9860-5a9e2ac72233/original=true/24c4eafc-1180-465f-9860-5a9e2ac72233.jpeg",
+      "model_version_ids": [
+        3515058,
+        3521717
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1010768536,
+      "negative_prompt": "worst quality, lowres, cgi, 3d render, bad anatomy, watermark, jpeg artifact, bad hands, deformed fingers, realistic, photorealistic,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T19:46:21.876875+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "7a308218c273665de657f57cda9801d6a71099642cef9c58155513db0c082873",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152526072 image ai-image-prompts burstdaal a close-up portrait of a 22-years-old young woman gazes directly into the camera with an intense, unsmiling stare, her head turned slightly and her chin lowered as her green eyes lock onto the viewer, rendered as a loose, expressive hand-drawn digital illustration floating inside an abstract void of hyper-saturated splatter and liquid paint motion, the surrounding space filled with aggressive splashes, ink drops, and dripping strokes of neon magenta, electric cyan, acid green, molten orange, and ultraviolet blue exploding outward in all directions around her shoulders and hair, some paint droplets mid-fall and others streaking past her face with motion blur. the camera sits at a slightly low, close eye-level angle, a tight medium close-up cropping her at the upper chest and shoulders, her face occupying the center of the frame while the blurred lower portion of her torso, shoulders, and black off-shoulder garment fade into the painted void below, the shallow depth of field leaving her face sharp and luminous while the splattered background dissolves into soft abstract fields of color. her expression is calm but piercing and confident, lips full and slightly parted under glossy saturated red, eyelids open and steady with long dark lashes, brows relaxed in a neutral arch, no smile, a quiet confrontational gaze; her head tilts minimally, chin slightly down, neck long and upright, bare shoulders lifted and drawn slightly inward, one shoulder nearer the camera, the black ruffled garment slipping low across her collarbone area. she appears to be in her early twenties with a delicate heart-shaped face, smooth porcelain-pale skin, soft cheekbones, a small rounded nose, and striking vivid green irises with dark limbal rings, thick naturally arched brows, and voluminous jet-black hair piled messily atop her head in a loose updo, long wispy strands escaping in curling tendrils across her forehead, cheeks, and neck, some strands catching cyan rim light. she wears a black spaghetti-strap top with ruffled, gathered fringed trim along the neckline and straps, the matte black fabric breaking up into painterly brushstrokes and dripping into the painted void at the bottom of the frame, the straps crossing her pale shoulders with visible ruffle texture, no jewelry or other accessories visible. around her the void churns with gestural splatter physics, hyper-saturated ink blooms bleeding into one another, wet paint splashes radiating outward from behind her silhouette, splatters of magenta and cyan concentrated near her dark hair, droplets and flicks of paint frozen mid-air, loose expressive brushwork dominating the entire perimeter of the composition while her face remains the only clean, resolved zone. the background is a pure abstract void with no environment, only layered washes of oversaturated color, energetic impasto-style texture, and glowing neon gradients where cyan and magenta strokes overlap into violet fields, the light seemingly emitted by the paint itself, cool blue-white illumination washing over her face from the front-left while warmer amber tones glow along her right side near the jaw and neck, strong contrast between the crisp lit face and the explosive saturated chaos around it. the overall style is abstract expressionist digital painting blended with visceral impasto texture and cinematic neon glow, a hybrid of photorealistic painted portraiture and loose impressionistic splash-painting, aggressive contrast, rich painterly grain, and a dominant palette of black hair and garment set against electric cyan, hot magenta, acid green, and molten orange splatters, rendered as a high-detail digital illustration. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152526072",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/24c4eafc-1180-465f-9860-5a9e2ac72233/original=true/24c4eafc-1180-465f-9860-5a9e2ac72233.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152526059",
+      "title": "Civitai prompt 152526059",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Symmetrical medium shot of twin 20-year-old women, identical features, youthful porcelain skin, soft serene facial expressions, standing side-by-side facing a massive floor-to-ceiling glass window, lightweight pastel silk loungewear with fluid drapes and subtle sheen, interior of a modern luxury penthouse, vast city skyline silhouette visible through glass, golden-hour backlight, ethereal glow, soft rim lighting tracing the contours of their silhouettes, 85mm prime lens, f/1.2 wide aperture, shallow depth of field, creamy bokeh light blobs, floating amber light orbs, gentle anamorphic lens flare, hazy atmospheric glow, soft gold and pastel pink and creamy white and hazy amber color palette, polished glass reflections, smooth silk textures, velvet skin pores, cinematic fine-art photography, center-weighted composition, heavy foreground focus, dreamy psychological undertone, Kodak Portra 400 film stock, soft focus edges, diffused lighting rig, layered atmospheric haze, minimalist luxury interior, high-contrast rim light against a muted urban background, reminiscent of early 2000s fashion editorials and Terrence Malick cinematography, soft-focus edges, iridescent silk ripples, floating dust motes in sunbeams.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152526059",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/95dbad25-e6f5-4e8b-8ab4-3a991ba17e83/original=true/95dbad25-e6f5-4e8b-8ab4-3a991ba17e83.jpeg",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1024,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T19:46:21.876892+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "559333199a555422b3e740975ade9c1cd34fb5369987586c11bd6a53fba956f1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152526059 architecture ai-image-prompts symmetrical medium shot of twin 20-year-old women, identical features, youthful porcelain skin, soft serene facial expressions, standing side-by-side facing a massive floor-to-ceiling glass window, lightweight pastel silk loungewear with fluid drapes and subtle sheen, interior of a modern luxury penthouse, vast city skyline silhouette visible through glass, golden-hour backlight, ethereal glow, soft rim lighting tracing the contours of their silhouettes, 85mm prime lens, f/1.2 wide aperture, shallow depth of field, creamy bokeh light blobs, floating amber light orbs, gentle anamorphic lens flare, hazy atmospheric glow, soft gold and pastel pink and creamy white and hazy amber color palette, polished glass reflections, smooth silk textures, velvet skin pores, cinematic fine-art photography, center-weighted composition, heavy foreground focus, dreamy psychological undertone, kodak portra 400 film stock, soft focus edges, diffused lighting rig, layered atmospheric haze, minimalist luxury interior, high-contrast rim light against a muted urban background, reminiscent of early 2000s fashion editorials and terrence malick cinematography, soft-focus edges, iridescent silk ripples, floating dust motes in sunbeams. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152526059",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/95dbad25-e6f5-4e8b-8ab4-3a991ba17e83/original=true/95dbad25-e6f5-4e8b-8ab4-3a991ba17e83.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152525533",
+      "title": "Civitai prompt 152525533",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Photorealistic cinematic photograph of one young woman with a fair oval face, youthful delicate features, blue eyes, light eyebrows, straight blonde chin-length bob with side-swept bangs, and a small stud earring in her left ear. She wears a black sleeveless sheath dress with a deep V-neckline and wrap front, cinched at the waist by a wide metallic gold belt, layered over matte black pants, fingerless knit gloves, and a canvas-like backpack slipping off one shoulder, bare shoulders and legs showing smooth fair skin. In a confident, deliberately provocative pose she kneels and crouches low in the snow, hip cocked and back arched, one hand raising a camera to her eye as she looks through the viewfinder while the other arm braces along her bare thigh, chin tilted down and eyes up, a closed-lip slight smile. Behind her, a nighttime city skyline of tall skyscrapers burns with flames and floating embers beneath a cloudy sky dominated by a huge red full moon, with snow-white ground, pale light-blue haze, beige and mustard-tan smoke tones. Soft warm backlight rims her hair, shoulders and the gold belt with a hazy glow, low-contrast atmospheric lighting. Frontal medium shot at eye level, shallow depth of field melting the burning skyline into bokeh, 85mm portrait lens feel, moody deeper film-grade color grading, realistic photography.",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152525533",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fcfee6e8-6303-4251-8148-91e497ab7666/original=true/fcfee6e8-6303-4251-8148-91e497ab7666.jpeg",
+      "model": "krea2_turbo_fp8_scaled.safetensors",
+      "model_version_ids": [
+        3072332,
+        3308249,
+        3399700,
+        3426105,
+        3499016
+      ],
+      "width": 832,
+      "height": 1568,
+      "seed": 49575120773,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T19:46:21.876911+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "bcbab92bac871446d1f156c3bde3af032b3c1410c187df11f2b75300f3d0764d",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152525533 image ai-image-prompts photorealistic cinematic photograph of one young woman with a fair oval face, youthful delicate features, blue eyes, light eyebrows, straight blonde chin-length bob with side-swept bangs, and a small stud earring in her left ear. she wears a black sleeveless sheath dress with a deep v-neckline and wrap front, cinched at the waist by a wide metallic gold belt, layered over matte black pants, fingerless knit gloves, and a canvas-like backpack slipping off one shoulder, bare shoulders and legs showing smooth fair skin. in a confident, deliberately provocative pose she kneels and crouches low in the snow, hip cocked and back arched, one hand raising a camera to her eye as she looks through the viewfinder while the other arm braces along her bare thigh, chin tilted down and eyes up, a closed-lip slight smile. behind her, a nighttime city skyline of tall skyscrapers burns with flames and floating embers beneath a cloudy sky dominated by a huge red full moon, with snow-white ground, pale light-blue haze, beige and mustard-tan smoke tones. soft warm backlight rims her hair, shoulders and the gold belt with a hazy glow, low-contrast atmospheric lighting. frontal medium shot at eye level, shallow depth of field melting the burning skyline into bokeh, 85mm portrait lens feel, moody deeper film-grade color grading, realistic photography. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152525533",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fcfee6e8-6303-4251-8148-91e497ab7666/original=true/fcfee6e8-6303-4251-8148-91e497ab7666.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-17T10:03:12.091912+00:00",
-  "prompt_count": 4414,
+  "generated_at": "2026-12-17T19:46:26.332358+00:00",
+  "prompt_count": 4419,
   "translation": {
     "language": "ar",
     "translated_count": 0,
     "skipped_count": 4388,
-    "failed_count": 26,
-    "updated_at": "2026-12-17T10:03:10Z"
+    "failed_count": 31,
+    "updated_at": "2026-12-17T19:46:25Z"
   }
 }
