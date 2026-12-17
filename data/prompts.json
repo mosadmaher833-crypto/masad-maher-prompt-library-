@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -202168,15 +202168,844 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6e63f762-6e9f-4fd4-96e6-b5800a05671b/original=true/6e63f762-6e9f-4fd4-96e6-b5800a05671b.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-152483253",
+      "title": "Civitai prompt 152483253",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An extreme close-up portrait of her face, photographed straight-on at eye level. Her face fills nearly the entire image, framed from the top of her forehead to just below her chin. She looks directly into the camera with a subtle, closed-mouth smile. The scene features one woman alone. KIAlielle has fair skin, expressive violet eyes and exceptionally long, thick, deep cobalt-blue hair styled in a high ponytail secured with an ornate gold clasp. Her hair has voluminous center-parted bangs, long curled sidelocks framing her cheeks and a delicate loose strand falling over her forehead. She has a distinctive red diamond-shaped forehead marking centered above her eyebrows, a small forehead jewel, delicate gold earrings and a petite, slender figure., she has a confident asymmetric smile and relaxed eyes, gazing to her right. clear morning daylight, balanced environmental exposure. Render the entire scene as a photorealistic live-action photograph. Depict any characters as real people with natural facial proportions, lifelike eyes, and subtle skin texture. Depict the scene as a true-to-life color photograph. Each material has its own recognizable texture and responds naturally to the light. Detailed Emotions and Expressions.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483253",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/66fe2fa8-5f25-49f1-aeda-06b706495cf0/original=true/66fe2fa8-5f25-49f1-aeda-06b706495cf0.jpeg",
+      "model": "lustify-v10-krea-turbo-fp8.safetensors",
+      "model_version_ids": [
+        3112728,
+        3132956,
+        3172724,
+        3193133,
+        3432922
+      ],
+      "width": 4096,
+      "height": 6144,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937174+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "123d86e6e6e3cc915c861e76131b3348dccc914407ee539d931382b4ffcf9228",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483253 image ai-image-prompts an extreme close-up portrait of her face, photographed straight-on at eye level. her face fills nearly the entire image, framed from the top of her forehead to just below her chin. she looks directly into the camera with a subtle, closed-mouth smile. the scene features one woman alone. kialielle has fair skin, expressive violet eyes and exceptionally long, thick, deep cobalt-blue hair styled in a high ponytail secured with an ornate gold clasp. her hair has voluminous center-parted bangs, long curled sidelocks framing her cheeks and a delicate loose strand falling over her forehead. she has a distinctive red diamond-shaped forehead marking centered above her eyebrows, a small forehead jewel, delicate gold earrings and a petite, slender figure., she has a confident asymmetric smile and relaxed eyes, gazing to her right. clear morning daylight, balanced environmental exposure. render the entire scene as a photorealistic live-action photograph. depict any characters as real people with natural facial proportions, lifelike eyes, and subtle skin texture. depict the scene as a true-to-life color photograph. each material has its own recognizable texture and responds naturally to the light. detailed emotions and expressions. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483253",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/66fe2fa8-5f25-49f1-aeda-06b706495cf0/original=true/66fe2fa8-5f25-49f1-aeda-06b706495cf0.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483058",
+      "title": "Civitai prompt 152483058",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An extreme close-up in side profile at eye level. The frame follows the outline of her forehead, nose, lips, and chin, with a little space ahead of her gaze. Her lips rest naturally together. The scene features one woman alone. KIAlielle has fair skin, expressive violet eyes and exceptionally long, thick, deep cobalt-blue hair styled in a high ponytail secured with an ornate gold clasp. Her hair has voluminous center-parted bangs, long curled sidelocks framing her cheeks and a delicate loose strand falling over her forehead. She has a distinctive red diamond-shaped forehead marking centered above her eyebrows, a small forehead jewel, delicate gold earrings and a petite, slender figure., she has a subtle smile and relaxed half-lidded eyes, she gently bites her lower lip. gentle volumetric rays, bright environmental fill, readable shadows. Render the entire scene as a photorealistic live-action photograph. Depict any characters as real people with natural facial proportions, lifelike eyes, and subtle skin texture. Depict the scene as a true-to-life color photograph. Each material has its own recognizable texture and responds naturally to the light. Detailed Emotions and Expressions.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483058",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/80ce34ca-ea32-4b61-9595-1d8cb307d6a8/original=true/80ce34ca-ea32-4b61-9595-1d8cb307d6a8.jpeg",
+      "model": "lustify-v10-krea-turbo-fp8.safetensors",
+      "model_version_ids": [
+        3112728,
+        3132956,
+        3172724,
+        3193133,
+        3432922
+      ],
+      "width": 4096,
+      "height": 6144,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937220+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "baa99e4fb6186096d27a37ba533e62fc896a77691be2bd6aa02fe1f01335e8f2",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483058 image ai-image-prompts an extreme close-up in side profile at eye level. the frame follows the outline of her forehead, nose, lips, and chin, with a little space ahead of her gaze. her lips rest naturally together. the scene features one woman alone. kialielle has fair skin, expressive violet eyes and exceptionally long, thick, deep cobalt-blue hair styled in a high ponytail secured with an ornate gold clasp. her hair has voluminous center-parted bangs, long curled sidelocks framing her cheeks and a delicate loose strand falling over her forehead. she has a distinctive red diamond-shaped forehead marking centered above her eyebrows, a small forehead jewel, delicate gold earrings and a petite, slender figure., she has a subtle smile and relaxed half-lidded eyes, she gently bites her lower lip. gentle volumetric rays, bright environmental fill, readable shadows. render the entire scene as a photorealistic live-action photograph. depict any characters as real people with natural facial proportions, lifelike eyes, and subtle skin texture. depict the scene as a true-to-life color photograph. each material has its own recognizable texture and responds naturally to the light. detailed emotions and expressions. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483058",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/80ce34ca-ea32-4b61-9595-1d8cb307d6a8/original=true/80ce34ca-ea32-4b61-9595-1d8cb307d6a8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483287",
+      "title": "Civitai prompt 152483287",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An emotional urban street scene enhanced with a strong orange light blur and vintage film texture.\n• Silhouette of the foreground: The back of a figure with short hair, appearing to be wearing a coat, is placed as a dark silhouette in the lower right of the canvas, capturing the viewer’s attention.\n• Perspective and depth: The pedestrian walkway on the left, the backs of people walking, and the row of street lamps stretch toward the background, creating a sense of depth.\n• Background elements: On the right, a thick, long row of coniferous trees (such as metasequoia) crossing the top and bottom of the screen provides a sense of vertical stability, while the silhouette of a tall building can be seen beyond the hazy, misty background on the left.\n• Complementary contrast: The muted teal (til blue) sky in the upper left contrasts sharply with the warm, intense orange and amber (pale purple) hues that envelop the entire screen.\n• Backlight effect: Trees, buildings, and pedestrians, including the subject, are rendered in a strong backlighting, emphasizing form and silhouette over detail.\n• Film analog effect: Features a light leak effect as if light has seeped into the film camera, combined with irregular orange bokeh, fine white dust, and scratch textures.\n• Overall mood: Warm light and analog noise overlay the cold urban landscape, creating a dreamy and lyrical atmosphere reminiscent of a scene from old memories or a movie still.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483287",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dc9add22-a3eb-4d3f-9a1d-49d7bbbf1595/original=true/dc9add22-a3eb-4d3f-9a1d-49d7bbbf1595.jpeg",
+      "model_version_ids": [
+        3072332,
+        3077110,
+        3116962,
+        3509889
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 762655305,
+      "negative_prompt": "censored, worst quality, low quality, displeasing, ugly, grainy, bad anatomy, jpeg artifacts, poorly drawn, signature, bad hands, mutated hands, missing fingers, fused fingers, too many fingers,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937255+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a7e416a10d94f6db0f27d62581ad21b08882a56ce08d65360e443f82a49cfff9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483287 architecture ai-image-prompts an emotional urban street scene enhanced with a strong orange light blur and vintage film texture. • silhouette of the foreground: the back of a figure with short hair, appearing to be wearing a coat, is placed as a dark silhouette in the lower right of the canvas, capturing the viewer’s attention. • perspective and depth: the pedestrian walkway on the left, the backs of people walking, and the row of street lamps stretch toward the background, creating a sense of depth. • background elements: on the right, a thick, long row of coniferous trees (such as metasequoia) crossing the top and bottom of the screen provides a sense of vertical stability, while the silhouette of a tall building can be seen beyond the hazy, misty background on the left. • complementary contrast: the muted teal (til blue) sky in the upper left contrasts sharply with the warm, intense orange and amber (pale purple) hues that envelop the entire screen. • backlight effect: trees, buildings, and pedestrians, including the subject, are rendered in a strong backlighting, emphasizing form and silhouette over detail. • film analog effect: features a light leak effect as if light has seeped into the film camera, combined with irregular orange bokeh, fine white dust, and scratch textures. • overall mood: warm light and analog noise overlay the cold urban landscape, creating a dreamy and lyrical atmosphere reminiscent of a scene from old memories or a movie still. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483287",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dc9add22-a3eb-4d3f-9a1d-49d7bbbf1595/original=true/dc9add22-a3eb-4d3f-9a1d-49d7bbbf1595.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483279",
+      "title": "Civitai prompt 152483279",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A black-and-white cinematic photo of a person sitting on a bench at a classic train station platform, with fog and rain.\n• Person and pose: The figure, with short wavy hair, wears an all-black suit (jacket and wide pants) and black boots, sitting on a wooden bench with her upper body slightly bent forward, gazing into the distance to the right.\n• Background and props: On the left, a lit classical streetlamp, a train station roof, and a circular station clock are visible, while on the right over the tracks is a silhouette of a steam locomotive emitting thick fog and steam.\n• Texture and detail: The wet, gleaming platform floor and bench surfaces reflect surrounding light, adding depth.\n• Composition: Uses a vanishing point (perspective) where the platform tracks and roof converge toward the center of the frame to naturally guide the viewer’s gaze to the people and the train in the background.\n• Atmosphere: The completely muted black-and-white tones, dense mist, and static visual treatment create a calm, solitary, and lyrical atmosphere reminiscent of a classic noir film scene. This digital art deptics",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483279",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a563970a-c74e-4229-86d3-248497f1478d/original=true/a563970a-c74e-4229-86d3-248497f1478d.jpeg",
+      "model_version_ids": [
+        3072332,
+        3077110,
+        3116962,
+        3515509
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 737520966,
+      "negative_prompt": "censored, worst quality, low quality, displeasing, ugly, grainy, bad anatomy, jpeg artifacts, poorly drawn, signature, bad hands, mutated hands, missing fingers, fused fingers, too many fingers,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937282+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "581fc59211541557613c423959394d4d0c7d4da05250541595b7ee5c6fed3b90",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483279 image ai-image-prompts a black-and-white cinematic photo of a person sitting on a bench at a classic train station platform, with fog and rain. • person and pose: the figure, with short wavy hair, wears an all-black suit (jacket and wide pants) and black boots, sitting on a wooden bench with her upper body slightly bent forward, gazing into the distance to the right. • background and props: on the left, a lit classical streetlamp, a train station roof, and a circular station clock are visible, while on the right over the tracks is a silhouette of a steam locomotive emitting thick fog and steam. • texture and detail: the wet, gleaming platform floor and bench surfaces reflect surrounding light, adding depth. • composition: uses a vanishing point (perspective) where the platform tracks and roof converge toward the center of the frame to naturally guide the viewer’s gaze to the people and the train in the background. • atmosphere: the completely muted black-and-white tones, dense mist, and static visual treatment create a calm, solitary, and lyrical atmosphere reminiscent of a classic noir film scene. this digital art deptics civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483279",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a563970a-c74e-4229-86d3-248497f1478d/original=true/a563970a-c74e-4229-86d3-248497f1478d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483262",
+      "title": "Civitai prompt 152483262",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_HAA, ta86_swgr, ta86_wistfall, A cinematic close-up photograph of a strikingly beautiful 27-year-old Japanese female ninja with a rebellious, effortlessly seductive attitude. Jet-black hair gathered into a disheveled high bun, loose strands framing her temples and cheeks, gently swept backward toward her shoulders. All strands of hair remain close to her face, entirely behind the katana. Dark almond-shaped eyes, dramatic black winged eyeliner, naturally flushed cheeks, glossy crimson lips and a small silver eyebrow piercing. A black fabric mask casually pulled beneath her chin, leaving her nose, lips and cheeks fully exposed. Loosely wrapped black clothing falling off one shoulder, a glimpse of traditional Japanese tattoo ink. Glossy black fingernails. A single partially sheathed katana stretches perfectly horizontally across the entire composition just below her lower lip. Her right hand holds the black cord-wrapped handle on the left side of the frame, while her left hand holds a smooth black lacquered scabbard on the right. A long section of exposed polished silver blade catches a brilliant silver-white reflection. The blade occupies the immediate foreground, closer to the camera than her face and hair, forming a continuous, uninterrupted metallic silhouette across the photograph. She tilts her head noticeably sideways, her chin slightly lowered, looking directly into the camera through half-lidded eyes. One eyebrow subtly raised, softly parted glossy lips curling into a faint asymmetrical mocking smirk. Cold amusement, effortless arrogance and quiet superiority. A softly blurred crimson-red background with generous negative space. Dramatic cinematic split lighting, soft directional light illuminating one half of her face while the opposite half remains immersed in deep velvety shadow. Delicate warm highlights sculpting her cheekbone, the bridge and tip of her nose and the glossy curve of her lower lip. Individual flyaway hairs around her bun catching the backlight. Intimate candid photography, 85mm lens, shallow depth of field, authentic skin texture, visible 35mm film grain, rich blacks, restrained cinematic color grading.",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483262",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b2d3231e-a182-4ca6-a914-3aa00b76521b/original=true/b2d3231e-a182-4ca6-a914-3aa00b76521b.jpeg",
+      "model_version_ids": [
+        3064297,
+        3131773,
+        3192874,
+        3206525
+      ],
+      "width": 1376,
+      "height": 768,
+      "seed": 1992997718,
+      "negative_prompt": "small breasts, medium breasts, flat chest",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937305+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "dd2b4068358f136c11a395457ad2eaf7b95aaa26a7476bfec4d13619e5d886be",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152483262 food ai-image-prompts ta86_haa, ta86_swgr, ta86_wistfall, a cinematic close-up photograph of a strikingly beautiful 27-year-old japanese female ninja with a rebellious, effortlessly seductive attitude. jet-black hair gathered into a disheveled high bun, loose strands framing her temples and cheeks, gently swept backward toward her shoulders. all strands of hair remain close to her face, entirely behind the katana. dark almond-shaped eyes, dramatic black winged eyeliner, naturally flushed cheeks, glossy crimson lips and a small silver eyebrow piercing. a black fabric mask casually pulled beneath her chin, leaving her nose, lips and cheeks fully exposed. loosely wrapped black clothing falling off one shoulder, a glimpse of traditional japanese tattoo ink. glossy black fingernails. a single partially sheathed katana stretches perfectly horizontally across the entire composition just below her lower lip. her right hand holds the black cord-wrapped handle on the left side of the frame, while her left hand holds a smooth black lacquered scabbard on the right. a long section of exposed polished silver blade catches a brilliant silver-white reflection. the blade occupies the immediate foreground, closer to the camera than her face and hair, forming a continuous, uninterrupted metallic silhouette across the photograph. she tilts her head noticeably sideways, her chin slightly lowered, looking directly into the camera through half-lidded eyes. one eyebrow subtly raised, softly parted glossy lips curling into a faint asymmetrical mocking smirk. cold amusement, effortless arrogance and quiet superiority. a softly blurred crimson-red background with generous negative space. dramatic cinematic split lighting, soft directional light illuminating one half of her face while the opposite half remains immersed in deep velvety shadow. delicate warm highlights sculpting her cheekbone, the bridge and tip of her nose and the glossy curve of her lower lip. individual flyaway hairs around her bun catching the backlight. intimate candid photography, 85mm lens, shallow depth of field, authentic skin texture, visible 35mm film grain, rich blacks, restrained cinematic color grading. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483262",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b2d3231e-a182-4ca6-a914-3aa00b76521b/original=true/b2d3231e-a182-4ca6-a914-3aa00b76521b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483261",
+      "title": "Civitai prompt 152483261",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "quarter profile portrait, hyper-detailed painting of a 20 year old Vulcan girl, wearing a red and black a clean TNG uniform with no collar insignias. She is an awkwardly beautiful and has porcelain white skin, blue eyes, and long straight black hair with bluntly squared bangs. She is cute with a skinny petite body and small pointed Vulcan ears. She's giving an awkward smile. She looks like a fashion model. She looks like a fashion model. Lighting is soft, diffused, with gentle highlights on her face. Masterpiece, intricate lines, intriguing atmosphere, sharp magnificent details, delicate features, elaborate details, ultra detailed, romantic, painted by John Singer Sargent, Masterpiece, Rembrandt lighting, brush stroke, lovely, <lora:Krea2_TextFusion_Blocks_Only_v3_000007900:1> <lora:krea2-masterpieces-v51:1> <lora:training_2363356-20260728063952975:1> <lora:training_191944-20260802121816428:.4> <lora:Splashpasto Paint - Krea2:.2> <lora:DRKM4GE_Krea2_LoRA_step_2000:.8>",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483261",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3b30bc50-9b87-409b-aee3-fc53b88d3096/original=true/3b30bc50-9b87-409b-aee3-fc53b88d3096.jpeg",
+      "model_version_ids": [
+        3064297,
+        3131773,
+        3192874,
+        3206525
+      ],
+      "width": 1376,
+      "height": 768,
+      "seed": 282074,
+      "negative_prompt": "small breasts, medium breasts, flat chest",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937319+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a882026819d0afb624666cda6742fbbb335f5542cb8695ebebd39a1784941e57",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152483261 fashion ai-image-prompts quarter profile portrait, hyper-detailed painting of a 20 year old vulcan girl, wearing a red and black a clean tng uniform with no collar insignias. she is an awkwardly beautiful and has porcelain white skin, blue eyes, and long straight black hair with bluntly squared bangs. she is cute with a skinny petite body and small pointed vulcan ears. she's giving an awkward smile. she looks like a fashion model. she looks like a fashion model. lighting is soft, diffused, with gentle highlights on her face. masterpiece, intricate lines, intriguing atmosphere, sharp magnificent details, delicate features, elaborate details, ultra detailed, romantic, painted by john singer sargent, masterpiece, rembrandt lighting, brush stroke, lovely, <lora:krea2_textfusion_blocks_only_v3_000007900:1> <lora:krea2-masterpieces-v51:1> <lora:training_2363356-20260728063952975:1> <lora:training_191944-20260802121816428:.4> <lora:splashpasto paint - krea2:.2> <lora:drkm4ge_krea2_lora_step_2000:.8> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483261",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3b30bc50-9b87-409b-aee3-fc53b88d3096/original=true/3b30bc50-9b87-409b-aee3-fc53b88d3096.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152460937",
+      "title": "Civitai prompt 152460937",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "solo, emotionless expression, pale skin, soft lips, delicate nose, minimal facial detail, ethereal beauty, ghostly femininity, one eye obscured by black flowers and ink-like growth, floral eyepatch made of roses, camellias, black petals, abstract blossoms, organic ink splashes spreading across the face, dark floral mass dissolving into smoke, tangled vines, liquid ink tendrils, visible eye with heavy shadow, smudged mascara effect, melancholic gaze, soft eyelashes, hollow emotional feeling, subtle sadness, white hair, thin flowing strands, translucent hair texture, loose wispy bangs, strands fading into the background, black high-collar clothing, minimal outfit detail, shadow merging into darkness, neck dissolving into ink fragments and petals, high contrast monochrome palette, pure white skin against deep black textures, ink wash aesthetic, sumi-e inspired textures, watercolor bleed, soft gradients mixed with sharp black splatters, surreal atmosphere, psychological symbolism, fragmented identity theme, dreamlike horror elegance, quiet emptiness, haunting beauty, poetic negative space, abstract emotional imagery, soft painterly rendering, delicate lineart, textured brush strokes, fine art photography composition, gallery artwork aesthetic, minimalistic luxury illustration, cinematic softness, ghost in the shell melancholy, avant-garde fashion editorial, wlop-inspired softness mixed with ink illustration aesthetics, museum-quality digital art",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152460937",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c5ff30f4-d616-49a7-806b-9ecd7392aa9e/original=true/c5ff30f4-d616-49a7-806b-9ecd7392aa9e.jpeg",
+      "model_version_ids": [
+        3072332,
+        3515812,
+        3519261
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1079300236,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937335+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5c4dfd02769ee132414d75d7faeebecf46765ceaa5abc359a0b7b1a4cdcc087c",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152460937 fashion ai-image-prompts solo, emotionless expression, pale skin, soft lips, delicate nose, minimal facial detail, ethereal beauty, ghostly femininity, one eye obscured by black flowers and ink-like growth, floral eyepatch made of roses, camellias, black petals, abstract blossoms, organic ink splashes spreading across the face, dark floral mass dissolving into smoke, tangled vines, liquid ink tendrils, visible eye with heavy shadow, smudged mascara effect, melancholic gaze, soft eyelashes, hollow emotional feeling, subtle sadness, white hair, thin flowing strands, translucent hair texture, loose wispy bangs, strands fading into the background, black high-collar clothing, minimal outfit detail, shadow merging into darkness, neck dissolving into ink fragments and petals, high contrast monochrome palette, pure white skin against deep black textures, ink wash aesthetic, sumi-e inspired textures, watercolor bleed, soft gradients mixed with sharp black splatters, surreal atmosphere, psychological symbolism, fragmented identity theme, dreamlike horror elegance, quiet emptiness, haunting beauty, poetic negative space, abstract emotional imagery, soft painterly rendering, delicate lineart, textured brush strokes, fine art photography composition, gallery artwork aesthetic, minimalistic luxury illustration, cinematic softness, ghost in the shell melancholy, avant-garde fashion editorial, wlop-inspired softness mixed with ink illustration aesthetics, museum-quality digital art civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152460937",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c5ff30f4-d616-49a7-806b-9ecd7392aa9e/original=true/c5ff30f4-d616-49a7-806b-9ecd7392aa9e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483237",
+      "title": "Civitai prompt 152483237",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_spectrapop, 35mm anamorphic low-angle audience-perspective stage shot, pronounced Dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed wood stage and chrome microphone hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation.\nPetite young brunette woman in early twenties rendered completely photorealistic, tousled chin-length dark brown bob with choppy bangs, large upright crimson silk-velvet ribbon bow clipped to crown of head with sculpted gold skull charm centered on bow knot, dark smoky kohl eyeliner, crimson lipstick, unhinged maniacal laughter and singing into vintage chrome dynamic microphone on tilted floor stand, wearing fitted black lace-up leather corset bodice with red-and-white polka-dot puffed cap sleeves, short black tulle rockabilly mini-skirt, black gartered thigh-high stockings, black stiletto-heeled ankle boots, black lacquer nails.\nStanding center stage in aggressive wide-legged rockabilly stance leaning toward tilted microphone stand, strumming a goldtop Les Paul semi-hollow body electric guitar with black leather strap slung over shoulder, gazing sideways toward fretboard in wild manic exhilaration, zero eye contact toward lens, in deep stage shadow behind her a hulking muscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, GOBLIN SLAYER crudely spray-painted across front bass drum head. A huge black stage banner drapes down over the back wall featuring jagged metal band text \"GOBLIN SLAYER\".\n35mm Kodak Vision3 500T color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, Dark tintype border.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483237",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2dde855e-c292-4cd7-aa81-fcb6e9d8e06d/original=true/2dde855e-c292-4cd7-aa81-fcb6e9d8e06d.jpeg",
+      "model_version_ids": [
+        3171612,
+        3516330
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 627661967,
+      "negative_prompt": "glitch art, pixelation, pixel clusters, digital scanlines, bright flat lighting, pastel cotton candy, facing viewer, looking at camera, eye contact, fourth wall break, extra fingers, mutated guitar neck, chemical stains, water stains, foxing spots, film burn, brown stains",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937357+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3b693fe6505bcd6267cd0046eb5d48af26479d09d6b3b2cb5d8f3993019d563c",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483237 image ai-image-prompts ta86_spectrapop, 35mm anamorphic low-angle audience-perspective stage shot, pronounced dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed wood stage and chrome microphone hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation. petite young brunette woman in early twenties rendered completely photorealistic, tousled chin-length dark brown bob with choppy bangs, large upright crimson silk-velvet ribbon bow clipped to crown of head with sculpted gold skull charm centered on bow knot, dark smoky kohl eyeliner, crimson lipstick, unhinged maniacal laughter and singing into vintage chrome dynamic microphone on tilted floor stand, wearing fitted black lace-up leather corset bodice with red-and-white polka-dot puffed cap sleeves, short black tulle rockabilly mini-skirt, black gartered thigh-high stockings, black stiletto-heeled ankle boots, black lacquer nails. standing center stage in aggressive wide-legged rockabilly stance leaning toward tilted microphone stand, strumming a goldtop les paul semi-hollow body electric guitar with black leather strap slung over shoulder, gazing sideways toward fretboard in wild manic exhilaration, zero eye contact toward lens, in deep stage shadow behind her a hulking muscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, goblin slayer crudely spray-painted across front bass drum head. a huge black stage banner drapes down over the back wall featuring jagged metal band text \"goblin slayer\". 35mm kodak vision3 500t color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, dark tintype border. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483237",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2dde855e-c292-4cd7-aa81-fcb6e9d8e06d/original=true/2dde855e-c292-4cd7-aa81-fcb6e9d8e06d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483221",
+      "title": "Civitai prompt 152483221",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_spectrapop, 35mm anamorphic low-angle audience-perspective stage shot, pronounced Dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed wood stage and chrome microphone hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation.\nPetite young brunette woman in early twenties rendered completely photorealistic, tousled chin-length dark brown bob with choppy bangs, large upright crimson silk-velvet ribbon bow clipped to crown of head with sculpted gold skull charm centered on bow knot, dark smoky kohl eyeliner, crimson lipstick, unhinged maniacal laughter and singing into vintage chrome dynamic microphone on tilted floor stand, wearing fitted black lace-up leather corset bodice with red-and-white polka-dot puffed cap sleeves, short black tulle rockabilly mini-skirt, black gartered thigh-high stockings, black stiletto-heeled ankle boots, black lacquer nails.\nStanding center stage in aggressive wide-legged rockabilly stance leaning toward tilted microphone stand, strumming a goldtop Les Paul semi-hollow body electric guitar with black leather strap slung over shoulder, gazing sideways toward fretboard in wild manic exhilaration, zero eye contact toward lens, in deep stage shadow behind her a hulking muscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, GOBLIN SLAYER crudely spray-painted across front bass drum head. A black stage banner drapes down behind the drummer featuring jagged metal band text \"GOBLIN SLAYER\".\n35mm Kodak Vision3 500T color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, Dark tintype border.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483221",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/84ef5f6a-1993-45ab-b0c5-79323106946f/original=true/84ef5f6a-1993-45ab-b0c5-79323106946f.jpeg",
+      "model_version_ids": [
+        3171612,
+        3516330
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 459738357,
+      "negative_prompt": "glitch art, pixelation, pixel clusters, digital scanlines, bright flat lighting, pastel cotton candy, facing viewer, looking at camera, eye contact, fourth wall break, extra fingers, mutated guitar neck, chemical stains, water stains, foxing spots, film burn, brown stains",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937376+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9385fdbeb507b351fe639d264bd96007b27c701d900b73b88a47176264fcf7ef",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483221 image ai-image-prompts ta86_spectrapop, 35mm anamorphic low-angle audience-perspective stage shot, pronounced dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed wood stage and chrome microphone hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation. petite young brunette woman in early twenties rendered completely photorealistic, tousled chin-length dark brown bob with choppy bangs, large upright crimson silk-velvet ribbon bow clipped to crown of head with sculpted gold skull charm centered on bow knot, dark smoky kohl eyeliner, crimson lipstick, unhinged maniacal laughter and singing into vintage chrome dynamic microphone on tilted floor stand, wearing fitted black lace-up leather corset bodice with red-and-white polka-dot puffed cap sleeves, short black tulle rockabilly mini-skirt, black gartered thigh-high stockings, black stiletto-heeled ankle boots, black lacquer nails. standing center stage in aggressive wide-legged rockabilly stance leaning toward tilted microphone stand, strumming a goldtop les paul semi-hollow body electric guitar with black leather strap slung over shoulder, gazing sideways toward fretboard in wild manic exhilaration, zero eye contact toward lens, in deep stage shadow behind her a hulking muscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, goblin slayer crudely spray-painted across front bass drum head. a black stage banner drapes down behind the drummer featuring jagged metal band text \"goblin slayer\". 35mm kodak vision3 500t color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, dark tintype border. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483221",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/84ef5f6a-1993-45ab-b0c5-79323106946f/original=true/84ef5f6a-1993-45ab-b0c5-79323106946f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483181",
+      "title": "Civitai prompt 152483181",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "1girl, solo, blush, \nanime screenshot, anime screencap, dim lights, dim lighting, simple background, maid cafe setting, manyuu hikenchou, big breasts, pantyhose,\nsimple pose, simple background, ellen joe, maid outfit, shark tail, annoyed, red eyes, sharp teeth, shark teeth, open mouth, spoken anger vein,\nneed_buzz, holding sign,\nraising a sign overhead,\nholding a sign above the head,\nboth hands gripping the sign,\narms raised,\nlarge signboard,\nsign clearly visible,\nfront-facing sign,\ntext \"I NEED BUZZ\",",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483181",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/46a1c636-7bdf-477d-9727-94dcf6cc0110/original=true/46a1c636-7bdf-477d-9727-94dcf6cc0110.jpeg",
+      "model_version_ids": [
+        1209350,
+        1761560,
+        2927805
+      ],
+      "width": 896,
+      "height": 1152,
+      "seed": 772287794,
+      "negative_prompt": "shiny, bright colors, glossy, illumination, greyscale, monochrome,\n3d, mutated limbs, mutated arms, mutated hands, pubic hair, blurry eyes, ugly eyes,\nlowres, bad anatomy, bad hands, missing fingers, extra digit, fewer digits, cropped, low quality,6 fingers, 4 fingers, six fingers, four fingers, four fingers, six fingers, deformed fingers, mutated fingers, blobs, blurry, blurred image, smudged drawing, fat, obese, overweight, 4 fingers, 6 fingers, four fingers, six fingers, mutated fingers, deformed fingers, extra fingers, bad hands, bad fingers, monochrome, flat colors, text, crown, jewelry, dark nipples,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937386+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3f74361078299b59876c11c4f73c996ebb23fd249f190fdc52b42d135a4ac3e1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152483181 fashion ai-image-prompts 1girl, solo, blush, anime screenshot, anime screencap, dim lights, dim lighting, simple background, maid cafe setting, manyuu hikenchou, big breasts, pantyhose, simple pose, simple background, ellen joe, maid outfit, shark tail, annoyed, red eyes, sharp teeth, shark teeth, open mouth, spoken anger vein, need_buzz, holding sign, raising a sign overhead, holding a sign above the head, both hands gripping the sign, arms raised, large signboard, sign clearly visible, front-facing sign, text \"i need buzz\", civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483181",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/46a1c636-7bdf-477d-9727-94dcf6cc0110/original=true/46a1c636-7bdf-477d-9727-94dcf6cc0110.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483179",
+      "title": "Civitai prompt 152483179",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_spectrapop, 35mm anamorphic low-angle audience-perspective on-stage cowboy shot from thighs up, pronounced Dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed stage planks and chrome hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation.\nMuscular vascular human male bassist in his thirties rendered completely photorealistic with normal human arms, human skin, and human hands, having the feathered head of a fierce peregrine falcon with dark slate-gray crown, black malar cheek stripes, hooked yellow-and-black raptor beak, and golden-amber avian eyes, wearing fitted black ribbed tank top, worn black denim jeans.\nStanding center stage in wide aggressive power stance leaning back into bass solo, human hands playing a weathered sunburst four-string electric bass guitar with thick steel strings and wide black leather strap slung over shoulder, falcon beak wide open in fierce screech toward ceiling away from camera, zero eye contact toward lens, in deep stage shadow behind him a hypermuscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, GOBLIN SLAYER crudely spray-painted across front bass drum head.\n35mm Kodak Vision3 500T color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, Dark tintype border.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483179",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7153f00a-6947-437d-955e-aea75e9ff9ca/original=true/7153f00a-6947-437d-955e-aea75e9ff9ca.jpeg",
+      "model_version_ids": [
+        3171612,
+        3516330
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 656002190,
+      "negative_prompt": "glitch art, pixelation, pixel clusters, digital scanlines, bird claws, talons, feathered arms, bird wings, human face, bright flat lighting, pastel cotton candy, facing viewer, looking at camera, eye contact, fourth wall break, extra fingers, mutated guitar neck, chemical stains, water stains, foxing spots, film burn, brown stains, tattoos",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937405+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c6278297382e2ab6c40c32e0c1b5d1e931435833727c5bc84c8df62c00c985cb",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483179 image ai-image-prompts ta86_spectrapop, 35mm anamorphic low-angle audience-perspective on-stage cowboy shot from thighs up, pronounced dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed stage planks and chrome hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation. muscular vascular human male bassist in his thirties rendered completely photorealistic with normal human arms, human skin, and human hands, having the feathered head of a fierce peregrine falcon with dark slate-gray crown, black malar cheek stripes, hooked yellow-and-black raptor beak, and golden-amber avian eyes, wearing fitted black ribbed tank top, worn black denim jeans. standing center stage in wide aggressive power stance leaning back into bass solo, human hands playing a weathered sunburst four-string electric bass guitar with thick steel strings and wide black leather strap slung over shoulder, falcon beak wide open in fierce screech toward ceiling away from camera, zero eye contact toward lens, in deep stage shadow behind him a hypermuscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, goblin slayer crudely spray-painted across front bass drum head. 35mm kodak vision3 500t color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, dark tintype border. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483179",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7153f00a-6947-437d-955e-aea75e9ff9ca/original=true/7153f00a-6947-437d-955e-aea75e9ff9ca.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483124",
+      "title": "Civitai prompt 152483124",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_spectrapop, 35mm anamorphic low-angle audience-perspective stage shot, pronounced Dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed stage planks and chrome hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation.\nMuscular vascular human male bassist in his thirties rendered completely photorealistic with normal human arms, human skin, and human hands, having the feathered head of a fierce peregrine falcon with dark slate-gray crown, black malar cheek stripes, hooked yellow-and-black raptor beak, and golden-amber avian eyes, wearing fitted black ribbed tank top, worn black denim jeans, black leather engineer boots.\nStanding center stage in wide aggressive power stance leaning back into bass solo, human hands playing a weathered sunburst four-string electric bass guitar with thick steel strings and wide black leather strap slung over shoulder, falcon beak wide open in fierce screech toward ceiling away from camera, zero eye contact toward lens, in deep stage shadow behind him a hypermuscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, GOBLIN SLAYER crudely spray-painted across front bass drum head.\n35mm Kodak Vision3 500T color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, Dark tintype border.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483124",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e84e0be5-cae8-487e-be6b-b05c73ccd740/original=true/e84e0be5-cae8-487e-be6b-b05c73ccd740.jpeg",
+      "model_version_ids": [
+        3171612,
+        3516330
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1909153314,
+      "negative_prompt": "glitch art, pixelation, pixel clusters, digital scanlines, bird claws, talons, feathered arms, bird wings, human face, bright flat lighting, pastel cotton candy, facing viewer, looking at camera, eye contact, fourth wall break, extra fingers, mutated guitar neck, chemical stains, water stains, foxing spots, film burn, brown stains, tattoos",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937422+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a6710230e39aaddda9c3a79b80b065b22f07646bf040df40c5930251fe2393c7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483124 image ai-image-prompts ta86_spectrapop, 35mm anamorphic low-angle audience-perspective stage shot, pronounced dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across scuffed stage planks and chrome hardware, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation. muscular vascular human male bassist in his thirties rendered completely photorealistic with normal human arms, human skin, and human hands, having the feathered head of a fierce peregrine falcon with dark slate-gray crown, black malar cheek stripes, hooked yellow-and-black raptor beak, and golden-amber avian eyes, wearing fitted black ribbed tank top, worn black denim jeans, black leather engineer boots. standing center stage in wide aggressive power stance leaning back into bass solo, human hands playing a weathered sunburst four-string electric bass guitar with thick steel strings and wide black leather strap slung over shoulder, falcon beak wide open in fierce screech toward ceiling away from camera, zero eye contact toward lens, in deep stage shadow behind him a hypermuscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, goblin slayer crudely spray-painted across front bass drum head. 35mm kodak vision3 500t color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, dark tintype border. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483124",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e84e0be5-cae8-487e-be6b-b05c73ccd740/original=true/e84e0be5-cae8-487e-be6b-b05c73ccd740.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483091",
+      "title": "Civitai prompt 152483091",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_spectrapop, 35mm anamorphic low-angle audience-perspective on-stage cowboy shot, pronounced Dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across guitar lacquer and satin fabric, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation.\nSlender pale young Finnish woman in mid-twenties rendered completely photorealistic, platinum-blonde hair parted center into two low nape braided chignons with loose face-framing tendrils, frosted ice-blue eyeshadow, pale rose-nude lipstick, cool detached stoic expression, formfitting glossy white bias-cut satin slip dress with thin spaghetti straps, sheer white gartered thigh-high stockings, white stiletto-heeled ankle boots.\nStanding center stage leaning back into guitar solo, right white stiletto ankle boot propped high atop black angled wedge stage monitor speaker, hands aggressively playing a gold-top semi-hollow body Les Paul electric guitar with f-holes and black leather strap slung over shoulder, gazing calmly downward toward guitar fretboard in focused detachment, zero eye contact toward lens, in deep stage shadow behind her a hulking muscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, GOBLIN SLAYER crudely spray-painted across front bass drum head.\n35mm Kodak Vision3 500T color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, Dark tintype border.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483091",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/74d57bca-4303-492f-8575-280b649fea27/original=true/74d57bca-4303-492f-8575-280b649fea27.jpeg",
+      "model_version_ids": [
+        3171612,
+        3516330
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 2037586189,
+      "negative_prompt": "glitch art, pixelation, pixel clusters, digital scanlines, nurse uniform, nurse cap, stethoscope, bright flat lighting, pastel cotton candy, facing viewer, looking at camera, eye contact, fourth wall break, extra fingers, mutated guitar neck, chemical stains, water stains, foxing spots, film burn, brown stains",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937440+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e1915db8cbda58227375c7c70befcff9fad60041b989c93542f40a8220173dce",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483091 image ai-image-prompts ta86_spectrapop, 35mm anamorphic low-angle audience-perspective on-stage cowboy shot, pronounced dutch tilt, 35mm f/2.0 lens, low-key chiaroscuro, dingy smoke-filled underground 1980s heavy metal dive bar stage, 75% pitch-black negative fill, volumetric stage haze pierced by glacial cyan and warm amber spectral spotlights, iridescent prismatic reflections across guitar lacquer and satin fabric, clean organic contours, uninterrupted photographic textures, no glitch effects, no pixelation. slender pale young finnish woman in mid-twenties rendered completely photorealistic, platinum-blonde hair parted center into two low nape braided chignons with loose face-framing tendrils, frosted ice-blue eyeshadow, pale rose-nude lipstick, cool detached stoic expression, formfitting glossy white bias-cut satin slip dress with thin spaghetti straps, sheer white gartered thigh-high stockings, white stiletto-heeled ankle boots. standing center stage leaning back into guitar solo, right white stiletto ankle boot propped high atop black angled wedge stage monitor speaker, hands aggressively playing a gold-top semi-hollow body les paul electric guitar with f-holes and black leather strap slung over shoulder, gazing calmly downward toward guitar fretboard in focused detachment, zero eye contact toward lens, in deep stage shadow behind her a hulking muscular pure white cat drummer raises both hypermuscular white-furred arms overhead in a double bicep flex pose, gripping a drumstick in each white-furred hand, goblin slayer crudely spray-painted across front bass drum head. 35mm kodak vision3 500t color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, dark tintype border. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483091",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/74d57bca-4303-492f-8575-280b649fea27/original=true/74d57bca-4303-492f-8575-280b649fea27.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152483044",
+      "title": "Civitai prompt 152483044",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An emotionally evocative Japanese anime illustration capturing the gentle nostalgia of youth, the quiet beauty of everyday life, and the warmth of a peaceful summer afternoon.\n\nThe central subject is a young woman wearing a classic Japanese school uniform, consisting of a crisp white short-sleeved shirt, a dark navy-blue necktie adorned with a delicate pink ribbon, and a blue and red plaid pleated skirt. Her appearance is neat and charming, carrying a natural sense of youthful innocence and understated elegance.\n\nHer soft, silky black hair falls naturally around her face, with neatly arranged straight bangs and delicate individual strands catching the sunlight. Her eyes are clear, gentle, and expressive, carrying subtle reflections of the surrounding light. A faint smile rests on her lips as she gazes slightly toward the viewer, her serene expression revealing a delicate mixture of shyness, contemplation, and quiet affection, as though she is recalling a cherished memory or imagining something beautiful yet distant.\n\nHer posture is naturally relaxed, leaning slightly sideways against a nearby wooden structure. The gentle inclination of her head, relaxed shoulders, and subtle asymmetry of her pose create a spontaneous and believable sense of movement.\n\nA large vermilion cylindrical pillar dominates the left foreground, its surface covered with loosely handwritten Japanese blessings and traditional inscriptions. Its softly defocused edges partially frame the composition, creating a natural sense of intimacy and spatial depth. The vivid vermilion contrasts beautifully with the delicate colors of her uniform and the lush greenery beyond.\n\nBehind her are the weathered wooden eaves of a traditional Japanese building, accompanied by a blue and white striped fabric awning. Sunlight filters through the gaps between the wooden beams and surrounding foliage, scattering irregular patches of light across her shoulders, clothing, hair, and the nearby wooden surfaces. The distant background reveals softly blurred green trees, traditional wooden pillars, and glimpses of a quiet shrine courtyard nestled beside an old Japanese campus.\n\nThe composition adopts a cinematic low-angle perspective, looking gently upward toward the subject. She occupies approximately two-thirds of the frame on the right, while the large red pillar on the left provides visual balance and natural framing. The visual flow begins at the softly blurred foreground, follows the graceful lines of her silhouette, and gradually draws attention toward her face and expressive eyes.\n\nA carefully controlled shallow depth of field creates distinct layers of foreground, middle ground, and background. The subject remains sharply defined and visually prominent, while the surrounding environment gradually dissolves into soft, luminous shapes and delicate natural bokeh. The composition feels intimate, immersive, and effortlessly balanced.\n\nSoft directional afternoon sunlight streams diagonally from the upper left, illuminating selected strands of her hair and tracing delicate highlights along her facial contours, cheeks, neck, and shoulders. Her face is gently shaded, with subtle reflected light illuminating the shadowed areas and preserving the clarity of her eyes and expression. Soft ambient light reflected from the surrounding wooden structures and greenery creates delicate variations in skin tone.\n\nThe interplay of light and shadow is rich and carefully controlled. Dappled sunlight, delicate rim lighting, subtle ambient occlusion, natural reflected light, and smooth tonal transitions give the scene a convincing sense of volume and atmospheric depth. Highlights are luminous yet controlled, while shadows remain rich, transparent, and full of subtle color. Light interacts naturally with different materials, revealing the softness of her hair, the delicate folds of cotton fabric, and the warm texture of aged wood.\n\nThe color palette is warm, harmonious, and moderately saturated, with golden sunlight, cool green ambient reflections, deep navy-blue accents, and vivid vermilion architectural elements. The complementary relationship between red and green creates a visually striking yet peaceful balance. Clean color separation, clear atmospheric visibility, delicate tonal gradation, and beautifully balanced exposure preserve the freshness and clarity of the illustration.\n\nThe rendering features delicate and expressive linework, carefully controlled shading, subtle painterly transitions, clean and luminous colors, and naturally integrated environmental details. The character and background share a consistent lighting environment, creating a cohesive and believable illustration.\n\nThe entire scene possesses the intimate, candid quality of a fleeting moment captured during an ordinary afternoon. There is a quiet poetry in the surrounding architecture, the gently illuminated foliage, and her subtle expression. The atmosphere is peaceful, tender, and slightly nostalgic, carrying the emotional depth of a distant summer memory.\n\nA beautiful balance between everyday realism and the romantic sensitivity of Japanese illustration, filled with subtle storytelling, natural beauty, and a sense of time standing still.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152483044",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6b69f96d-78dc-4341-b19f-0055c11873e7/original=true/6b69f96d-78dc-4341-b19f-0055c11873e7.jpeg",
+      "model": "moss\\mossImage_base_pruned_int8",
+      "model_version_ids": [],
+      "width": 1088,
+      "height": 1440,
+      "seed": 224660735172177,
+      "negative_prompt": "heavy blur, strong blur, out of focus, soft face, blurry face, smeared facial features, unreadable face, low clarity subject, excessive softness, extreme motion blur, severe defocus",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937488+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "fd9eb84ec2e567032c8d7d68ce69af3337dc1b869bf791d56feaf631510e178e",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152483044 architecture ai-image-prompts an emotionally evocative japanese anime illustration capturing the gentle nostalgia of youth, the quiet beauty of everyday life, and the warmth of a peaceful summer afternoon. the central subject is a young woman wearing a classic japanese school uniform, consisting of a crisp white short-sleeved shirt, a dark navy-blue necktie adorned with a delicate pink ribbon, and a blue and red plaid pleated skirt. her appearance is neat and charming, carrying a natural sense of youthful innocence and understated elegance. her soft, silky black hair falls naturally around her face, with neatly arranged straight bangs and delicate individual strands catching the sunlight. her eyes are clear, gentle, and expressive, carrying subtle reflections of the surrounding light. a faint smile rests on her lips as she gazes slightly toward the viewer, her serene expression revealing a delicate mixture of shyness, contemplation, and quiet affection, as though she is recalling a cherished memory or imagining something beautiful yet distant. her posture is naturally relaxed, leaning slightly sideways against a nearby wooden structure. the gentle inclination of her head, relaxed shoulders, and subtle asymmetry of her pose create a spontaneous and believable sense of movement. a large vermilion cylindrical pillar dominates the left foreground, its surface covered with loosely handwritten japanese blessings and traditional inscriptions. its softly defocused edges partially frame the composition, creating a natural sense of intimacy and spatial depth. the vivid vermilion contrasts beautifully with the delicate colors of her uniform and the lush greenery beyond. behind her are the weathered wooden eaves of a traditional japanese building, accompanied by a blue and white striped fabric awning. sunlight filters through the gaps between the wooden beams and surrounding foliage, scattering irregular patches of light across her shoulders, clothing, hair, and the nearby wooden surfaces. the distant background reveals softly blurred green trees, traditional wooden pillars, and glimpses of a quiet shrine courtyard nestled beside an old japanese campus. the composition adopts a cinematic low-angle perspective, looking gently upward toward the subject. she occupies approximately two-thirds of the frame on the right, while the large red pillar on the left provides visual balance and natural framing. the visual flow begins at the softly blurred foreground, follows the graceful lines of her silhouette, and gradually draws attention toward her face and expressive eyes. a carefully controlled shallow depth of field creates distinct layers of foreground, middle ground, and background. the subject remains sharply defined and visually prominent, while the surrounding environment gradually dissolves into soft, luminous shapes and delicate natural bokeh. the composition feels intimate, immersive, and effortlessly balanced. soft directional afternoon sunlight streams diagonally from the upper left, illuminating selected strands of her hair and tracing delicate highlights along her facial contours, cheeks, neck, and shoulders. her face is gently shaded, with subtle reflected light illuminating the shadowed areas and preserving the clarity of her eyes and expression. soft ambient light reflected from the surrounding wooden structures and greenery creates delicate variations in skin tone. the interplay of light and shadow is rich and carefully controlled. dappled sunlight, delicate rim lighting, subtle ambient occlusion, natural reflected light, and smooth tonal transitions give the scene a convincing sense of volume and atmospheric depth. highlights are luminous yet controlled, while shadows remain rich, transparent, and full of subtle color. light interacts naturally with different materials, revealing the softness of her hair, the delicate folds of cotton fabric, and the warm texture of aged wood. the color palette is warm, harmonious, and moderately saturated, with golden sunlight, cool green ambient reflections, deep navy-blue accents, and vivid vermilion architectural elements. the complementary relationship between red and green creates a visually striking yet peaceful balance. clean color separation, clear atmospheric visibility, delicate tonal gradation, and beautifully balanced exposure preserve the freshness and clarity of the illustration. the rendering features delicate and expressive linework, carefully controlled shading, subtle painterly transitions, clean and luminous colors, and naturally integrated environmental details. the character and background share a consistent lighting environment, creating a cohesive and believable illustration. the entire scene possesses the intimate, candid quality of a fleeting moment captured during an ordinary afternoon. there is a quiet poetry in the surrounding architecture, the gently illuminated foliage, and her subtle expression. the atmosphere is peaceful, tender, and slightly nostalgic, carrying the emotional depth of a distant summer memory. a beautiful balance between everyday realism and the romantic sensitivity of japanese illustration, filled with subtle storytelling, natural beauty, and a sense of time standing still. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152483044",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6b69f96d-78dc-4341-b19f-0055c11873e7/original=true/6b69f96d-78dc-4341-b19f-0055c11873e7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152482939",
+      "title": "Civitai prompt 152482939",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ta86_spectrapop, 35mm anamorphic low-angle medium shot, subtle Dutch tilt, 50mm f/1.8 lens, low-key chiaroscuro, pitch-black rain-slicked concrete bunker corridor with 75% petrol-black negative fill, glossy black liquid-shadow ink splatters melting down concrete walls behind subject, trailing edge of ink tendrils and background shadows dissolving into iridescent emerald, magenta, and violet pixel clusters, RGB channel separation, spectral rim lighting reflected in wet floor puddles.\nSlim pale young woman in early twenties rendered completely photorealistic with clean organic contours and uninterrupted photographic textures, sharp high cheekbones, widely-spaced large eyes, facial neoteny, dark heavy-lidded eyes with smudged charcoal kohl liner, charcoal eyeshadow on upper and lower eyelids, tightly pursed lips, dark lipstick, jet-black hair parted center in two long braids resting over shoulders, structured black satin military peak cap with silver bullion braid and frontal silver skull emblem, fitted tailored black satin blouse-dress with silver piping and crisp white pointed dagger collar and matching French cuffs, black gartered torn thigh-high stockings, low black stiletto-heeled ankle boots.\nMid-stride stepping forward out of deep corridor shadow in dynamic contrapposto stance, right hand gripping matte-black M4 carbine at low-ready retention with tactical sling, left hand angled sharply at side with black lacquer nails, head tilted downward gazing toward lower left edge of frame in cold deadpan focus, zero eye contact toward lens, subject outline faintly surrounded by luminous spectral black and violet ink splatter tendrils.\n35mm Kodak Vision3 500T color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, Dark tintype border.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152482939",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a957b4bb-9576-4b5e-8237-096877bdd039/original=true/a957b4bb-9576-4b5e-8237-096877bdd039.jpeg",
+      "model_version_ids": [
+        3171612,
+        3516330
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 2046757981,
+      "negative_prompt": "pastel palette, bright daylight, pixelated face, glitched skin, distorted eyes, facing viewer, looking at camera, eye contact, fourth wall break, extra fingers, fused limbs, chemical stains, water stains, foxing spots, film burn, brown stains",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937509+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1fc1d18c853329441c0175208abaeee0e90bce6b3e0e4e24ec0d65315fc80720",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152482939 image ai-image-prompts ta86_spectrapop, 35mm anamorphic low-angle medium shot, subtle dutch tilt, 50mm f/1.8 lens, low-key chiaroscuro, pitch-black rain-slicked concrete bunker corridor with 75% petrol-black negative fill, glossy black liquid-shadow ink splatters melting down concrete walls behind subject, trailing edge of ink tendrils and background shadows dissolving into iridescent emerald, magenta, and violet pixel clusters, rgb channel separation, spectral rim lighting reflected in wet floor puddles. slim pale young woman in early twenties rendered completely photorealistic with clean organic contours and uninterrupted photographic textures, sharp high cheekbones, widely-spaced large eyes, facial neoteny, dark heavy-lidded eyes with smudged charcoal kohl liner, charcoal eyeshadow on upper and lower eyelids, tightly pursed lips, dark lipstick, jet-black hair parted center in two long braids resting over shoulders, structured black satin military peak cap with silver bullion braid and frontal silver skull emblem, fitted tailored black satin blouse-dress with silver piping and crisp white pointed dagger collar and matching french cuffs, black gartered torn thigh-high stockings, low black stiletto-heeled ankle boots. mid-stride stepping forward out of deep corridor shadow in dynamic contrapposto stance, right hand gripping matte-black m4 carbine at low-ready retention with tactical sling, left hand angled sharply at side with black lacquer nails, head tilted downward gazing toward lower left edge of frame in cold deadpan focus, zero eye contact toward lens, subject outline faintly surrounded by luminous spectral black and violet ink splatter tendrils. 35mm kodak vision3 500t color negative film, subtle silver-halide emulsion grain, uniform scatter of fine white dust specks and negative pinholes, thin white spiderweb paper crease lines across corners and mid-frame, micro-scratches, frayed off-white vintage photo paper border with flaked worn edges, dark tintype border. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152482939",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a957b4bb-9576-4b5e-8237-096877bdd039/original=true/a957b4bb-9576-4b5e-8237-096877bdd039.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152482782",
+      "title": "Civitai prompt 152482782",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "PineappleMorph, Pineapple Flight, masterpiece, best quality, amazing quality, ultra detailed, high resolution, very aesthetic, sharp focus, clean lineart, colossal mythical biomechanical pineapple phoenix, gigantic flying fruit beast, full body, majestic organic creature, enormous streamlined golden pineapple body, entirely constructed from pineapple rind, thick juicy golden yellow pineapple flesh segments forming the chest, neck, shoulders and powerful legs, iconic diamond crosshatch pineapple skin texture covering the body, individual raised diamond-shaped rind patterns, rich golden yellow and amber rind color, layered pineapple armor plates, intricate fleshy yellow structural segments, massive emerald green pineapple frond wings, enormous spiky grass-like foliage feathers, multiple layers of long sharp green pineapple leaves, crown of green pineapple fronds growing from the head, long green leaf tail feathers, powerful golden pineapple claws, segmented fruit muscles, organic biomechanical joints, detailed pineapple fibers, no ordinary feathers, no metallic armor, completely made from pineapple rind, yellow pineapple flesh and green pineapple foliage, roaring mythical titan, enormous wings fully spread, launching upward from a frozen snowy mountain peak, powerful legs pushing away from the icy ground, massive explosion of snow beneath its body, strong upward flight motion, swirling frosty blue air currents surrounding the wings, spiraling wind trails, ice crystals and snowflakes scattering through the sky, frozen mountain range below, dramatic winter clouds, epic scale, majestic fantasy creature design, cinematic wide-angle composition, realistic organic fruit textures, dramatic cold blue and golden lighting",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152482782",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0ff49e3b-3d0e-4634-a76f-abc7dbef5a2e/original=true/0ff49e3b-3d0e-4634-a76f-abc7dbef5a2e.jpeg",
+      "model_version_ids": [
+        3029789
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 515652234,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937539+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1a8c58db5f1ffc33f6aa6386aa8d7c54b58b161f467cd39bf97fb315145919fc",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152482782 photography ai-image-prompts pineapplemorph, pineapple flight, masterpiece, best quality, amazing quality, ultra detailed, high resolution, very aesthetic, sharp focus, clean lineart, colossal mythical biomechanical pineapple phoenix, gigantic flying fruit beast, full body, majestic organic creature, enormous streamlined golden pineapple body, entirely constructed from pineapple rind, thick juicy golden yellow pineapple flesh segments forming the chest, neck, shoulders and powerful legs, iconic diamond crosshatch pineapple skin texture covering the body, individual raised diamond-shaped rind patterns, rich golden yellow and amber rind color, layered pineapple armor plates, intricate fleshy yellow structural segments, massive emerald green pineapple frond wings, enormous spiky grass-like foliage feathers, multiple layers of long sharp green pineapple leaves, crown of green pineapple fronds growing from the head, long green leaf tail feathers, powerful golden pineapple claws, segmented fruit muscles, organic biomechanical joints, detailed pineapple fibers, no ordinary feathers, no metallic armor, completely made from pineapple rind, yellow pineapple flesh and green pineapple foliage, roaring mythical titan, enormous wings fully spread, launching upward from a frozen snowy mountain peak, powerful legs pushing away from the icy ground, massive explosion of snow beneath its body, strong upward flight motion, swirling frosty blue air currents surrounding the wings, spiraling wind trails, ice crystals and snowflakes scattering through the sky, frozen mountain range below, dramatic winter clouds, epic scale, majestic fantasy creature design, cinematic wide-angle composition, realistic organic fruit textures, dramatic cold blue and golden lighting civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152482782",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0ff49e3b-3d0e-4634-a76f-abc7dbef5a2e/original=true/0ff49e3b-3d0e-4634-a76f-abc7dbef5a2e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152482914",
+      "title": "Civitai prompt 152482914",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "An extreme close-up portrait of her face, photographed straight-on at eye level. Her face fills nearly the entire image, framed from the top of her forehead to just below her chin. She looks directly into the camera with a subtle, closed-mouth smile. The scene features one woman alone. KIMiz has fair skin, warm brown eyes, delicate facial features and voluminous silvery lavender hair styled in an elegant updo with long loose spiral curls framing both sides of her face. She wears a large pale pink ribbon bow with a jeweled center at the crown of her head. She has distinctive small circular pink markings beneath her eyes, defined eyelashes, soft pink lipstick, dangling gemstone earrings and delicate jewelry. She has a slender, feminine figure with medium-sized breasts., She wears her signature MizMage outfit with a dark navy blue sleeveless high-neck crop top, an exposed midriff, a flowing pale lavender ankle-length skirt with a high side slit, a wide brown leather belt with a decorative buckle, long pale pink opera gloves, dark upper arm bands and a delicate beaded necklace., she lightly bites the center of her lower lip, with a steady gaze and relaxed cheeks, she gently bites her lower lip. She is lifting one shoulder slightly while her hands remain loosely clasped. The setting is an approach to the Bugrom hive entrance. The surroundings feature enormous organic gateway at the base of a mushroom-like structure, packed-earth ramps, ridged chitin walls, grouped smaller entrances and surrounding jungle. controlled contrast, no crushed shadows, readable background. Render the whole image as a polished digital 2D anime illustration. Give characters clean outlines and expressive features, with layered cel shading and a painted anime background. Detailed Emotions and Expressions.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152482914",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/164b7e16-c96f-48e4-be1d-bcff1e1c55be/original=true/164b7e16-c96f-48e4-be1d-bcff1e1c55be.jpeg",
+      "model": "lustify-v10-krea-turbo-fp8.safetensors",
+      "model_version_ids": [
+        3112728,
+        3132956,
+        3172724,
+        3193133,
+        3432922,
+        3521104
+      ],
+      "width": 4096,
+      "height": 6144,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937560+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5f78438f3c86771e6021604a257da135c54801e8ab6b9e70f61188c8589f1c40",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152482914 fashion ai-image-prompts an extreme close-up portrait of her face, photographed straight-on at eye level. her face fills nearly the entire image, framed from the top of her forehead to just below her chin. she looks directly into the camera with a subtle, closed-mouth smile. the scene features one woman alone. kimiz has fair skin, warm brown eyes, delicate facial features and voluminous silvery lavender hair styled in an elegant updo with long loose spiral curls framing both sides of her face. she wears a large pale pink ribbon bow with a jeweled center at the crown of her head. she has distinctive small circular pink markings beneath her eyes, defined eyelashes, soft pink lipstick, dangling gemstone earrings and delicate jewelry. she has a slender, feminine figure with medium-sized breasts., she wears her signature mizmage outfit with a dark navy blue sleeveless high-neck crop top, an exposed midriff, a flowing pale lavender ankle-length skirt with a high side slit, a wide brown leather belt with a decorative buckle, long pale pink opera gloves, dark upper arm bands and a delicate beaded necklace., she lightly bites the center of her lower lip, with a steady gaze and relaxed cheeks, she gently bites her lower lip. she is lifting one shoulder slightly while her hands remain loosely clasped. the setting is an approach to the bugrom hive entrance. the surroundings feature enormous organic gateway at the base of a mushroom-like structure, packed-earth ramps, ridged chitin walls, grouped smaller entrances and surrounding jungle. controlled contrast, no crushed shadows, readable background. render the whole image as a polished digital 2d anime illustration. give characters clean outlines and expressive features, with layered cel shading and a painted anime background. detailed emotions and expressions. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152482914",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/164b7e16-c96f-48e4-be1d-bcff1e1c55be/original=true/164b7e16-c96f-48e4-be1d-bcff1e1c55be.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152482915",
+      "title": "Civitai prompt 152482915",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, amazing quality, very aesthetic, absurdness, newest,(scenery, volumetric lighting), good quality, newest, highres, ,gradient color,ambient occlusion,very awa, (incase, :1.1), (abara heiki:1.4), artist:moriimee, chromatic aberration, medium contrast, color contrast, depth of field, detailed textures in fabric and hair, stylized, 3D render, photorealistic, detailed textures, realistic lighting, ray tracing, ambient occlusion, PBR materials, high resolution, soft shadows, global illumination, high poly, detailed environment, depth of field, sharp focus, intricate details, vibrant colors, cinematic quality, pale skin, shoulder length, Fantasy knight order heavy cloak design, dark medieval aesthetic, solo, female, Harengon, hare face, albinos, white hair in a high ponytail, long length hair, mussed hair, red eyes, white eyelashes, rabbit ears, rabbit face, solo, dark gray background, forest, under-eye circles, warrior, blue cloak, female, the closed mouth, (furry), cute, medium breasts, realistic proporshions, sad, depressed",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152482915",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/70f451d5-0085-4acf-9642-3d52115e79b8/original=true/70f451d5-0085-4acf-9642-3d52115e79b8.jpeg",
+      "model_version_ids": [
+        1109548,
+        1244133,
+        1375651,
+        1674551,
+        1714314,
+        2789896
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1146858490,
+      "negative_prompt": "(worst quality:1.2), (low quality:1.2), (normal quality:1.2), lowres, bad anatomy, bad hands, signature, watermarks, ugly, imperfect eyes, skewed eyes, unnatural face, unnatural body, error, extra limb, missing limbs, painting by bad-artist, (closed eyes:1.2), cross, human face, human ears",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-17T10:03:07.937574+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "95da002235e5d0d139450b0620c965e5033333073b31fcd9b3f4899afa2eeaa9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 152482915 photography ai-image-prompts masterpiece, best quality, amazing quality, very aesthetic, absurdness, newest,(scenery, volumetric lighting), good quality, newest, highres, ,gradient color,ambient occlusion,very awa, (incase, :1.1), (abara heiki:1.4), artist:moriimee, chromatic aberration, medium contrast, color contrast, depth of field, detailed textures in fabric and hair, stylized, 3d render, photorealistic, detailed textures, realistic lighting, ray tracing, ambient occlusion, pbr materials, high resolution, soft shadows, global illumination, high poly, detailed environment, depth of field, sharp focus, intricate details, vibrant colors, cinematic quality, pale skin, shoulder length, fantasy knight order heavy cloak design, dark medieval aesthetic, solo, female, harengon, hare face, albinos, white hair in a high ponytail, long length hair, mussed hair, red eyes, white eyelashes, rabbit ears, rabbit face, solo, dark gray background, forest, under-eye circles, warrior, blue cloak, female, the closed mouth, (furry), cute, medium breasts, realistic proporshions, sad, depressed civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152482915",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/70f451d5-0085-4acf-9642-3d52115e79b8/original=true/70f451d5-0085-4acf-9642-3d52115e79b8.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-16T22:40:12.166062+00:00",
-  "prompt_count": 4396,
+  "generated_at": "2026-12-17T10:03:12.091912+00:00",
+  "prompt_count": 4414,
   "translation": {
     "language": "ar",
-    "translated_count": 47,
-    "skipped_count": 4341,
-    "failed_count": 8,
-    "updated_at": "2026-12-16T22:40:10Z"
+    "translated_count": 0,
+    "skipped_count": 4388,
+    "failed_count": 26,
+    "updated_at": "2026-12-17T10:03:10Z"
   }
 }
