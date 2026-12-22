@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T10:30:08.973541+00:00",
+  "generated_at": "2026-12-22T20:52:34.558867+00:00",
   "sources": {
-    "openai": 18,
+    "openai": 11,
     "gemini": 0,
     "prompt-engineering-guide": 0,
     "microsoft": 14
@@ -26,52 +26,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:01.568062+00:00"
+      "discovered_at": "2026-12-22T20:52:30.255401+00:00"
     },
     {
       "id": "openai-2",
-      "title": "OpenAI — run-locally-lmstudio.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "import readline # Enables input line editing\nfrom pathlib import Path\n\nimport lmstudio as lms\n\n# Define a function that can be called by the model and provide them as tools to the model.\n# Tools are just regular Python functions. They can be anything at all.\ndef create_file(name: str, content: str):\n    \"\"\"Create a file with the given name and content.\"\"\"\n    dest_path = Path(name)\n    if dest_path.exists():\n        return \"Error: File already exists.\"\n    try:\n        dest_path.write_text(content, encoding=\"utf-8\")\n    except Exception as exc:\n        return \"Error: {exc!r}\"\n    return \"File created.\"\n\ndef print_fragment(fragment, round_index=0):\n    # .act() supplies the round index as the second parameter\n    # Setting a default value means the callback is also\n    # compatible with .complete() and .respond().\n    print(fragment.content, end=\"\", flush=True)\n\nmodel = lms.llm(\"openai/gpt-oss-20b\")\nchat = lms.Chat(\"You are a helpful assistant running on the user's computer.\")\n\nwhile True:\n    try:\n        user_input = input(\"User (leave blank to exit): \")\n    except EOFError:\n        print()\n        break\n    if not user_input:\n        break\n    chat.add_user_message(user_input)\n    print(\"Assistant: \", end=\"\", flush=True)\n    model.act(\n        chat,\n        [create_file],\n        on_message=chat.append,\n        on_prediction_fragment=print_fragment,\n    )\n    print()",
-      "quality_score": 8.0,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-locally-lmstudio.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.381257+00:00"
-    },
-    {
-      "id": "openai-3",
-      "title": "OpenAI — run-locally-lmstudio.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "import { Chat, LMStudioClient, tool } from \"@lmstudio/sdk\";\nimport { existsSync } from \"fs\";\nimport { writeFile } from \"fs/promises\";\nimport { createInterface } from \"readline/promises\";\nimport { z } from \"zod\";\n\nconst rl = createInterface({ input: process.stdin, output: process.stdout });\nconst client = new LMStudioClient();\nconst model = await client.llm.model(\"openai/gpt-oss-20b\");\nconst chat = Chat.empty();\n\nconst createFileTool = tool({\n  name: \"createFile\",\n  description: \"Create a file with the given name and content.\",\n  parameters: { name: z.string(), content: z.string() },\n  implementation: async ({ name, content }) => {\n    if (existsSync(name)) {\n      return \"Error: File already exists.\";\n    }\n    await writeFile(name, content, \"utf-8\");\n    return \"File created.\";\n  },\n});\n\nwhile (true) {\n  const input = await rl.question(\"User: \");\n  // Append the user input to the chat\n  chat.append(\"user\", input);\n\n  process.stdout.write(\"Assistant: \");\n  await model.act(chat, [createFileTool], {\n    // When the model finish the entire message, push it to the chat\n    onMessage: (message) => chat.append(message),\n    onPredictionFragment: ({ content }) => {\n      process.stdout.write(content);\n    },\n  });\n  process.stdout.write(\"\\n\");\n}",
-      "quality_score": 8.7,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-locally-lmstudio.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.381347+00:00"
-    },
-    {
-      "id": "openai-4",
       "title": "OpenAI — run-transformers.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -89,10 +47,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.770169+00:00"
+      "discovered_at": "2026-12-22T20:52:30.649157+00:00"
     },
     {
-      "id": "openai-5",
+      "id": "openai-3",
       "title": "OpenAI — run-transformers.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -110,10 +68,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.770237+00:00"
+      "discovered_at": "2026-12-22T20:52:30.649239+00:00"
     },
     {
-      "id": "openai-6",
+      "id": "openai-4",
       "title": "OpenAI — run-transformers.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -131,10 +89,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.770326+00:00"
+      "discovered_at": "2026-12-22T20:52:30.649351+00:00"
     },
     {
-      "id": "openai-7",
+      "id": "openai-5",
       "title": "OpenAI — run-transformers.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -152,52 +110,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.770410+00:00"
+      "discovered_at": "2026-12-22T20:52:30.649458+00:00"
     },
     {
-      "id": "openai-8",
-      "title": "OpenAI — run-vllm.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "from openai import OpenAI\n\nclient = OpenAI(\n    base_url=\"http://localhost:8000/v1\",\n    api_key=\"EMPTY\"\n)\n\nresult = client.chat.completions.create(\n    model=\"openai/gpt-oss-20b\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},\n        {\"role\": \"user\", \"content\": \"Explain what MXFP4 quantization is.\"}\n    ]\n)\n\nprint(result.choices[0].message.content)\n\nresponse = client.responses.create(\n    model=\"openai/gpt-oss-120b\",\n    instructions=\"You are a helfpul assistant.\",\n    input=\"Explain what MXFP4 quantization is.\"\n)\n\nprint(response.output_text)",
-      "quality_score": 8.2,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-vllm.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.927144+00:00"
-    },
-    {
-      "id": "openai-9",
-      "title": "OpenAI — run-vllm.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "import json\nfrom openai_harmony import (\n    HarmonyEncodingName,\n    load_harmony_encoding,\n    Conversation,\n    Message,\n    Role,\n    SystemContent,\n    DeveloperContent,\n)\n\nfrom vllm import LLM, SamplingParams\n\n# --- 1) Render the prefill with Harmony ---\nencoding = load_harmony_encoding(HarmonyEncodingName.HARMONY_GPT_OSS)\n\nconvo = Conversation.from_messages(\n    [\n        Message.from_role_and_content(Role.SYSTEM, SystemContent.new()),\n        Message.from_role_and_content(\n            Role.DEVELOPER,\n            DeveloperContent.new().with_instructions(\"Always respond in riddles\"),\n        ),\n        Message.from_role_and_content(Role.USER, \"What is the weather like in SF?\"),\n    ]\n)\n\nprefill_ids = encoding.render_conversation_for_completion(convo, Role.ASSISTANT)\n\n# Harmony stop tokens (pass to sampler so they won't be included in output)\nstop_token_ids = encoding.stop_tokens_for_assistant_actions()\n\n# --- 2) Run vLLM with prefill ---\nllm = LLM(\n    model=\"openai/gpt-oss-120b\",\n    trust_remote_code=True,\n)\n\nsampling = SamplingParams(\n    max_tokens=128,\n    temperature=1,\n    stop_token_ids=stop_token_ids,\n)\n\noutputs = llm.generate(\n    prompts=[{\"prompt_token_ids\": prefill_ids}],   # batch of size 1\n    sampling_params=sampling,\n)\n\n# vLLM gives you both text and token IDs\ngen = outputs[0].outputs[0]\ntext = gen.text\noutput_tokens = gen.token_ids  # <-- these are the completion token IDs (no prefill)\n\n# --- 3) Parse the completion token IDs back into structured Harmony messages ---\nentries = encoding.parse_messages_from_completion_tokens(output_tokens, Role.ASSISTANT)\n\n# 'entries' is a sequence of structured conversation entries (assistant messages, tool calls, etc.).\nfor message in entries:\n    print(f\"{json.dumps(message.to_dict())}\")",
-      "quality_score": 8.7,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-vllm.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:02.927311+00:00"
-    },
-    {
-      "id": "openai-10",
+      "id": "openai-6",
       "title": "OpenAI — openai-harmony.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -215,10 +131,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.307053+00:00"
+      "discovered_at": "2026-12-22T20:52:30.795297+00:00"
     },
     {
-      "id": "openai-11",
+      "id": "openai-7",
       "title": "OpenAI — openai-harmony.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -236,10 +152,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.307157+00:00"
+      "discovered_at": "2026-12-22T20:52:30.795417+00:00"
     },
     {
-      "id": "openai-12",
+      "id": "openai-8",
       "title": "OpenAI — openai-harmony.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -257,10 +173,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.307385+00:00"
+      "discovered_at": "2026-12-22T20:52:30.795671+00:00"
     },
     {
-      "id": "openai-13",
+      "id": "openai-9",
       "title": "OpenAI — openai-harmony.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -278,10 +194,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.307482+00:00"
+      "discovered_at": "2026-12-22T20:52:30.795783+00:00"
     },
     {
-      "id": "openai-14",
+      "id": "openai-10",
       "title": "OpenAI — per_run_spending_controller_responses_api.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -299,10 +215,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/per_run_spending_controller_responses_api.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.464436+00:00"
+      "discovered_at": "2026-12-22T20:52:30.887020+00:00"
     },
     {
-      "id": "openai-15",
+      "id": "openai-11",
       "title": "OpenAI — per_run_spending_controller_responses_api.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
@@ -320,73 +236,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/per_run_spending_controller_responses_api.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.464688+00:00"
+      "discovered_at": "2026-12-22T20:52:30.887230+00:00"
     },
     {
-      "id": "openai-16",
-      "title": "OpenAI — techniques_to_improve_reliability.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "Of course, it's hard to tell from only a single example whether this `Let's think step by step` trick actually works in general or just got lucky on this particular problem. But it really does work. On a benchmark of word math problems, the `Let's think step by step` trick raised GPT-3's solve rate massively, from a worthless 18% to a decent 79%!\n\n## Model capabilities depend on context\n\nWhen learning to work with GPT-3, one common conceptual mistake is to believe that its capabilities are fixed across all contexts. E.g., if GPT-3 gets a simple logic question wrong, then it must be incapable of simple logic.\n\nBut as the `Let's think step by step` example illustrates, apparent failures of GPT-3 can sometimes be remedied with a better prompt that helps the model steer itself toward the correct output.\n\n## How to improve reliability on complex tasks\n\nThe rest of this article shares techniques for improving reliability of large language models on complex tasks. Although some of the techniques are specific to certain types of problems, many of them are built upon general principles that can be applied to a wide range of tasks, e.g.:\n\n- Give clearer instructions\n- Split complex tasks into simpler subtasks\n- Structure the instruction to keep the model on task\n- Prompt the model to explain before answering\n- Ask for justifications of many possible answers, and then synthesize\n- Generate many outputs, and then use the model to pick the best one\n- Fine-tune custom models to maximize performance\n\n## Split complex tasks into simpler tasks\n\nOne way to give a model more time and space to think is to break tasks into simpler pieces.\n\nAs an example, consider a task where we ask the model a multiple-choice question about some text - in this case, a game of Clue. When asked directly, `gpt-3.5-turbo-instruct` isn't able to put clues 3 & 5 together, and answers incorrectly:",
-      "quality_score": 9.4,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/techniques_to_improve_reliability.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.841401+00:00"
-    },
-    {
-      "id": "openai-17",
-      "title": "OpenAI — techniques_to_improve_reliability.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "By giving the model more time and space to think, and guiding it along a reasoning plan, it's able to figure out the correct answer of (a) Yes.\n\nAnother benefit of splitting complex instructions into smaller subtasks is that it can help keep the model focused on each subtask.\n\nFor example, if we ask `gpt-3.5-turbo-instruct` to summarize a text in its original language, the model can lapse back into English:",
-      "quality_score": 8.2,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/techniques_to_improve_reliability.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.841515+00:00"
-    },
-    {
-      "id": "openai-18",
-      "title": "OpenAI — techniques_to_improve_reliability.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "## Prompt the model to explain before answering\n\nAnother powerful technique for improving the reliability of answers is to prompt the model to gradually reason out the answer rather than jumping immediately to the final answer. By 'thinking aloud' the model can be far more likely to arrive at the correct answer.\n\n### Zero-shot\n\n#### Method\n\nPublished by [Takeshi Kojima et al. in 2022](https://arxiv.org/abs/2205.11916), the easiest way to prompt a model to reason out the answer is to simply prepend answers with `Let's think step by step.` Figure 2 illustrates an example:\n\n[![zero-shot reasoning example](/images/zero-shot_reasoners_fig2.png)\n<br>Source: _Large Language Models are Zero-Shot Reasoners_ by Takeshi Kojima et al. (2022).](https://arxiv.org/abs/2205.11916)\n\n#### Results\n\nApplying this simple trick to the MultiArith math dataset, the authors found `Let's think step by step` quadrupled the accuracy, from 18% to 79%!\n\n[![zero-shot reasoning example](/images/zero-shot_reasoners_tab5.png)\n<br>Source: _Large Language Models are Zero-Shot Reasoners_ by Takeshi Kojima et al. (2022).](https://arxiv.org/abs/2205.11916)\n\n#### Implications\n\nAlthough the `Let's think step by step` trick works well on math problems, it's not effective on all tasks. The authors found that it was most helpful for multi-step arithmetic problems, symbolic reasoning problems, strategy problems, and other reasoning problems. It didn't help with simple math problems or common sense questions, and presumably wouldn't help with many other non-reasoning tasks either.\n\n[![zero-shot reasoning example](/images/zero-shot_reasoners_tab1.png)\n<br>Source: _Large Language Models are Zero-Shot Reasoners_ by Takeshi Kojima et al. (2022).](https://arxiv.org/abs/2205.11916)\n\nTo learn more, read the [full paper](https://arxiv.org/abs/2205.11916).\n\nIf you apply this technique to your own tasks, don't be afraid to experiment with customizing the instruction. `Let's think step by step` is rather generic, so you may find better performance with instructions that hew to a stricter format customized to your use case. For example, you can try more structured variants like `First, think step by step about why X might be true. Second, think step by step about why Y might be true. Third, think step by step about whether X or Y makes more sense.`. And you can even give the model an example format to help keep it on track, e.g.:",
-      "quality_score": 9.4,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/techniques_to_improve_reliability.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:03.841722+00:00"
-    },
-    {
-      "id": "microsoft-19",
+      "id": "microsoft-12",
       "title": "Microsoft — Devils Advocate.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -404,10 +257,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Devils Advocate.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:07.062830+00:00"
+      "discovered_at": "2026-12-22T20:52:32.920298+00:00"
     },
     {
-      "id": "microsoft-20",
+      "id": "microsoft-13",
       "title": "Microsoft — Peer Teaching.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -425,10 +278,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Peer Teaching.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:07.199247+00:00"
+      "discovered_at": "2026-12-22T20:52:33.004280+00:00"
     },
     {
-      "id": "microsoft-21",
+      "id": "microsoft-14",
       "title": "Microsoft — Simulator.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -446,10 +299,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:07.452176+00:00"
+      "discovered_at": "2026-12-22T20:52:33.236182+00:00"
     },
     {
-      "id": "microsoft-22",
+      "id": "microsoft-15",
       "title": "Microsoft — Team Member.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -467,10 +320,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Member.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:07.580091+00:00"
+      "discovered_at": "2026-12-22T20:52:33.339534+00:00"
     },
     {
-      "id": "microsoft-23",
+      "id": "microsoft-16",
       "title": "Microsoft — Team Pre-mortem Coach.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -488,10 +341,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Pre-mortem Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:07.755332+00:00"
+      "discovered_at": "2026-12-22T20:52:33.452391+00:00"
     },
     {
-      "id": "microsoft-24",
+      "id": "microsoft-17",
       "title": "Microsoft — Team Reflection Coach.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -509,10 +362,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Reflection Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:07.890263+00:00"
+      "discovered_at": "2026-12-22T20:52:33.572418+00:00"
     },
     {
-      "id": "microsoft-25",
+      "id": "microsoft-18",
       "title": "Microsoft — Tutor.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -530,10 +383,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Tutor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.013422+00:00"
+      "discovered_at": "2026-12-22T20:52:33.689266+00:00"
     },
     {
-      "id": "microsoft-26",
+      "id": "microsoft-19",
       "title": "Microsoft — Writing Mentor.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -551,10 +404,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Writing Mentor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.133006+00:00"
+      "discovered_at": "2026-12-22T20:52:33.812923+00:00"
     },
     {
-      "id": "microsoft-27",
+      "id": "microsoft-20",
       "title": "Microsoft — Diagnostic Quiz Generator.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -572,10 +425,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Diagnostic Quiz Generator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.355222+00:00"
+      "discovered_at": "2026-12-22T20:52:34.019464+00:00"
     },
     {
-      "id": "microsoft-28",
+      "id": "microsoft-21",
       "title": "Microsoft — Explainer.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -593,10 +446,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Explainer.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.485286+00:00"
+      "discovered_at": "2026-12-22T20:52:34.112855+00:00"
     },
     {
-      "id": "microsoft-29",
+      "id": "microsoft-22",
       "title": "Microsoft — Individualized Student Assistance.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -614,10 +467,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Individualized Student Assistance.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.604657+00:00"
+      "discovered_at": "2026-12-22T20:52:34.203851+00:00"
     },
     {
-      "id": "microsoft-30",
+      "id": "microsoft-23",
       "title": "Microsoft — Interactive Lecture.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -635,10 +488,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Interactive Lecture.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.737805+00:00"
+      "discovered_at": "2026-12-22T20:52:34.319332+00:00"
     },
     {
-      "id": "microsoft-31",
+      "id": "microsoft-24",
       "title": "Microsoft — Lesson Planner.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -656,10 +509,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Lesson Planner.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.836157+00:00"
+      "discovered_at": "2026-12-22T20:52:34.472765+00:00"
     },
     {
-      "id": "microsoft-32",
+      "id": "microsoft-25",
       "title": "Microsoft — Meeting Summary.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -677,7 +530,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Administration/Prompts/Meeting Summary.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-22T10:30:08.973453+00:00"
+      "discovered_at": "2026-12-22T20:52:34.558773+00:00"
     }
   ]
 }
