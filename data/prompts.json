@@ -5713,7 +5713,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-32c856af4821",
@@ -5783,7 +5783,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-3e1458fb343e",
@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -215811,15 +215811,708 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/271f4490-01b6-41ec-bec3-36f848ab55f4/original=true/271f4490-01b6-41ec-bec3-36f848ab55f4.jpeg"
         }
       ]
+    },
+    {
+      "id": "gh-e522b7245f01",
+      "title": "README.md",
+      "category": "prompt-engineering",
+      "tags": [
+        "github",
+        "review"
+      ],
+      "prompt": "Design an SVG Ferris wheel mechanical animation that includes a main wheel, central bearings, support frame, drive gear set, and 8–12 cabins with a reverse self-leveling mechanism to keep them horizontal. All linkages and gear transmissions must be precise, showing the complete mechanical drive chain and the reverse rotation logic that keeps cabins level. Output in HTML format.",
+      "quality_score": 8.0,
+      "source": "GitHub",
+      "source_id": "github",
+      "source_repository": "YouMind-OpenLab/awesome-gemini-3-prompts",
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts/blob/d73b611a7cc65c5c59532e95c28937d6d2f4b928/README.md",
+      "imported_at": "2026-12-23T10:23:45.204029+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e522b7245f01136d52f2f78877533062f372532fe33aa285d832b1a236befd36",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "prompt-engineering",
+      "modality": "text",
+      "models": [],
+      "search_text": "readme.md prompt-engineering design an svg ferris wheel mechanical animation that includes a main wheel, central bearings, support frame, drive gear set, and 8–12 cabins with a reverse self-leveling mechanism to keep them horizontal. all linkages and gear transmissions must be precise, showing the complete mechanical drive chain and the reverse rotation logic that keeps cabins level. output in html format. github review",
+      "sources": [
+        {
+          "source": "GitHub",
+          "source_id": "github",
+          "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts/blob/d73b611a7cc65c5c59532e95c28937d6d2f4b928/README.md",
+          "source_repository": "YouMind-OpenLab/awesome-gemini-3-prompts"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112273",
+      "title": "Civitai prompt 153112273",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Kling"
+      ],
+      "prompt": "elsfrz_perso, a beautiful woman of 29 with a refined adult face, platinum blonde hair in a loose side braid, blue eyes, wearing a shimmering ice-blue gown with a sheer sparkling cape, on the balcony of her ice palace at night, conjuring a spiral of glowing snowflakes from her raised hand, immense aurora and stars above snowy mountains, light refracting through ice crystals. 2.5STL, 2.5D semi-realistic anime style illustration, painterly semi-real rendering between anime and photo, soft detailed shading, luminous skin, spectacular cinematic lighting, rich saturated colors, breathtaking detailed background, masterpiece., elsa ice gown, elsa white gown, 2.5STL",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112273",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b04a797e-470b-4102-92b0-a74339513189/original=true/b04a797e-470b-4102-92b0-a74339513189.jpeg",
+      "model": "Moody-Krea-Mix-v8_00001__clean-int8_convrot",
+      "model_version_ids": [],
+      "width": 1152,
+      "height": 1536,
+      "seed": 8405,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204387+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "561a97725a19c3b1575ea5f7ab03344a66cda94b7b10fa0b319c85a988cb56a9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [
+        "Kling"
+      ],
+      "search_text": "civitai prompt 153112273 photography ai-image-prompts elsfrz_perso, a beautiful woman of 29 with a refined adult face, platinum blonde hair in a loose side braid, blue eyes, wearing a shimmering ice-blue gown with a sheer sparkling cape, on the balcony of her ice palace at night, conjuring a spiral of glowing snowflakes from her raised hand, immense aurora and stars above snowy mountains, light refracting through ice crystals. 2.5stl, 2.5d semi-realistic anime style illustration, painterly semi-real rendering between anime and photo, soft detailed shading, luminous skin, spectacular cinematic lighting, rich saturated colors, breathtaking detailed background, masterpiece., elsa ice gown, elsa white gown, 2.5stl civitai ai-image imported api kling kling",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112273",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b04a797e-470b-4102-92b0-a74339513189/original=true/b04a797e-470b-4102-92b0-a74339513189.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112535",
+      "title": "Civitai prompt 153112535",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "**Overall Style & Medium**\nA high-resolution digital photograph with a shallow depth of field. The image features clean, sharp focus on the subject's facial features with a naturalistic, soft-lit aesthetic. The color grading is balanced with a slight emphasis on warm skin tones and vibrant red accents.\n**Composition & Point of View**\nA medium close-up shot from a straight-on, eye-level perspective. The framing is vertical, centering the subject's face and upper torso. The subject is positioned in the foreground, filling the majority of the frame, with a bookshelf serving as the immediate background.\n**Foreground**\nThe foreground is occupied by the subject's chest and shoulders, wearing a black V-neck garment. The focus is sharpest on the face, with a slight, natural softening towards the bottom of the frame.\n**Main Subject(s)**\n- **Physical Appearance:** A young woman with a fair, porcelain complexion and smooth skin. She has large, almond-shaped blue eyes, well-defined dark eyebrows, and long, wavy brunette hair with golden-brown highlights. Her hair is voluminous, with a few stray strands crossing her forehead.\n- **Exact Pose:** Facing the camera directly with a neutral, poised expression. Her head is held straight, and her shoulders are squared to the viewer.\n- **Clothing & Accessories:** She is wearing a black V-neck top. Around her neck is a thin black fabric choker with a small, silver teardrop-shaped charm hanging from the center. She wears small, gold dangling earrings.\n- **Expression & Gaze:** A calm, enigmatic expression with slightly parted lips. Her gaze is directed straight into the camera lens.\n- **Makeup:** Bold, matte red lipstick applied precisely. Black winged eyeliner on the upper lids and mascara on the lashes. Lightly contoured cheeks with a soft pink blush.\n**Midground & Background**\nThe background consists of a dark wood bookshelf filled with various hardcover and paperback books. The books are arranged vertically and horizontally, showing a variety of spine colors including green, red, blue, yellow, and white. The depth of field is shallow, causing the books in the background to be slightly blurred, which draws focus to the subject.\n**Lighting, Color & Atmosphere**\nThe lighting is soft and diffused, appearing to come from the front/top-front, creating gentle shadows under the jawline and nose. The color palette is dominated by the contrast between the deep black of the clothing, the neutral wood of the shelves, and the vivid pop of the red lips. The atmosphere is intimate, quiet, and slightly academic.\n**Style Notes**\n- High contrast between the black clothing and pale skin.\n- Sharp focus on the iris and eyelashes.\n- Soft, natural skin textures with no visible digital artifacts.\n- Cinematic shallow depth of field (bokeh) affecting the background books.\n- Saturated red on the lips as the primary color accent.",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112535",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a3c63c24-2630-4dca-9f57-31c7d6336dd9/original=true/a3c63c24-2630-4dca-9f57-31c7d6336dd9.jpeg",
+      "model_version_ids": [
+        3072332,
+        3290120,
+        3413867
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 200627532,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204428+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "feea8fd74438479024d20176a543cbc295f308a55f39d5cd85d75896a7f1e8f9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153112535 image ai-image-prompts **overall style & medium** a high-resolution digital photograph with a shallow depth of field. the image features clean, sharp focus on the subject's facial features with a naturalistic, soft-lit aesthetic. the color grading is balanced with a slight emphasis on warm skin tones and vibrant red accents. **composition & point of view** a medium close-up shot from a straight-on, eye-level perspective. the framing is vertical, centering the subject's face and upper torso. the subject is positioned in the foreground, filling the majority of the frame, with a bookshelf serving as the immediate background. **foreground** the foreground is occupied by the subject's chest and shoulders, wearing a black v-neck garment. the focus is sharpest on the face, with a slight, natural softening towards the bottom of the frame. **main subject(s)** - **physical appearance:** a young woman with a fair, porcelain complexion and smooth skin. she has large, almond-shaped blue eyes, well-defined dark eyebrows, and long, wavy brunette hair with golden-brown highlights. her hair is voluminous, with a few stray strands crossing her forehead. - **exact pose:** facing the camera directly with a neutral, poised expression. her head is held straight, and her shoulders are squared to the viewer. - **clothing & accessories:** she is wearing a black v-neck top. around her neck is a thin black fabric choker with a small, silver teardrop-shaped charm hanging from the center. she wears small, gold dangling earrings. - **expression & gaze:** a calm, enigmatic expression with slightly parted lips. her gaze is directed straight into the camera lens. - **makeup:** bold, matte red lipstick applied precisely. black winged eyeliner on the upper lids and mascara on the lashes. lightly contoured cheeks with a soft pink blush. **midground & background** the background consists of a dark wood bookshelf filled with various hardcover and paperback books. the books are arranged vertically and horizontally, showing a variety of spine colors including green, red, blue, yellow, and white. the depth of field is shallow, causing the books in the background to be slightly blurred, which draws focus to the subject. **lighting, color & atmosphere** the lighting is soft and diffused, appearing to come from the front/top-front, creating gentle shadows under the jawline and nose. the color palette is dominated by the contrast between the deep black of the clothing, the neutral wood of the shelves, and the vivid pop of the red lips. the atmosphere is intimate, quiet, and slightly academic. **style notes** - high contrast between the black clothing and pale skin. - sharp focus on the iris and eyelashes. - soft, natural skin textures with no visible digital artifacts. - cinematic shallow depth of field (bokeh) affecting the background books. - saturated red on the lips as the primary color accent. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112535",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a3c63c24-2630-4dca-9f57-31c7d6336dd9/original=true/a3c63c24-2630-4dca-9f57-31c7d6336dd9.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112490",
+      "title": "Civitai prompt 153112490",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "black fingerless gloves, male focus, strong male, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt,  ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters, mature aged male, strong jawline, adult developed male.\n. \nThe background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112490",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/28af68ab-dc81-43f1-b8a8-eab87112263a/original=true/28af68ab-dc81-43f1-b8a8-eab87112263a.jpeg",
+      "model_version_ids": [
+        3317204
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1939120632,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204443+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "dacdc142b544271b3bee0a91f1ed603ca4c0b4c581881f0ac45d39caf7350e58",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153112490 fashion ai-image-prompts black fingerless gloves, male focus, strong male, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt, ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters, mature aged male, strong jawline, adult developed male. . the background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112490",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/28af68ab-dc81-43f1-b8a8-eab87112263a/original=true/28af68ab-dc81-43f1-b8a8-eab87112263a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112489",
+      "title": "Civitai prompt 153112489",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "black fingerless gloves, male focus, strong male, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt,  ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters,\n. The background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle, caucasian",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112489",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/813615d5-78fa-4fdf-8af1-0e41c0650bdb/original=true/813615d5-78fa-4fdf-8af1-0e41c0650bdb.jpeg",
+      "model_version_ids": [
+        2738377
+      ],
+      "width": 1776,
+      "height": 2368,
+      "seed": 2101574061,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204455+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "4ed03988584b25f6ebe737a32ab766b483d65d476e0fb862d69f585cbf2c3198",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153112489 fashion ai-image-prompts black fingerless gloves, male focus, strong male, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt, ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters, . the background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle, caucasian civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112489",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/813615d5-78fa-4fdf-8af1-0e41c0650bdb/original=true/813615d5-78fa-4fdf-8af1-0e41c0650bdb.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112484",
+      "title": "Civitai prompt 153112484",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "black fingerless gloves, male focus, strong male, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt,  ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters,\n. The background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112484",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a331eabe-59d1-4d3a-a60c-82f7cfee732d/original=true/a331eabe-59d1-4d3a-a60c-82f7cfee732d.jpeg",
+      "model_version_ids": [
+        1927539
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1496827061,
+      "negative_prompt": "lowres, worst quality, bad quality, bad anatomy, signature, username, logo, watermark, artist name, old, bad hands, worst detail, censor, simple background",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204465+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a170b10bfb762f1ca493bd8e450e6f1e402dc6e79c5ea089aaffa5754ed646f9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153112484 fashion ai-image-prompts black fingerless gloves, male focus, strong male, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt, ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters, . the background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112484",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a331eabe-59d1-4d3a-a60c-82f7cfee732d/original=true/a331eabe-59d1-4d3a-a60c-82f7cfee732d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112368",
+      "title": "Civitai prompt 153112368",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "BurstDaal, sh1nstyl3, \n\nabsolute masterpiece, breathtaking traditional hand-painted aerial expressionist landscape, an adult professional wingsuit flyer soaring at extreme speed above an enormous mountainous valley, captured in a dramatic elevated three-quarter rear perspective, camera following diagonally from behind and slightly above the flying athlete.\n\nThe flyer is wearing a sophisticated aerodynamic wingsuit, a streamlined full-body flight suit with clearly visible fabric membranes connecting both arms to the torso and connecting both legs together, creating distinctive aerodynamic wing surfaces. Both arms are extended outward and slightly forward, elbows naturally bent, wrists aligned with the shoulders, the wingsuit membranes fully inflated by the rushing air. Both legs are extended backward with a controlled slight separation, the fabric membrane between the legs stretched taut, forming a clearly recognizable wingsuit silhouette. The athlete's body is nearly horizontal, chest facing downward toward the valley, head lifted slightly to observe the flight path, feet pointed backward, powerful aerodynamic diving posture.\n\nThe flyer wears a streamlined aerodynamic helmet, dark protective goggles, gloves and a fitted technical wingsuit in deep charcoal black with vivid electric blue and crimson red graphic patterns. Realistic fabric tension, aerodynamic folds and wind pressure are clearly visible across the wingsuit.\n\nFar below, gigantic rugged mountain ranges plunge into an immense atmospheric valley, dramatic vertical cliffs, deep forest-covered slopes, distant peaks fading into layered clouds and mist, winding rivers visible far beneath the flyer. Enormous cloud formations surround the mountain peaks, sunlight breaks through dark storm clouds, brilliant rays illuminate the distant landscape.\n\nBehind the wingsuit flyer, enormous flowing trails of colorful abstract pigments sweep across the sky, electric cyan, ultramarine, vivid magenta, fiery orange, deep violet and luminous metallic gold. The pigment trails curve dynamically along the flight path, forming gigantic expressive brush strokes, liquid paint ribbons, fragmented color streams and suspended droplets, extending toward the distant horizon like an enormous painted comet. The colorful trails emphasize incredible speed and the sensation of slicing through the sky.\n\nUltra-wide aerial perspective, 20mm lens, dramatic diagonal composition, the wingsuit flyer positioned slightly left of center, full body and complete wing silhouette clearly visible, immense negative space, spectacular atmospheric depth, powerful sense of altitude, speed and freedom.\n\nMasterpiece traditional oil painting, romantic landscape painting fused with abstract expressionism, thick impasto brushwork, expressive palette knife textures, delicate hand-drawn ink linework, layered translucent oil pigments, dramatic chiaroscuro, tactile linen canvas surface, extraordinary hand-painted craftsmanship, breathtaking fine-art composition, 16:9 landscape format.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112368",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bd23ccd0-7bb4-4e32-9496-d7fe0c401b0b/original=true/bd23ccd0-7bb4-4e32-9496-d7fe0c401b0b.jpeg",
+      "model": "小\\多人\\krea2TurboInt8.l6J9",
+      "model_version_ids": [],
+      "width": 2496,
+      "height": 1392,
+      "seed": 769881523651667,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204495+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "89c051ed1922972e8ea7670a35a8706cbe80bcbf7d16fe70708873df0068a185",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153112368 photography ai-image-prompts burstdaal, sh1nstyl3, absolute masterpiece, breathtaking traditional hand-painted aerial expressionist landscape, an adult professional wingsuit flyer soaring at extreme speed above an enormous mountainous valley, captured in a dramatic elevated three-quarter rear perspective, camera following diagonally from behind and slightly above the flying athlete. the flyer is wearing a sophisticated aerodynamic wingsuit, a streamlined full-body flight suit with clearly visible fabric membranes connecting both arms to the torso and connecting both legs together, creating distinctive aerodynamic wing surfaces. both arms are extended outward and slightly forward, elbows naturally bent, wrists aligned with the shoulders, the wingsuit membranes fully inflated by the rushing air. both legs are extended backward with a controlled slight separation, the fabric membrane between the legs stretched taut, forming a clearly recognizable wingsuit silhouette. the athlete's body is nearly horizontal, chest facing downward toward the valley, head lifted slightly to observe the flight path, feet pointed backward, powerful aerodynamic diving posture. the flyer wears a streamlined aerodynamic helmet, dark protective goggles, gloves and a fitted technical wingsuit in deep charcoal black with vivid electric blue and crimson red graphic patterns. realistic fabric tension, aerodynamic folds and wind pressure are clearly visible across the wingsuit. far below, gigantic rugged mountain ranges plunge into an immense atmospheric valley, dramatic vertical cliffs, deep forest-covered slopes, distant peaks fading into layered clouds and mist, winding rivers visible far beneath the flyer. enormous cloud formations surround the mountain peaks, sunlight breaks through dark storm clouds, brilliant rays illuminate the distant landscape. behind the wingsuit flyer, enormous flowing trails of colorful abstract pigments sweep across the sky, electric cyan, ultramarine, vivid magenta, fiery orange, deep violet and luminous metallic gold. the pigment trails curve dynamically along the flight path, forming gigantic expressive brush strokes, liquid paint ribbons, fragmented color streams and suspended droplets, extending toward the distant horizon like an enormous painted comet. the colorful trails emphasize incredible speed and the sensation of slicing through the sky. ultra-wide aerial perspective, 20mm lens, dramatic diagonal composition, the wingsuit flyer positioned slightly left of center, full body and complete wing silhouette clearly visible, immense negative space, spectacular atmospheric depth, powerful sense of altitude, speed and freedom. masterpiece traditional oil painting, romantic landscape painting fused with abstract expressionism, thick impasto brushwork, expressive palette knife textures, delicate hand-drawn ink linework, layered translucent oil pigments, dramatic chiaroscuro, tactile linen canvas surface, extraordinary hand-painted craftsmanship, breathtaking fine-art composition, 16:9 landscape format. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112368",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bd23ccd0-7bb4-4e32-9496-d7fe0c401b0b/original=true/bd23ccd0-7bb4-4e32-9496-d7fe0c401b0b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112369",
+      "title": "Civitai prompt 153112369",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A painterly close-up in a soft watercolor and gouache style with visible brush strokes, showing a scene of a sleek black cat playing with a woman's hair. Emily, an adult woman of 30 with fair skin, light freckles, blue eyes, natural rounded human ears, normal-size eyes, a grown-up face, dark defined brows, a straight nose, full red lips gently smiling, and a regular plain black choker, fills the upper part of the vertical frame as she leans forward and looks down at the cat with a calm, tender expression, her eyes lowered. Her long platinum blonde hair with bangs, painted in loose streaky strands of pale platinum and soft cream, hangs down from her face in dangling locks within the cat's reach, some wisps falling across her cheek and forehead. She wears a dark black off-shoulder top whose shoulder and sleeve are visible at the left edge, with a glimpse of deep crimson lace fabric beneath at her chest. Salem, a sleek jet-black cat, lies on his back at the bottom of the frame, his dark belly turned upward, glossy black fur with subtle warm highlight strokes. His head is at the lower right, tilted back to look up with wide bright green-gold eyes focused intently on the hanging platinum blonde hair, long whiskers fanning out and his black nose touching a strand. His front black paws are raised and extended, the left paw swatting playfully at the strands of hair. The scene is viewed from the side against a plain warm cream-beige wall and floor with soft shadows. Soft diffuse indoor light falls from above, warming her skin tones and rim-lighting her platinum hair and Salem's black fur. Rendering uses smooth blended watercolor washes on the skin and long flowing gouache brush strokes in the hair and fur, with a matte textured paper look. Close-up vertical composition with her face at top and Salem at the bottom, playful, gentle and endearing.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112369",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/06e60449-c3cf-4839-af71-a5d34360444c/original=true/06e60449-c3cf-4839-af71-a5d34360444c.jpeg",
+      "model_version_ids": [
+        3072332,
+        3128819,
+        3178542
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1130710943,
+      "negative_prompt": "elf ears, pointed ears,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204519+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "eb47acd9a2b3dfce5559ece9fc1952e395cd96d9f76821c4684549676a1674c1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153112369 image ai-image-prompts a painterly close-up in a soft watercolor and gouache style with visible brush strokes, showing a scene of a sleek black cat playing with a woman's hair. emily, an adult woman of 30 with fair skin, light freckles, blue eyes, natural rounded human ears, normal-size eyes, a grown-up face, dark defined brows, a straight nose, full red lips gently smiling, and a regular plain black choker, fills the upper part of the vertical frame as she leans forward and looks down at the cat with a calm, tender expression, her eyes lowered. her long platinum blonde hair with bangs, painted in loose streaky strands of pale platinum and soft cream, hangs down from her face in dangling locks within the cat's reach, some wisps falling across her cheek and forehead. she wears a dark black off-shoulder top whose shoulder and sleeve are visible at the left edge, with a glimpse of deep crimson lace fabric beneath at her chest. salem, a sleek jet-black cat, lies on his back at the bottom of the frame, his dark belly turned upward, glossy black fur with subtle warm highlight strokes. his head is at the lower right, tilted back to look up with wide bright green-gold eyes focused intently on the hanging platinum blonde hair, long whiskers fanning out and his black nose touching a strand. his front black paws are raised and extended, the left paw swatting playfully at the strands of hair. the scene is viewed from the side against a plain warm cream-beige wall and floor with soft shadows. soft diffuse indoor light falls from above, warming her skin tones and rim-lighting her platinum hair and salem's black fur. rendering uses smooth blended watercolor washes on the skin and long flowing gouache brush strokes in the hair and fur, with a matte textured paper look. close-up vertical composition with her face at top and salem at the bottom, playful, gentle and endearing. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112369",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/06e60449-c3cf-4839-af71-a5d34360444c/original=true/06e60449-c3cf-4839-af71-a5d34360444c.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153111575",
+      "title": "Civitai prompt 153111575",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "wjg_wc watercolor style，Chien Chung-Wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. Bradhamel art style. A solitary figure in a long coat and hat stands in profile, holding a suitcase, reflected on a glossy floor, against a layered urban backdrop of skyscrapers and an airplane flying overhead; the composition is split vertically into cool-toned cityscape and warm-toned sunset reflections with geometric overlays, rendered as a mixed-media collage with textured brushstrokes and translucent layers, evoking a cinematic mood with soft ambient lighting and muted color gradients.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153111575",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/45a2c5fb-4fa5-48fd-a339-5bbaf389d0ab/original=true/45a2c5fb-4fa5-48fd-a339-5bbaf389d0ab.jpeg",
+      "model": "Kreation_v5b_fp8",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1504,
+      "seed": 167582280895418,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204537+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9d9ac0669f240a932b56d996a357f81ddcdd463d77f28bb08b22a1f807d634ce",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153111575 image ai-image-prompts wjg_wc watercolor style，chien chung-wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. bradhamel art style. a solitary figure in a long coat and hat stands in profile, holding a suitcase, reflected on a glossy floor, against a layered urban backdrop of skyscrapers and an airplane flying overhead; the composition is split vertically into cool-toned cityscape and warm-toned sunset reflections with geometric overlays, rendered as a mixed-media collage with textured brushstrokes and translucent layers, evoking a cinematic mood with soft ambient lighting and muted color gradients. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153111575",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/45a2c5fb-4fa5-48fd-a339-5bbaf389d0ab/original=true/45a2c5fb-4fa5-48fd-a339-5bbaf389d0ab.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153111526",
+      "title": "Civitai prompt 153111526",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "wjg_wc watercolor style，Chien Chung-Wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. A moody, atmospheric city street at dusk or dawn, wet with rain, reflecting the glow of car taillights and distant streetlights in a misty haze; a lone figure walks alone across a crosswalk, silhouetted against the traffic and blurred skyline; cars move slowly in both directions, their red and white lights creating streaks on the glossy pavement; overhead wires and bare tree branches frame the scene; soft, diffused lighting with cool blues and warm oranges blending in the sky; cinematic composition, low angle, wide shot capturing depth and isolation.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153111526",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13a1dc29-6edf-4c47-a7ba-76b8cddfa7e3/original=true/13a1dc29-6edf-4c47-a7ba-76b8cddfa7e3.jpeg",
+      "model": "Kreation_v5b_fp8",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1504,
+      "seed": 703711717655491,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204555+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "cb41f762a09a31f83e0c018413539e04f731f90640f8d3e3293af1bbdf03b09a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153111526 image ai-image-prompts wjg_wc watercolor style，chien chung-wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. a moody, atmospheric city street at dusk or dawn, wet with rain, reflecting the glow of car taillights and distant streetlights in a misty haze; a lone figure walks alone across a crosswalk, silhouetted against the traffic and blurred skyline; cars move slowly in both directions, their red and white lights creating streaks on the glossy pavement; overhead wires and bare tree branches frame the scene; soft, diffused lighting with cool blues and warm oranges blending in the sky; cinematic composition, low angle, wide shot capturing depth and isolation. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153111526",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13a1dc29-6edf-4c47-a7ba-76b8cddfa7e3/original=true/13a1dc29-6edf-4c47-a7ba-76b8cddfa7e3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153111048",
+      "title": "Civitai prompt 153111048",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "wjg_wc watercolor style，Chien Chung-Wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. dark romanticism and gothic fantasy of a young woman with an ethereal, melancholic expression, downcast eyes, deep red lips, and soft vintage waves suggesting 1920s to 1930s fashion, wearing a rich black velvet jacket over a lace-trimmed blouse, paired with delicate white lace gloves, sitting at a wooden desk in a dimly lit scholarly chamber filled with towering bookshelves, deeply engrossed in reading a large open tome, her hand resting gently on the page as if deciphering ancient knowledge or casting a spell, with a prominently lit candle on the left casting warm flickering light that enhances the moody intimate atmosphere, while other faintly glowing candles sit in the background, the scene dominated by deep blacks, browns, and muted golds punctuated by creamy whites of the lace and papers, dramatic chiaroscuro lighting emphasizing shadows and highlights to create depth and drama, realistic detail with painterly textures especially in the fabric, skin, and candlelight, the subject positioned centrally with the desk occupying the foreground, the background filled with rows of books reaching the ceiling, the camera angle is level capturing a medium shot that frames her from the waist up, the composition feels like a cover of a dark fantasy novel or a scene from a gothic film, capturing a moment of quiet intensity where knowledge, magic, and emotion converge in silence, the air feels heavy with the scent of old paper and wax, her posture is still and focused, the velvet of her jacket absorbs the light while the lace gloves catch the candle glow, the shadows behind the bookshelves are deep and impenetrable, the overall mood evokes themes of mystery, femininity, power, and quiet intensity, the texture of the wooden desk is worn and smooth, scattered papers lie near the edge of the frame, the candle flame dances slightly, the eyes are shadowed but convey a sense of sorrow or reverence, the hair cascades over her shoulders in soft waves, the lighting creates a halo effect around her head against the darker background, the scene is timeless and atmospheric, blending historical elegance with supernatural undertones, the focus remains sharp on her face and the open book, the background bookshelves are slightly softer in focus to emphasize the subject, the color palette is rich and somber with the red of her lips providing a striking contrast to the black and gold tones, the image conveys a sense of isolation and deep introspection, the candlelight reflects subtly in her eyes, the lace on her blouse is intricate and detailed, the velvet jacket has a soft sheen, the papers on the desk are crumpled and aged, the overall effect is one of mysterious beauty and intellectual depth, the scene feels suspended in time, the atmosphere is thick with anticipation, the lighting highlights the texture of the book pages, the shadows stretch across the floor, the composition balances the darkness of the room with the light of the candle, the subject appears both vulnerable and powerful, the style merges realistic rendering with artistic expression, the details of the room suggest a life dedicated to study and secrets, the candle smoke rises gently into the air, the image captures a fleeting moment of concentration, the colors are muted yet vibrant where the light hits, the overall impression is one of gothic elegance and arcane wisdom.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153111048",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6b2018d8-e040-41b6-9853-138ff3fcb690/original=true/6b2018d8-e040-41b6-9853-138ff3fcb690.jpeg",
+      "model": "Kreation_v5b_fp8",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1504,
+      "seed": 973436892571005,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204614+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "aed60eea86911a1f911f552bfbf24133df82b2be9774fb415f267f7c530d2b73",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153111048 fashion ai-image-prompts wjg_wc watercolor style，chien chung-wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. dark romanticism and gothic fantasy of a young woman with an ethereal, melancholic expression, downcast eyes, deep red lips, and soft vintage waves suggesting 1920s to 1930s fashion, wearing a rich black velvet jacket over a lace-trimmed blouse, paired with delicate white lace gloves, sitting at a wooden desk in a dimly lit scholarly chamber filled with towering bookshelves, deeply engrossed in reading a large open tome, her hand resting gently on the page as if deciphering ancient knowledge or casting a spell, with a prominently lit candle on the left casting warm flickering light that enhances the moody intimate atmosphere, while other faintly glowing candles sit in the background, the scene dominated by deep blacks, browns, and muted golds punctuated by creamy whites of the lace and papers, dramatic chiaroscuro lighting emphasizing shadows and highlights to create depth and drama, realistic detail with painterly textures especially in the fabric, skin, and candlelight, the subject positioned centrally with the desk occupying the foreground, the background filled with rows of books reaching the ceiling, the camera angle is level capturing a medium shot that frames her from the waist up, the composition feels like a cover of a dark fantasy novel or a scene from a gothic film, capturing a moment of quiet intensity where knowledge, magic, and emotion converge in silence, the air feels heavy with the scent of old paper and wax, her posture is still and focused, the velvet of her jacket absorbs the light while the lace gloves catch the candle glow, the shadows behind the bookshelves are deep and impenetrable, the overall mood evokes themes of mystery, femininity, power, and quiet intensity, the texture of the wooden desk is worn and smooth, scattered papers lie near the edge of the frame, the candle flame dances slightly, the eyes are shadowed but convey a sense of sorrow or reverence, the hair cascades over her shoulders in soft waves, the lighting creates a halo effect around her head against the darker background, the scene is timeless and atmospheric, blending historical elegance with supernatural undertones, the focus remains sharp on her face and the open book, the background bookshelves are slightly softer in focus to emphasize the subject, the color palette is rich and somber with the red of her lips providing a striking contrast to the black and gold tones, the image conveys a sense of isolation and deep introspection, the candlelight reflects subtly in her eyes, the lace on her blouse is intricate and detailed, the velvet jacket has a soft sheen, the papers on the desk are crumpled and aged, the overall effect is one of mysterious beauty and intellectual depth, the scene feels suspended in time, the atmosphere is thick with anticipation, the lighting highlights the texture of the book pages, the shadows stretch across the floor, the composition balances the darkness of the room with the light of the candle, the subject appears both vulnerable and powerful, the style merges realistic rendering with artistic expression, the details of the room suggest a life dedicated to study and secrets, the candle smoke rises gently into the air, the image captures a fleeting moment of concentration, the colors are muted yet vibrant where the light hits, the overall impression is one of gothic elegance and arcane wisdom. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153111048",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6b2018d8-e040-41b6-9853-138ff3fcb690/original=true/6b2018d8-e040-41b6-9853-138ff3fcb690.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153110042",
+      "title": "Civitai prompt 153110042",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "wjg_wc watercolor style，Chien Chung-Wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. A dramatic maritime scene rendered in oil paint, depicting a small wooden rowboat with six sailors struggling against towering, churning turquoise and green waves under a heavy, mist-laden sky; the boat is positioned in the foreground, its occupants gripping oars with determined postures, while a massive, fog-shrouded three-masted sailing ship looms in the background, its sails barely visible through the haze, with another smaller vessel further out; the composition emphasizes scale and peril, with dynamic waveforms and diffused light filtering through the clouds, creating an atmosphere of urgency and awe; the color palette is dominated by cool blues, greys, and deep greens, punctuated by the warm tones of the wooden boat and the figures’ dark clothing, evoking a sense of human resilience against nature’s raw power.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153110042",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/41b28844-bfd6-41bc-b19f-61091ca10292/original=true/41b28844-bfd6-41bc-b19f-61091ca10292.jpeg",
+      "model": "Kreation_v5b_fp8",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1504,
+      "seed": 845602158238303,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204635+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6af8a9dc1ca5f2ac9ae335333d52101ece32d7e6ba97488af348b6f4e2e47f80",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153110042 photography ai-image-prompts wjg_wc watercolor style，chien chung-wei's watercolor techniques fully demonstrate the characteristics of watercolor. demonstrates the transparency of watercolor. a dramatic maritime scene rendered in oil paint, depicting a small wooden rowboat with six sailors struggling against towering, churning turquoise and green waves under a heavy, mist-laden sky; the boat is positioned in the foreground, its occupants gripping oars with determined postures, while a massive, fog-shrouded three-masted sailing ship looms in the background, its sails barely visible through the haze, with another smaller vessel further out; the composition emphasizes scale and peril, with dynamic waveforms and diffused light filtering through the clouds, creating an atmosphere of urgency and awe; the color palette is dominated by cool blues, greys, and deep greens, punctuated by the warm tones of the wooden boat and the figures’ dark clothing, evoking a sense of human resilience against nature’s raw power. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153110042",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/41b28844-bfd6-41bc-b19f-61091ca10292/original=true/41b28844-bfd6-41bc-b19f-61091ca10292.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112339",
+      "title": "Civitai prompt 153112339",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "black fingerless gloves, female focus, strong female, femmme fatale, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt,  ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters,\n. The background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112339",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/052e8dad-52ac-4f32-acc1-9f89770af911/original=true/052e8dad-52ac-4f32-acc1-9f89770af911.jpeg",
+      "model_version_ids": [
+        3317204
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 3124315897,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204646+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "af1775115ee7b3a5d48232211ac712cf31daedf2edaad54ad1fc9739f60d6cf9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153112339 fashion ai-image-prompts black fingerless gloves, female focus, strong female, femmme fatale, textured fashionable messy black hair, looking behind viewer, teeth, portrait, close-up, head tilt, ear ring, ear stud, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, showing off, cocky, confident, neck chain, soft seductive expression, neon paint splatters, . the background is abstract with absurd complex colorgradients. holographic, metallic, stylized, abstract, surreal, dark, chiaroscuro, fantasy, epic, bloom, subsurface scattering, backlighting, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, lridescent graphics, chromatic abberation, dynamic angle, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112339",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/052e8dad-52ac-4f32-acc1-9f89770af911/original=true/052e8dad-52ac-4f32-acc1-9f89770af911.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112207",
+      "title": "Civitai prompt 153112207",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "very aesthetic, masterpiece, @NJSW33T, goldfilm_style, high detail texture, a digital watercolor illustration, The image is a circular, stylized depiction of a serene scene, rendered in a rich palette dominated by gold, deep blues, and black. The overall aesthetic is reminiscent of traditional Japanese art, with intricate linework and a layered, almost papery texture., \nThe image depicts a mystical and ethereal scene, dominated by a circular frame that looks like an ornate window or portal. Through this portal, a starry night sky is visible, illuminated by numerous small, glowing yellow stars. Streaks of light, possibly beams of moonlight or starlight, cascade downwards from above., \nIn the foreground, a woman with long, flowing, wavy hair is leaning out from a rounded, stone-like structure that appears to be a balcony or a ledge. Her head is tilted back, gazing upwards with a serene expression. Her hair, a blend of dark and light strands, flows dramatically around her, catching the light. She is wearing a light-colored, possibly white or pale gold, flowing garment that drapes elegantly., \nThe framing of the portal is intricately decorated with organic, vine-like patterns and floral motifs, rendered in shades of brown, gold, and green. The vines wrap around the circular opening, and some have stylized yellow flowers and stars attached to them. The material of the frame appears to be stone or a similar weathered material, with detailed carvings and textures. The balcony or ledge in the foreground also features ornate decorative elements, suggesting an ancient or fantasy architectural style., \nThe color palette is rich and jewel-toned, with deep blues and greens forming the backdrop of the night sky, contrasted with the warm golds and yellows of the stars, the woman's hair, and the decorative elements. The lighting is soft and radiant, creating a dreamlike and enchanting atmosphere., \nThe composition places the woman as the central focal point, drawing the viewer's eye upwards towards the celestial scene. The circular portal acts as a framing device, intensifying the focus on the sky and the woman's contemplation of it. The ornate details of the frame and balcony create a sense of depth and elaborate artistry. The overall impression is one of wonder, magic, and a deep connection with the cosmos., \nThe intricate linework and shimmering effects throughout the image add a luxurious and delicate texture., \n<lora:anima-base-1-masterpiece-v51:1.0><lora:goldenHourKrea2_v1:1.0><lora:Niji_Sweet_Spot_Krea2_v2A:1.0>",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112207",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d39fa977-d948-4a04-bc1f-825a59ba0da0/original=true/d39fa977-d948-4a04-bc1f-825a59ba0da0.jpeg",
+      "model": "krea2Turbo_v10",
+      "model_version_ids": [
+        2961717,
+        3072332,
+        3210573
+      ],
+      "width": 1496,
+      "height": 1096,
+      "seed": 1869129378,
+      "negative_prompt": "worst quality, low quality, bad anatomy, bad hands, extra fingers, extra limbs, deformed gun, blurry, watermark, text, signature, modern clothing",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204674+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "abdc6a5e560237230e6a173fd99329edf6922cef69614c211d024e9ea57d9b56",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153112207 image ai-image-prompts very aesthetic, masterpiece, @njsw33t, goldfilm_style, high detail texture, a digital watercolor illustration, the image is a circular, stylized depiction of a serene scene, rendered in a rich palette dominated by gold, deep blues, and black. the overall aesthetic is reminiscent of traditional japanese art, with intricate linework and a layered, almost papery texture., the image depicts a mystical and ethereal scene, dominated by a circular frame that looks like an ornate window or portal. through this portal, a starry night sky is visible, illuminated by numerous small, glowing yellow stars. streaks of light, possibly beams of moonlight or starlight, cascade downwards from above., in the foreground, a woman with long, flowing, wavy hair is leaning out from a rounded, stone-like structure that appears to be a balcony or a ledge. her head is tilted back, gazing upwards with a serene expression. her hair, a blend of dark and light strands, flows dramatically around her, catching the light. she is wearing a light-colored, possibly white or pale gold, flowing garment that drapes elegantly., the framing of the portal is intricately decorated with organic, vine-like patterns and floral motifs, rendered in shades of brown, gold, and green. the vines wrap around the circular opening, and some have stylized yellow flowers and stars attached to them. the material of the frame appears to be stone or a similar weathered material, with detailed carvings and textures. the balcony or ledge in the foreground also features ornate decorative elements, suggesting an ancient or fantasy architectural style., the color palette is rich and jewel-toned, with deep blues and greens forming the backdrop of the night sky, contrasted with the warm golds and yellows of the stars, the woman's hair, and the decorative elements. the lighting is soft and radiant, creating a dreamlike and enchanting atmosphere., the composition places the woman as the central focal point, drawing the viewer's eye upwards towards the celestial scene. the circular portal acts as a framing device, intensifying the focus on the sky and the woman's contemplation of it. the ornate details of the frame and balcony create a sense of depth and elaborate artistry. the overall impression is one of wonder, magic, and a deep connection with the cosmos., the intricate linework and shimmering effects throughout the image add a luxurious and delicate texture., <lora:anima-base-1-masterpiece-v51:1.0><lora:goldenhourkrea2_v1:1.0><lora:niji_sweet_spot_krea2_v2a:1.0> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112207",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d39fa977-d948-4a04-bc1f-825a59ba0da0/original=true/d39fa977-d948-4a04-bc1f-825a59ba0da0.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112337",
+      "title": "Civitai prompt 153112337",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "lazypos,1girl,HSNJ, long hair, purple hair, drill hair, purple eyes, large breasts, black hairband, long sleeves,sleeves pushed up, hoodie, hood down,sweatpants,loose pants,Crocs,midriff peek,BREAK looking at viewer,expressionless,squatting,shushing,c_f00,night,night sky,sky,bridge,ocean,chair,table,bench,english text,building,cafe,ceiling light,city lights,crosswalk,dark,lamp,lamppost,cityscape,plant,clock,poster \\(object\\),railing,convenience store,restaurant,shop,road,skyscraper,stairs,street,window,tree,bush,wooden floor,potted plant,BREAK nsfw,dynamic pose, foreshortening, extreme perspective,perfect hands,moody atmosphere,cinematic composition,cinematic lighting,cinematic shadow,natural lighting, dramatic lighting,very aesthetic, HDR, 8K, high detail, smooth shading, glossy surfaces, subtle, high contrast, dak depth,masterpiece, best quality, amazing quality, good quality, newest, highres, absurdres,",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112337",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e7a7d376-d0e4-40c2-acc7-42e68517fa2b/original=true/e7a7d376-d0e4-40c2-acc7-42e68517fa2b.jpeg",
+      "model_version_ids": [
+        1056404,
+        1607510,
+        1727949,
+        1833157,
+        2472219,
+        2872964,
+        2883731
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1755149990,
+      "negative_prompt": "lowres, worst quality, bad quality, bad, jpeg artifacts, watermark, unfinished, old, oldest, extra digits, scan, [abstract], sketch, bad anatomy, artistic error, monochrome, duplicate, mutation, deformed, disfigured, extra arms, extra legs, long neck, long body, extra, fewer, ai-generated, ai-assisted,bad hands,fewer digits,(fewer fingers,extra fingers:1.13),mosaic censorship,(collar,sailor uniform,bowtie:1.2)",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204685+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9f9312dbb94354fde6c1ac7a79beef63d5af6e5ec9a082a0b8d24b1b24540b60",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153112337 architecture ai-image-prompts lazypos,1girl,hsnj, long hair, purple hair, drill hair, purple eyes, large breasts, black hairband, long sleeves,sleeves pushed up, hoodie, hood down,sweatpants,loose pants,crocs,midriff peek,break looking at viewer,expressionless,squatting,shushing,c_f00,night,night sky,sky,bridge,ocean,chair,table,bench,english text,building,cafe,ceiling light,city lights,crosswalk,dark,lamp,lamppost,cityscape,plant,clock,poster \\(object\\),railing,convenience store,restaurant,shop,road,skyscraper,stairs,street,window,tree,bush,wooden floor,potted plant,break nsfw,dynamic pose, foreshortening, extreme perspective,perfect hands,moody atmosphere,cinematic composition,cinematic lighting,cinematic shadow,natural lighting, dramatic lighting,very aesthetic, hdr, 8k, high detail, smooth shading, glossy surfaces, subtle, high contrast, dak depth,masterpiece, best quality, amazing quality, good quality, newest, highres, absurdres, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112337",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e7a7d376-d0e4-40c2-acc7-42e68517fa2b/original=true/e7a7d376-d0e4-40c2-acc7-42e68517fa2b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153112308",
+      "title": "Civitai prompt 153112308",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "black fingerless gloves, female focus, strong female, femmme fatale, textured fashionable messy black hair, looking behind viewer, teeth, holographic, metallic, stylized, abstract, surreal, shiny skin, dark, chiaroscuro, fantasy, epic, (bloom, subsurface scattering, backlighting), portrait, close-up, head tilt,  ear ring, ear stud, very awa, masterpiece, best quality, absurdres, perfect quality,  intricate details,  dripping iridescence, digital glitch, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, iridescent graphics, showing off, cocky, confident, neck chain, chromatic abberation,  hyper realism,  tattoos, dutch angle, soft seductive expression, veiny skin, neon paint splatters,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153112308",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c4789d6a-c7fb-4200-803f-20f51656d0b9/original=true/c4789d6a-c7fb-4200-803f-20f51656d0b9.jpeg",
+      "model_version_ids": [
+        3128819,
+        3151280,
+        3496845
+      ],
+      "width": 1184,
+      "height": 896,
+      "seed": 1740411531,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T10:23:45.204696+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "32aab2269d56bb096df795d39353a45fc8a4303e7490e2d5d8c2c03abfd7695f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153112308 fashion ai-image-prompts black fingerless gloves, female focus, strong female, femmme fatale, textured fashionable messy black hair, looking behind viewer, teeth, holographic, metallic, stylized, abstract, surreal, shiny skin, dark, chiaroscuro, fantasy, epic, (bloom, subsurface scattering, backlighting), portrait, close-up, head tilt, ear ring, ear stud, very awa, masterpiece, best quality, absurdres, perfect quality, intricate details, dripping iridescence, digital glitch, nose ring, lip ring, spiky jewelry, large pupil, dilated pupils, thin iris, iridescent graphics, showing off, cocky, confident, neck chain, chromatic abberation, hyper realism, tattoos, dutch angle, soft seductive expression, veiny skin, neon paint splatters, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153112308",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c4789d6a-c7fb-4200-803f-20f51656d0b9/original=true/c4789d6a-c7fb-4200-803f-20f51656d0b9.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-22T20:52:42.427253+00:00",
-  "prompt_count": 4691,
+  "generated_at": "2026-12-23T10:23:49.357974+00:00",
+  "prompt_count": 4707,
   "translation": {
     "language": "ar",
-    "translated_count": 29,
-    "skipped_count": 4654,
-    "failed_count": 8,
-    "updated_at": "2026-12-22T20:52:41Z"
+    "translated_count": 0,
+    "skipped_count": 4683,
+    "failed_count": 24,
+    "updated_at": "2026-12-23T10:23:48Z"
   }
 }

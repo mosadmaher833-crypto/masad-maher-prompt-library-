@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-22T20:52:13.260287+00:00",
+  "generated_at": "2026-12-23T10:23:23.956489+00:00",
   "status": "review_required",
   "candidates": [
     {
@@ -2014,15 +2014,32 @@
       "source_url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md",
       "license": "AGPL-3.0",
       "status": "pending_review"
+    },
+    {
+      "id": "gh-e522b7245f01",
+      "title": "README.md",
+      "category": "prompt-engineering",
+      "tags": [
+        "github",
+        "review"
+      ],
+      "prompt": "Design an SVG Ferris wheel mechanical animation that includes a main wheel, central bearings, support frame, drive gear set, and 8–12 cabins with a reverse self-leveling mechanism to keep them horizontal. All linkages and gear transmissions must be precise, showing the complete mechanical drive chain and the reverse rotation logic that keeps cabins level. Output in HTML format.",
+      "quality_score": 8,
+      "source": "GitHub",
+      "source_id": "github",
+      "source_repository": "YouMind-OpenLab/awesome-gemini-3-prompts",
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts/blob/d73b611a7cc65c5c59532e95c28937d6d2f4b928/README.md",
+      "license": null,
+      "status": "pending_review"
     }
   ],
   "error": "HTTP Error 429: Too Many Requests",
   "added_this_run": 0,
   "last_strategy": "declared_repositories_with_fixed_source_files",
   "last_themes": [
-    "\"data analysis prompt\"",
-    "LLM prompts",
-    "generative AI prompts"
+    "\"coding prompt\"",
+    "Midjourney prompts",
+    "Flux prompts"
   ],
   "last_sources": []
 }
