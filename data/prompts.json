@@ -5713,7 +5713,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests"
+      "translation_error": "HTTP Error 400: Bad Request"
     },
     {
       "id": "gh-32c856af4821",
@@ -5783,7 +5783,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests"
+      "translation_error": "HTTP Error 400: Bad Request"
     },
     {
       "id": "gh-3e1458fb343e",
@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests",
+      "translation_error": "HTTP Error 400: Bad Request",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests",
+      "translation_error": "HTTP Error 400: Bad Request",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests",
+      "translation_error": "HTTP Error 400: Bad Request",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -215829,7 +215829,7 @@
       "imported_at": "2026-12-23T10:23:45.204029+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "e522b7245f01136d52f2f78877533062f372532fe33aa285d832b1a236befd36",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
@@ -215842,7 +215842,9 @@
           "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts/blob/d73b611a7cc65c5c59532e95c28937d6d2f4b928/README.md",
           "source_repository": "YouMind-OpenLab/awesome-gemini-3-prompts"
         }
-      ]
+      ],
+      "prompt_ar": "صمم رسمًا متحركًا ميكانيكيًا لعجلة SVG Ferris يتضمن عجلة رئيسية ومحامل مركزية وإطار دعم ومجموعة تروس القيادة و8-12 كابينة مع آلية تسوية ذاتية عكسية لإبقائها أفقية. يجب أن تكون جميع الوصلات وناقلات الحركة دقيقة، بحيث تظهر سلسلة القيادة الميكانيكية الكاملة ومنطق الدوران العكسي الذي يحافظ على استواء الكبائن. الإخراج بتنسيق HTML.",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112273",
@@ -215871,7 +215873,7 @@
       "imported_at": "2026-12-23T10:23:45.204387+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "561a97725a19c3b1575ea5f7ab03344a66cda94b7b10fa0b319c85a988cb56a9",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -215887,7 +215889,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b04a797e-470b-4102-92b0-a74339513189/original=true/b04a797e-470b-4102-92b0-a74339513189.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "elsfrz_perso، امرأة جميلة تبلغ من العمر 29 عامًا ذات وجه بالغ مصقول، وشعر أشقر بلاتيني في جديلة جانبية فضفاضة، وعينان زرقاوان، ترتدي ثوبًا متلألئًا باللون الأزرق الجليدي مع غطاء متلألئ شفاف، على شرفة قصرها الجليدي ليلاً، تستحضر دوامة من ندفات الثلج المتوهجة من يدها المرفوعة، والشفق الهائل والنجوم فوق الجبال الثلجية، والضوء ينكسر من خلال بلورات الجليد. 2.5STL، رسم توضيحي شبه واقعي لأسلوب الأنمي 2.5D، عرض تصويري شبه حقيقي بين الأنمي والصورة، تظليل تفصيلي ناعم، بشرة مضيئة، إضاءة سينمائية مذهلة، ألوان مشبعة غنية، خلفية تفصيلية مذهلة، تحفة فنية.، ثوب إلسا الجليدي، ثوب إلسا الأبيض، 2.5STL",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112535",
@@ -215918,7 +215922,7 @@
       "imported_at": "2026-12-23T10:23:45.204428+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "feea8fd74438479024d20176a543cbc295f308a55f39d5cd85d75896a7f1e8f9",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "image",
       "modality": "image",
@@ -215932,7 +215936,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a3c63c24-2630-4dca-9f57-31c7d6336dd9/original=true/a3c63c24-2630-4dca-9f57-31c7d6336dd9.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "**النمط العام والمتوسط**\nصورة رقمية عالية الدقة بعمق مجال ضحل. تتميز الصورة بتركيز واضح وحاد على ملامح وجه الهدف مع جمالية طبيعية ذات إضاءة ناعمة. تتم موازنة درجات الألوان مع التركيز بشكل طفيف على درجات ألوان البشرة الدافئة واللمسات الحمراء النابضة بالحياة.\n**التكوين ووجهة النظر**\nلقطة متوسطة قريبة من منظور مباشر على مستوى العين. الإطار عمودي، ويركز على وجه الموضوع والجذع العلوي. يتم وضع الموضوع في المقدمة، بحيث يملأ معظم الإطار، مع وجود رف كتب بمثابة الخلفية المباشرة.\n**المقدمة**\nيشغل المقدمة صدر الشخص وأكتافه، وهو يرتدي ثوبًا أسود على شكل حرف V. يكون التركيز أكثر وضوحًا على الوجه، مع تنعيم طبيعي طفيف باتجاه الجزء السفلي من الإطار.\n**الموضوع/الموضوعات الرئيسية**\n- **المظهر الجسدي:** امرأة شابة ذات بشرة فاتحة اللون وبشرة خزفية ناعمة. لديها عيون زرقاء كبيرة على شكل لوز، وحواجب داكنة محددة جيدًا، وشعر بني طويل مموج مع لمسات بنية ذهبية. شعرها كثيف، مع بعض الخصلات الضالة التي تعبر جبهتها.\n- **الوضعية الدقيقة:** مواجهة الكاميرا مباشرة بتعبير محايد ومتوازن. رأسها مستقيم، وأكتافها مربعة أمام المشاهد.\n- **الملابس والإكسسوارات:** ترتدي بلوزة سوداء ذات رقبة على شكل حرف V. يوجد حول رقبتها قلادة رفيعة من القماش الأسود مع حلية فضية صغيرة على شكل دمعة تتدلى من المنتصف. ترتدي أقراطًا ذهبية صغيرة متدلية.\n- **التعبير والنظرة:** تعبير هادئ وغامض مع شفاه متباعدة قليلاً. نظرتها موجهة مباشرة إلى عدسة الكاميرا.\n- **المكياج:** يتم تطبيق أحمر شفاه جريء وغير لامع بدقة. كحل أسود مجنح على الجفون العلوية وماسكارا على الرموش. خدود محددة بشكل خفيف مع أحمر الخدود الوردي الناعم.\n**المنتصف والخلفية**\nتتكون الخلفية من رف كتب من الخشب الداكن مملوء بالعديد من الكتب ذات الغلاف المقوى والورقي. تم ترتيب الكتب رأسيًا وأفقيًا، وتظهر مجموعة متنوعة من ألوان العمود الفقري بما في ذلك الأخضر والأحمر والأزرق والأصفر والأبيض. عمق المجال ضحل، مما يتسبب في عدم وضوح الكتب الموجودة في الخلفية قليلاً، مما يجذب التركيز إلى الموضوع.\n** الإضاءة واللون والغلاف الجوي **\nالإضاءة ناعمة ومنتشرة، ويبدو أنها تأتي من الأمام/الأعلى، مما يخلق ظلالاً لطيفة تحت الفك والأنف. يهيمن على لوحة الألوان التباين بين اللون الأسود الداكن للملابس، والخشب المحايد للأرفف، والشفاه الحمراء الزاهية. الجو حميم وهادئ وأكاديمي قليلاً.\n**ملاحظات النمط**\n- تباين كبير بين الملابس السوداء والبشرة الفاتحة.\n- التركيز الحاد على القزحية والرموش.\n- ملمس جلدي ناعم وطبيعي بدون أي آثار رقمية مرئية.\n- عمق المجال الضحل السينمائي (بوكيه) الذي يؤثر على كتب الخلفية.\n- اللون الأحمر المشبع على الشفاه كلون أساسي.",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112490",
@@ -215961,7 +215967,7 @@
       "imported_at": "2026-12-23T10:23:45.204443+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "dacdc142b544271b3bee0a91f1ed603ca4c0b4c581881f0ac45d39caf7350e58",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -215975,7 +215981,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/28af68ab-dc81-43f1-b8a8-eab87112263a/original=true/28af68ab-dc81-43f1-b8a8-eab87112263a.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "قفازات سوداء بدون أصابع، التركيز الذكوري، ذكر قوي، شعر أسود فوضوي عصري، النظر خلف العارض، أسنان، صورة شخصية، لقطة مقربة، إمالة الرأس، حلقة الأذن، مسمار الأذن، حلقة الأنف، حلقة الشفاه، مجوهرات شائكة، حدقة كبيرة، حدقة متوسعة، قزحية رفيعة، الرياء، مغرور، واثق، سلسلة عنق، تعبير مغر ناعم، بقع طلاء نيون، ذكر ناضج، فك قوي، ذكر بالغ متطور.\n. \nالخلفية مجردة مع تدرجات لونية معقدة سخيفة. ثلاثية الأبعاد، معدنية، منمقة، مجردة، سريالية، داكنة، مرقطة، خيال، ملحمة، مزدهرة، تشتت تحت السطح، إضاءة خلفية، آوا جدًا، تحفة فنية، أفضل جودة، سخافات، جودة مثالية، تفاصيل معقدة، تقزح قزحي، خلل رقمي، رسومات قزحية الألوان، انحراف لوني، زاوية ديناميكية،",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112489",
@@ -216004,7 +216012,7 @@
       "imported_at": "2026-12-23T10:23:45.204455+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "4ed03988584b25f6ebe737a32ab766b483d65d476e0fb862d69f585cbf2c3198",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216018,7 +216026,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/813615d5-78fa-4fdf-8af1-0e41c0650bdb/original=true/813615d5-78fa-4fdf-8af1-0e41c0650bdb.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "قفازات سوداء بدون أصابع، التركيز الذكوري، ذكر قوي، شعر أسود فوضوي عصري، النظر خلف العارض، أسنان، صورة شخصية، لقطة قريبة، إمالة الرأس، حلقة الأذن، مسمار الأذن، حلقة الأنف، حلقة الشفاه، المجوهرات الشائكة، تلميذ كبير، التلاميذ المتوسعون، قزحية رقيقة، الرياء، مغرور، واثق، سلسلة الرقبة، تعبير مغر ناعم، بقع طلاء النيون،\n. الخلفية مجردة مع تدرجات لونية معقدة سخيفة. ثلاثي الأبعاد، معدني، منمق، مجرد، سريالي، داكن، إضاءة، خيال، ملحمة، إزهار، تشتت تحت السطح، إضاءة خلفية، واو جدًا، تحفة، أفضل جودة، عبث، جودة مثالية، تفاصيل معقدة، تقزح قزحي، خلل رقمي، رسومات قزحية الألوان، انحراف لوني، زاوية ديناميكية، قوقازي",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112484",
@@ -216048,7 +216058,7 @@
       "imported_at": "2026-12-23T10:23:45.204465+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "a170b10bfb762f1ca493bd8e450e6f1e402dc6e79c5ea089aaffa5754ed646f9",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216062,7 +216072,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a331eabe-59d1-4d3a-a60c-82f7cfee732d/original=true/a331eabe-59d1-4d3a-a60c-82f7cfee732d.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "قفازات سوداء بدون أصابع، التركيز الذكوري، ذكر قوي، شعر أسود فوضوي عصري، النظر خلف العارض، أسنان، صورة شخصية، لقطة قريبة، إمالة الرأس، حلقة الأذن، مسمار الأذن، حلقة الأنف، حلقة الشفاه، المجوهرات الشائكة، تلميذ كبير، التلاميذ المتوسعون، قزحية رقيقة، الرياء، مغرور، واثق، سلسلة الرقبة، تعبير مغر ناعم، بقع طلاء النيون،\n. الخلفية مجردة مع تدرجات لونية معقدة سخيفة. ثلاثية الأبعاد، معدنية، منمقة، مجردة، سريالية، داكنة، مرقطة، خيال، ملحمة، مزدهرة، تشتت تحت السطح، إضاءة خلفية، آوا جدًا، تحفة فنية، أفضل جودة، سخافات، جودة مثالية، تفاصيل معقدة، تقزح قزحي، خلل رقمي، رسومات قزحية الألوان، انحراف لوني، زاوية ديناميكية،",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112368",
@@ -216090,7 +216102,7 @@
       "imported_at": "2026-12-23T10:23:45.204495+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "89c051ed1922972e8ea7670a35a8706cbe80bcbf7d16fe70708873df0068a185",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216104,7 +216116,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bd23ccd0-7bb4-4e32-9496-d7fe0c401b0b/original=true/bd23ccd0-7bb4-4e32-9496-d7fe0c401b0b.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "بيرستدال, sh1nstyl3, \n\nتحفة فنية مطلقة، ومناظر طبيعية تعبيرية جوية تقليدية خلابة مرسومة يدويًا، وطائرة محترفة بالغة تحلق ببدلة مجنحة وتحلق بسرعة قصوى فوق واد جبلي هائل، تم التقاطها في منظور خلفي مثير مرتفع لثلاثة أرباع، وتتبع الكاميرا قطريًا من الخلف وأعلى قليلاً من الرياضي الطائر.\n\nيرتدي المسافر بدلة مجنحة هوائية متطورة، وهي بدلة طيران انسيابية تغطي الجسم بالكامل مع أغشية قماشية مرئية بوضوح تربط الذراعين بالجذع وتربط الساقين معًا، مما يخلق أسطح أجنحة هوائية مميزة. يتم تمديد كلا الذراعين إلى الخارج وإلى الأمام قليلاً، والمرفقان منحنيان بشكل طبيعي، والمعصمان متوازيان مع الكتفين، وتنتفخ أغشية البدلة المجنحة بالكامل بالهواء المتدفق. يتم تمديد كلا الساقين إلى الخلف مع فصل طفيف يمكن التحكم فيه، ويمتد غشاء القماش بين الساقين مشدودًا، مما يشكل صورة ظلية لبدلة مجنحة يمكن التعرف عليها بوضوح. يكون جسم الرياضي أفقيًا تقريبًا، ويتجه صدره نحو الأسفل باتجاه الوادي، ويرفع رأسه قليلًا لمراقبة مسار الرحلة، وتكون قدماه متجهتين إلى الخلف، ويتمتع بوضعية غوص هوائية قوية.\n\nيرتدي الطيار خوذة هوائية انسيابية ونظارات واقية داكنة وقفازات وبدلة فنية مُجهزة باللون الأسود الفحمي العميق مع أنماط رسومية زاهية باللون الأزرق الكهربائي والأحمر القرمزي. يمكن رؤية توتر النسيج الواقعي والطيات الديناميكية الهوائية وضغط الرياح بوضوح عبر البدلة المجنحة.\n\nبعيدًا في الأسفل، تغوص سلاسل الجبال الوعرة العملاقة في وادي جوي هائل، ومنحدرات عمودية مثيرة، ومنحدرات عميقة مغطاة بالغابات، وتتلاشى القمم البعيدة في طبقات السحب والضباب، والأنهار المتعرجة مرئية بعيدًا أسفل النشرة الإعلانية. تحيط التكوينات السحابية الهائلة بقمم الجبال، ويخترق ضوء الشمس السحب العاصفة الداكنة، وتضيء الأشعة الرائعة المناظر الطبيعية البعيدة.\n\nخلف نشرة بذلة الأجنحة، تتدفق مسارات هائلة من الأصباغ المجردة الملونة عبر السماء، الأزرق السماوي، والألترامارين، والأرجواني الزاهي، والبرتقالي الناري، والبنفسجي العميق والذهبي المعدني المضيء. تنحني مسارات الصبغة ديناميكيًا على طول مسار الرحلة، لتشكل ضربات فرشاة عملاقة معبرة، وأشرطة طلاء سائلة، وتيارات ألوان مجزأة وقطرات معلقة، تمتد نحو الأفق البعيد مثل مذنب ملون ضخم. تؤكد المسارات الملونة على السرعة المذهلة والإحساس بالتقطيع عبر السماء.\n\nمنظور جوي واسع للغاية، عدسة مقاس 20 مم، تركيبة قطرية درامية، الطائرة المجنحة موضوعة على يسار المركز قليلاً، الجسم الكامل والصورة الظلية الكاملة للجناح مرئية بوضوح، مساحة سلبية هائلة، عمق جوي مذهل، إحساس قوي بالارتفاع والسرعة والحرية.\n\nلوحة زيتية تقليدية تحفة فنية، لوحة مناظر طبيعية رومانسية ممزوجة بالتعبيرية التجريدية، فرشاة سميكة من إمباستو، أنسجة سكين لوحة معبرة، خطوط حبر دقيقة مرسومة يدويًا، أصباغ زيتية شفافة ذات طبقات، تشياروسكورو درامي، سطح قماش من الكتان الملموس، براعة غير عادية مرسومة يدويًا، تركيبة فنية رائعة تخطف الأنفاس، تنسيق مناظر طبيعية 16:9.",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153112369",
@@ -216136,7 +216150,7 @@
       "imported_at": "2026-12-23T10:23:45.204519+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "eb47acd9a2b3dfce5559ece9fc1952e395cd96d9f76821c4684549676a1674c1",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "image",
       "modality": "image",
@@ -216150,7 +216164,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/06e60449-c3cf-4839-af71-a5d34360444c/original=true/06e60449-c3cf-4839-af71-a5d34360444c.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "لقطة مقربة تصويرية بألوان مائية ناعمة ونمط الغواش مع ضربات فرشاة مرئية، تُظهر مشهدًا لقطة سوداء أنيقة تلعب بشعر امرأة. إيميلي، امرأة بالغة تبلغ من العمر 30 عامًا ذات بشرة فاتحة، ونمش فاتح، وعيون زرقاء، وأذنان بشريتان مستديرتان طبيعيتان، وعينان بالحجم الطبيعي، ووجه ناضج، وحواجب داكنة محددة، وأنف مستقيم، وشفاه حمراء كاملة تبتسم بلطف، وقلادة سوداء عادية، تملأ الجزء العلوي من الإطار العمودي وهي تميل إلى الأمام وتنظر إلى الأسفل على القطة بتعبير هادئ ورقيق، وعيناها منخفضتان. شعرها الأشقر البلاتيني الطويل مع غرة، مرسوم في خيوط مخططة فضفاضة من البلاتين الشاحب والكريم الناعم، يتدلى من وجهها في خصلات متدلية في متناول القطة، وتتساقط بعض الخصلات على خدها وجبهتها. ترتدي قميصًا أسود داكنًا بدون أكتاف ويظهر كتفها وأكمامها عند الحافة اليسرى، مع لمحة من قماش الدانتيل القرمزي العميق أسفل صدرها. سالم، وهو قط أسود لامع، يرقد على ظهره في الجزء السفلي من الإطار، وبطنه الداكن متجه نحو الأعلى، وفرائه أسود لامع مع ضربات خفيفة ودافئة. رأسه في أسفل اليمين، مائل للخلف لينظر إلى الأعلى بعينين واسعتين من الذهب الأخضر اللامع تركزان باهتمام على الشعر الأشقر البلاتيني المتدلي، وشوارب طويلة منتشرة للخارج، وأنفه الأسود يلامس خصلة من الشعر. يتم رفع وتمديد كفوفه الأمامية السوداء، ويضرب مخلبه الأيسر بشكل هزلي على خصلات الشعر. يُنظر إلى المشهد من الجانب مقابل جدار وأرضية بلون كريمي دافئ وظلال ناعمة. يسقط ضوء داخلي ناعم منتشر من الأعلى، مما يدفئ لون بشرتها ويضيء حافة شعرها البلاتيني وفراء سالم الأسود. يستخدم التقديم غسولًا ناعمًا من الألوان المائية على الجلد وضربات فرشاة الغواش الطويلة المتدفقة على الشعر والفراء، مع مظهر ورقي مزخرف غير لامع. تكوين رأسي عن قرب مع وجهها في الأعلى وسالم في الأسفل، مرحة ولطيفة ومحبوبة.",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153111575",
@@ -216178,7 +216194,7 @@
       "imported_at": "2026-12-23T10:23:45.204537+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "9d9ac0669f240a932b56d996a357f81ddcdd463d77f28bb08b22a1f807d634ce",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "image",
       "modality": "image",
@@ -216192,7 +216208,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/45a2c5fb-4fa5-48fd-a339-5bbaf389d0ab/original=true/45a2c5fb-4fa5-48fd-a339-5bbaf389d0ab.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "نمط الألوان المائية wjg_wc، تُظهر تقنيات الألوان المائية لـ Chien Chung-Wei خصائص الألوان المائية بشكل كامل. يوضح شفافية الألوان المائية. أسلوب الفن برادهاميل. تقف شخصية منعزلة ترتدي معطفًا طويلًا وقبعة بشكل جانبي، وتحمل حقيبة سفر، تنعكس على أرضية لامعة، على خلفية حضرية متعددة الطبقات من ناطحات السحاب وطائرة تحلق في سماء المنطقة؛ تم تقسيم التركيبة عموديًا إلى مناظر المدينة ذات الألوان الباردة وانعكاسات غروب الشمس ذات الألوان الدافئة مع تراكبات هندسية، وتم تقديمها على شكل مجموعة وسائط مختلطة مع ضربات فرشاة مزخرفة وطبقات شفافة، مما يثير مزاجًا سينمائيًا مع إضاءة محيطة ناعمة وتدرجات ألوان صامتة.",
+      "translated_at": "2026-12-23T20:45:31Z"
     },
     {
       "id": "civitai-153111526",
@@ -216220,7 +216238,7 @@
       "imported_at": "2026-12-23T10:23:45.204555+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "cb41f762a09a31f83e0c018413539e04f731f90640f8d3e3293af1bbdf03b09a",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "image",
       "modality": "image",
@@ -216234,7 +216252,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13a1dc29-6edf-4c47-a7ba-76b8cddfa7e3/original=true/13a1dc29-6edf-4c47-a7ba-76b8cddfa7e3.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "نمط الألوان المائية wjg_wc، تُظهر تقنيات الألوان المائية لـ Chien Chung-Wei خصائص الألوان المائية بشكل كامل. يوضح شفافية الألوان المائية. شارع مدينة متقلب المزاج عند الغسق أو الفجر، مبلل بالمطر، يعكس وهج المصابيح الخلفية للسيارة وأضواء الشوارع البعيدة في ضباب ضبابي؛ شخصية وحيدة تسير بمفردها عبر ممر المشاة، مظللة أمام حركة المرور والأفق غير واضح؛ تتحرك السيارات ببطء في كلا الاتجاهين، وتخلق أضواءها الحمراء والبيضاء خطوطًا على الرصيف اللامع؛ الأسلاك العلوية وأغصان الأشجار العارية تؤطر المشهد. إضاءة ناعمة ومنتشرة مع مزيج من اللون الأزرق البارد والبرتقالي الدافئ في السماء؛ تكوين سينمائي، زاوية منخفضة، لقطة واسعة تلتقط العمق والعزلة.",
+      "translated_at": "2026-12-23T20:45:30Z"
     },
     {
       "id": "civitai-153111048",
@@ -216262,7 +216282,7 @@
       "imported_at": "2026-12-23T10:23:45.204614+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "aed60eea86911a1f911f552bfbf24133df82b2be9774fb415f267f7c530d2b73",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216276,7 +216296,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6b2018d8-e040-41b6-9853-138ff3fcb690/original=true/6b2018d8-e040-41b6-9853-138ff3fcb690.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "نمط الألوان المائية wjg_wc، تُظهر تقنيات الألوان المائية لـ Chien Chung-Wei خصائص الألوان المائية بشكل كامل. يوضح شفافية الألوان المائية. الرومانسية المظلمة والخيال القوطي لامرأة شابة ذات تعبير أثيري حزين، وعينان منحنيتان، وشفاه حمراء عميقة، وأمواج عتيقة ناعمة توحي بأزياء العشرينيات والثلاثينيات من القرن العشرين، ترتدي سترة مخملية سوداء غنية فوق بلوزة مزينة بالدانتيل، مقترنة بقفازات من الدانتيل الأبيض الرقيق، تجلس على مكتب خشبي في غرفة علمية ذات إضاءة خافتة مليئة بأرفف الكتب الشاهقة، منغمسة بشدة في قراءة مجلد كبير مفتوح، يدها يستريح بلطف على الصفحة كما لو كان يفك رموز المعرفة القديمة أو يلقي تعويذة، مع شمعة مضاءة بشكل بارز على اليسار تلقي ضوءًا وامضًا دافئًا يعزز الجو الحميمي المزاجي، بينما توجد شموع متوهجة باهتة أخرى في الخلفية، ويهيمن على المشهد اللون الأسود العميق والبني والذهبي الصامت الذي يتخلله اللون الأبيض الكريمي من الدانتيل والأوراق، وإضاءة تشياروسكورو الدرامية التي تؤكد على الظلال والإبرازات لخلق العمق والدراما، وتفاصيل واقعية مع قوام رسومي. خاصة في القماش والجلد وضوء الشموع، حيث يتم وضع الموضوع في المنتصف مع احتلال المكتب للمقدمة، والخلفية مليئة بصفوف من الكتب التي تصل إلى السقف، وزاوية الكاميرا مستوية لالتقاط لقطة متوسطة تحيط بها من الخصر إلى أعلى، ويبدو التكوين وكأنه غلاف لرواية خيالية داكنة أو مشهد من فيلم قوطي، حيث تلتقط لحظة من الشدة الهادئة حيث تتلاقى المعرفة والسحر والعاطفة في صمت، ويبدو الهواء ثقيلًا برائحة الورق القديم والشمع، ووضعيتها لا تزال ثابتة. ومركزة، يمتص مخمل سترتها الضوء بينما تلتقط القفازات الدانتيل وهج الشمعة، والظلال خلف أرفف الكتب عميقة وغير قابلة للاختراق، والمزاج العام يثير موضوعات الغموض والأنوثة والقوة والكثافة الهادئة، وملمس المكتب الخشبي مهترئ وناعم، والأوراق المتناثرة بالقرب من حافة الإطار، ولهب الشمعة يتراقص قليلاً، والعيون مظللة ولكنها تنقل إحساسًا بالحزن أو التبجيل، ويتساقط الشعر على كتفيها في أمواج ناعمة، تخلق الإضاءة تأثير هالة حول رأسها على الخلفية الداكنة، المشهد خالد وجوّي، يمزج الأناقة التاريخية مع نغمات خارقة للطبيعة، ويظل التركيز حادًا على وجهها والكتاب المفتوح، وأرفف الكتب الخلفية أكثر نعومة قليلاً في التركيز للتأكيد على الموضوع، ولوحة الألوان غنية وكئيبة مع أحمر شفتيها مما يوفر تباينًا مذهلاً مع درجات اللون الأسود والذهبي، تنقل الصورة إحساسًا بالعزلة والتأمل العميق، وينعكس ضوء الشموع بمهارة في عيناها، الدانتيل الموجود على بلوزتها معقد ومفصل، السترة المخملية لها لمعان ناعم، الأوراق الموجودة على المكتب مجعدة وقديمة، التأثير العام هو واحد من الجمال الغامض والعمق الفكري، يبدو المشهد معلقًا في الوقت المناسب، الجو سميك بالترقب، الإضاءة تسلط الضوء على نسيج صفحات الكتاب، الظلال تمتد عبر الأرض، يوازن التكوين ظلام الغرفة مع ضوء الشمعة، يبدو الموضوع ضعيفًا وقويًا في نفس الوقت، يدمج الأسلوب بين العرض الواقعي والفني. التعبير، تفاصيل الغرفة توحي بحياة مخصصة للدراسة والأسرار، دخان الشمعة يرتفع بلطف في الهواء، الصورة تلتقط لحظة عابرة من التركيز، الألوان صامتة ولكنها نابضة بالحياة حيث يضرب الضوء، الانطباع العام هو واحد من الأناقة القوطية والحكمة الغامضة.",
+      "translated_at": "2026-12-23T20:45:31Z"
     },
     {
       "id": "civitai-153110042",
@@ -216304,7 +216326,7 @@
       "imported_at": "2026-12-23T10:23:45.204635+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "6af8a9dc1ca5f2ac9ae335333d52101ece32d7e6ba97488af348b6f4e2e47f80",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216318,7 +216340,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/41b28844-bfd6-41bc-b19f-61091ca10292/original=true/41b28844-bfd6-41bc-b19f-61091ca10292.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "نمط الألوان المائية wjg_wc، تُظهر تقنيات الألوان المائية لـ Chien Chung-Wei خصائص الألوان المائية بشكل كامل. يوضح شفافية الألوان المائية. مشهد بحري درامي مرسوم بالطلاء الزيتي، يصور زورقًا خشبيًا صغيرًا به ستة بحارة يكافحون ضد الأمواج الفيروزية والخضراء الشاهقة تحت سماء كثيفة محملة بالضباب؛ يتم وضع القارب في المقدمة، وركابه يمسكون بالمجاديف بأوضاع محددة، بينما تلوح في الأفق سفينة شراعية ضخمة ذات ثلاثة صواري يلفها الضباب، وأشرعتها بالكاد مرئية من خلال الضباب، مع وجود سفينة أخرى أصغر في الخارج؛ يؤكد التكوين على الحجم والمخاطر، مع أشكال موجية ديناميكية وتصفية ضوء منتشرة عبر السحب، مما يخلق جوًا من الإلحاح والرهبة؛ يهيمن على لوحة الألوان اللون الأزرق البارد والرمادي والأخضر العميق، تتخللها الألوان الدافئة للقارب الخشبي وملابس الشخصيات الداكنة، مما يثير إحساسًا بالمرونة البشرية في مواجهة قوة الطبيعة الخام.",
+      "translated_at": "2026-12-23T20:45:31Z"
     },
     {
       "id": "civitai-153112339",
@@ -216347,7 +216371,7 @@
       "imported_at": "2026-12-23T10:23:45.204646+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "af1775115ee7b3a5d48232211ac712cf31daedf2edaad54ad1fc9739f60d6cf9",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216361,7 +216385,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/052e8dad-52ac-4f32-acc1-9f89770af911/original=true/052e8dad-52ac-4f32-acc1-9f89770af911.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "قفازات سوداء بدون أصابع، التركيز الأنثوي، أنثى قوية، أنثى قاتلة، شعر أسود فوضوي عصري، ينظر خلف العارض، أسنان، صورة، لقطة مقربة، إمالة الرأس، حلقة الأذن، مسمار الأذن، حلقة الأنف، حلقة الشفاه، مجوهرات شائكة، تلميذ كبير، التلاميذ المتوسعون، قزحية رقيقة، الرياء، مغرور، واثق، سلسلة الرقبة، تعبير مغر ناعم، بقع طلاء النيون،\n. الخلفية مجردة مع تدرجات لونية معقدة سخيفة. ثلاثية الأبعاد، معدنية، منمقة، مجردة، سريالية، داكنة، مرقطة، خيال، ملحمة، مزدهرة، تشتت تحت السطح، إضاءة خلفية، آوا جدًا، تحفة فنية، أفضل جودة، سخافات، جودة مثالية، تفاصيل معقدة، تقزح قزحي، خلل رقمي، رسومات قزحية الألوان، انحراف لوني، زاوية ديناميكية،",
+      "translated_at": "2026-12-23T20:45:31Z"
     },
     {
       "id": "civitai-153112207",
@@ -216394,7 +216420,7 @@
       "imported_at": "2026-12-23T10:23:45.204674+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "abdc6a5e560237230e6a173fd99329edf6922cef69614c211d024e9ea57d9b56",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "image",
       "modality": "image",
@@ -216408,7 +216434,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d39fa977-d948-4a04-bc1f-825a59ba0da0/original=true/d39fa977-d948-4a04-bc1f-825a59ba0da0.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "جمالية للغاية، تحفة فنية، @NJSW33T، نمط goldfilm، نسيج عالي التفاصيل، رسم توضيحي رقمي بالألوان المائية، الصورة عبارة عن تصوير دائري ومنمق لمشهد هادئ، يتم تقديمه في لوحة غنية يهيمن عليها اللون الذهبي والأزرق العميق والأسود. يذكرنا الجمال العام بالفن الياباني التقليدي، مع أعمال خطية معقدة وملمس ورقي متعدد الطبقات تقريبًا. \nتصور الصورة مشهدًا غامضًا وأثيريًا، يسيطر عليه إطار دائري يشبه نافذة أو بوابة مزخرفة. من خلال هذه البوابة، يمكن رؤية سماء الليل المرصعة بالنجوم، مضاءة بالعديد من النجوم الصفراء الصغيرة المتوهجة. شرائط من الضوء، ربما أشعة ضوء القمر أو ضوء النجوم، تتدفق إلى الأسفل من الأعلى. \nفي المقدمة، تظهر امرأة ذات شعر طويل ومتموج ومتموج، وتبرز من هيكل مستدير يشبه الحجر يبدو وكأنه شرفة أو حافة. يميل رأسها إلى الخلف، وينظر إلى الأعلى بتعبير هادئ. شعرها، وهو مزيج من الخصلات الداكنة والفاتحة، يتدفق بشكل كبير حولها، ويلتقط الضوء. إنها ترتدي ثوبًا فاتح اللون، ربما أبيض أو ذهبيًا شاحبًا، ينسدل بأناقة. \nتم تزيين إطار البوابة بشكل معقد بأنماط عضوية تشبه الكرمة وزخارف نباتية، مقدمة بظلال من اللون البني والذهبي والأخضر. تلتف أشجار الكروم حول الفتحة الدائرية، وبعضها يحتوي على أزهار ونجوم صفراء منمقة ملحقة بها. تبدو مادة الإطار وكأنها حجرية أو مادة مشابهة تعرضت للعوامل الجوية، مع منحوتات وأنسجة مفصلة. تتميز الشرفة أو الحافة الموجودة في المقدمة أيضًا بعناصر زخرفية مزخرفة، مما يشير إلى الطراز المعماري القديم أو الخيالي., \nلوحة الألوان غنية وذات ألوان جوهرية، حيث يشكل اللون الأزرق والأخضر العميق خلفية سماء الليل، ويتناقض مع اللون الذهبي والأصفر الدافئ للنجوم، وشعر المرأة، والعناصر الزخرفية. الإضاءة ناعمة ومشرقة، مما يخلق جوًا ساحرًا يشبه الحلم. \nيضع التكوين المرأة كنقطة محورية مركزية، مما يجذب عين المشاهد إلى الأعلى نحو المشهد السماوي. تعمل البوابة الدائرية بمثابة أداة تأطير، مما يزيد من التركيز على السماء وتأمل المرأة فيها. التفاصيل المزخرفة للإطار والشرفة تخلق إحساسًا بالعمق والفن المتقن. الانطباع العام هو العجب والسحر والارتباط العميق بالكون. \nتضيف الخطوط المعقدة والتأثيرات المتلألئة في جميع أنحاء الصورة ملمسًا فاخرًا ورقيقًا., \n<lora:anima-base-1-masterpiece-v51:1.0><lora:goldenHourKrea2_v1:1.0><lora:Niji_Sweet_Spot_Krea2_v2A:1.0>",
+      "translated_at": "2026-12-23T20:45:33Z"
     },
     {
       "id": "civitai-153112337",
@@ -216444,7 +216472,7 @@
       "imported_at": "2026-12-23T10:23:45.204685+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "9f9312dbb94354fde6c1ac7a79beef63d5af6e5ec9a082a0b8d24b1b24540b60",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "architecture",
       "modality": "image",
@@ -216458,7 +216486,9 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e7a7d376-d0e4-40c2-acc7-42e68517fa2b/original=true/e7a7d376-d0e4-40c2-acc7-42e68517fa2b.jpeg"
         }
-      ]
+      ],
+      "prompt_ar": "Lazypos،فتاة واحدة،HSNJ، شعر طويل، شعر أرجواني، شعر مثقب، عيون أرجوانية، ثديين كبيرين، شريط شعر أسود، أكمام طويلة،أكمام مرفوعة لأعلى، سترة بقلنسوة، قلنسوة للأسفل،بنطلون رياضي،سراويل فضفاضة،Crocs،نظرة خاطفة على الحجاب الحاجز،كسر النظر إلى المشاهد،بدون تعبير،قرفصاء،إسكات،c_f00،ليل،سماء الليل،سماء،جسر،محيط،كرسي،طاولة،مقعد،إنجليزي نص، مبنى، مقهى، ضوء السقف، أضواء المدينة، ممر مشاة، داكن، مصباح، عمود إنارة، سيتي سكيب، نبات، ساعة، ملصق \\(كائن\\)، درابزين، متجر صغير، مطعم، متجر، طريق، ناطحة سحاب، سلالم، شارع، نافذة، شجرة، شجيرة، أرضية خشبية، نبات محفوظ في أصيص، استراحة nsfw، وضع ديناميكي، تقصير، منظور متطرف، أيدي مثالية، جو متقلب المزاج، سينمائي تكوين، إضاءة سينمائية، ظل سينمائي، إضاءة طبيعية، إضاءة درامية، جمالية للغاية، HDR، 8K، تفاصيل عالية، تظليل سلس، أسطح لامعة، دقيقة، تباين عالي، عمق داك، تحفة، أفضل جودة، جودة مذهلة، جودة جيدة، الأحدث، أعلى، سخافات،",
+      "translated_at": "2026-12-23T20:45:32Z"
     },
     {
       "id": "civitai-153112308",
@@ -216489,7 +216519,7 @@
       "imported_at": "2026-12-23T10:23:45.204696+00:00",
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "32aab2269d56bb096df795d39353a45fc8a4303e7490e2d5d8c2c03abfd7695f",
-      "translation_status": "failed",
+      "translation_status": "translated",
       "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "other",
       "modality": "text",
@@ -216503,16 +216533,620 @@
           "license": "See original Civitai item and creator/model license",
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c4789d6a-c7fb-4200-803f-20f51656d0b9/original=true/c4789d6a-c7fb-4200-803f-20f51656d0b9.jpeg"
         }
+      ],
+      "prompt_ar": "قفازات سوداء بدون أصابع، التركيز الأنثوي، أنثى قوية، أنثى قاتلة، شعر أسود فوضوي عصري، النظر خلف العارض، أسنان، ثلاثي الأبعاد، معدني، منمق، مجرد، سريالي، بشرة لامعة، داكنة، ضوء وظلال، خيال، ملحمي، (إزهار، تشتت تحت السطح، إضاءة خلفية)، صورة، لقطة قريبة، إمالة الرأس، حلقة الأذن، مسمار الأذن، آوا جدًا، تحفة، أفضل جودة، عبث، جودة مثالية، تفاصيل معقدة، التقزح اللوني المتقطر، خلل رقمي، حلقة الأنف، حلقة الشفاه، مجوهرات شائكة، حدقة كبيرة، حدقة متوسعة، قزحية رقيقة، رسومات قزحية الألوان، التباهي، مغرور، واثق، سلسلة العنق، انحراف لوني، الواقعية المفرطة، الوشم، الزاوية الهولندية، التعبير المغري الناعم، الجلد الوريدي، بقع طلاء النيون،",
+      "translated_at": "2026-12-23T20:45:32Z"
+    },
+    {
+      "id": "civitai-153150771",
+      "title": "Civitai prompt 153150771",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, newest, absurdres, best quality, amazing quality, aesthetic, very aesthetic, ultra-detailed, highly detailed, year 2024, year 2023, very awa, cinematic, balanced composition, by namie, by mikozin, \n1girl, solo, kaai yuki, black hair, twin tails, (yellow eyes), dark skin, yellow hair ornaments, \nkawaii, cute, looking at viewer, \ndawn, pink background, pleated skirt, white collared shirt, pink cardigan, pink bow, thick outlines, gentle smile, \nPOV, viewer's hand holding her hand, intimate perspective, natural hand positioning, foreground interaction,\nstanding on a balcony, overlooking a distant horizon, peaceful cityscape, early dawn, soft pink sky, pastel pink clouds, warm golden sunrise, atmospheric perspective, gentle morning breeze, flowing twin tails,\nromance anime aesthetic, nostalgic atmosphere, dreamy mood, cinematic backlighting, soft rim lighting, delicate highlights, subtle ambient glow,\nthick clean outlines, expressive character design, beautiful color harmony, carefully rendered background, detailed scenery,",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153150771",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/636deba9-dffa-411f-9a04-cf9345bb044c/original=true/636deba9-dffa-411f-9a04-cf9345bb044c.jpeg",
+      "model_version_ids": [
+        1714314
+      ],
+      "width": 544,
+      "height": 960,
+      "seed": 426822820,
+      "negative_prompt": "worst quality, low quality, lowres, blurry, jpeg artifacts, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, malformed limbs, extra arms, duplicate character, multiple girls, distorted face, asymmetrical eyes, text, watermark, logo, oversaturated, harsh lighting, fisheye",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260708+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2da3053bf875e30be821d9e6c6ade479900e7ffa01e9fbd893a801019c543de0",
+      "prompt_ar": "تحفة، الأحدث، سخافات، أفضل جودة، جودة مذهلة، جمالية، جمالية للغاية، مفصلة للغاية، مفصلة للغاية، عام 2024، عام 2023، واو جدًا، سينمائي، تكوين متوازن، بواسطة نامي، بواسطة ميكوزين، \n1 فتاة، منفردة، كاي يوكي، شعر أسود، ذيلان مزدوجان، (عيون صفراء)، بشرة داكنة، زينة شعر أصفر، \nkawaii, لطيف, النظر إلى المشاهد, \nالفجر، خلفية وردية، تنورة مطوية، قميص بياقة بيضاء، سترة وردية، القوس الوردي، الخطوط العريضة السميكة، ابتسامة لطيفة، \nوجهة نظر، يد المشاهد تمسك بيدها، منظور حميم، وضع اليد الطبيعي، التفاعل في المقدمة،\nالوقوف على شرفة، تطل على أفق بعيد، مناظر المدينة الهادئة، الفجر المبكر، السماء الوردية الناعمة، السحب الوردية الباستيل، شروق الشمس الذهبي الدافئ، منظور جوي، نسيم الصباح اللطيف، الذيول المزدوجة المتدفقة،\nجمالية الرسوم المتحركة الرومانسية، جو الحنين، المزاج الحالم، الإضاءة الخلفية السينمائية، إضاءة الحافة الناعمة، الإضاءة الدقيقة، التوهج المحيطي الدقيق،\nالخطوط العريضة النظيفة السميكة، وتصميم الشخصيات التعبيرية، وتناغم الألوان الجميل، والخلفية المقدمة بعناية، والمناظر التفصيلية،",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:33Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153150771 image ai-image-prompts masterpiece, newest, absurdres, best quality, amazing quality, aesthetic, very aesthetic, ultra-detailed, highly detailed, year 2024, year 2023, very awa, cinematic, balanced composition, by namie, by mikozin, 1girl, solo, kaai yuki, black hair, twin tails, (yellow eyes), dark skin, yellow hair ornaments, kawaii, cute, looking at viewer, dawn, pink background, pleated skirt, white collared shirt, pink cardigan, pink bow, thick outlines, gentle smile, pov, viewer's hand holding her hand, intimate perspective, natural hand positioning, foreground interaction, standing on a balcony, overlooking a distant horizon, peaceful cityscape, early dawn, soft pink sky, pastel pink clouds, warm golden sunrise, atmospheric perspective, gentle morning breeze, flowing twin tails, romance anime aesthetic, nostalgic atmosphere, dreamy mood, cinematic backlighting, soft rim lighting, delicate highlights, subtle ambient glow, thick clean outlines, expressive character design, beautiful color harmony, carefully rendered background, detailed scenery, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153150771",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/636deba9-dffa-411f-9a04-cf9345bb044c/original=true/636deba9-dffa-411f-9a04-cf9345bb044c.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153150759",
+      "title": "Civitai prompt 153150759",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, newest, absurdres, best quality, amazing quality, aesthetic, very aesthetic, ultra-detailed, highly detailed, year 2024, year 2023, very awa, cinematic, balanced composition, by namie, by mikozin, \n1girl, solo, kaai yuki, black hair, twin tails, (yellow eyes), dark skin, yellow hair ornaments, \nkawaii, cute, looking at viewer, \ndawn, pink background, pleated skirt, white collared shirt, pink cardigan, pink bow, thick outlines,\nPOV, viewer's hand holding her hand, intimate perspective, natural hand positioning, foreground interaction,\nstanding on a balcony, overlooking a distant horizon, peaceful cityscape, early dawn, soft pink sky, pastel pink clouds, warm golden sunrise, atmospheric perspective, gentle morning breeze, flowing twin tails,\nromance anime aesthetic, nostalgic atmosphere, dreamy mood, cinematic backlighting, soft rim lighting, delicate highlights, subtle ambient glow,\nthick clean outlines, expressive character design, beautiful color harmony, carefully rendered background, detailed scenery,",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153150759",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/50937b9d-0bfe-4e93-9c16-bd3a3dff7200/original=true/50937b9d-0bfe-4e93-9c16-bd3a3dff7200.jpeg",
+      "model_version_ids": [
+        1714314
+      ],
+      "width": 544,
+      "height": 960,
+      "seed": 1774235105,
+      "negative_prompt": "worst quality, low quality, lowres, blurry, jpeg artifacts, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, malformed limbs, extra arms, duplicate character, multiple girls, distorted face, asymmetrical eyes, text, watermark, logo, oversaturated, harsh lighting, fisheye",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260745+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "eb715624205d2897eec4e2e741deb5ee53e85348f98e39afafd76340c33c5058",
+      "prompt_ar": "تحفة، الأحدث، سخافات، أفضل جودة، جودة مذهلة، جمالية، جمالية للغاية، مفصلة للغاية، مفصلة للغاية، عام 2024، عام 2023، واو جدًا، سينمائي، تكوين متوازن، بواسطة نامي، بواسطة ميكوزين، \n1 فتاة، منفردة، كاي يوكي، شعر أسود، ذيلان مزدوجان، (عيون صفراء)، بشرة داكنة، شعر أصفر، زينة، \nkawaii, لطيف, النظر إلى المشاهد, \nالفجر، الخلفية الوردية، تنورة مطوية، قميص بياقة بيضاء، سترة وردية، القوس الوردي، الخطوط العريضة السميكة،\nوجهة نظر، يد المشاهد تمسك بيدها، منظور حميم، وضع اليد الطبيعي، التفاعل في المقدمة،\nالوقوف على شرفة، تطل على أفق بعيد، مناظر المدينة الهادئة، الفجر المبكر، السماء الوردية الناعمة، السحب الوردية الباستيل، شروق الشمس الذهبي الدافئ، منظور جوي، نسيم الصباح اللطيف، الذيول المزدوجة المتدفقة،\nجمالية الرسوم المتحركة الرومانسية، جو الحنين، المزاج الحالم، الإضاءة الخلفية السينمائية، إضاءة الحافة الناعمة، الإضاءة الدقيقة، التوهج المحيطي الدقيق،\nالخطوط العريضة النظيفة السميكة، وتصميم الشخصيات التعبيرية، وتناغم الألوان الجميل، والخلفية المقدمة بعناية، والمناظر التفصيلية،",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:34Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153150759 image ai-image-prompts masterpiece, newest, absurdres, best quality, amazing quality, aesthetic, very aesthetic, ultra-detailed, highly detailed, year 2024, year 2023, very awa, cinematic, balanced composition, by namie, by mikozin, 1girl, solo, kaai yuki, black hair, twin tails, (yellow eyes), dark skin, yellow hair ornaments, kawaii, cute, looking at viewer, dawn, pink background, pleated skirt, white collared shirt, pink cardigan, pink bow, thick outlines, pov, viewer's hand holding her hand, intimate perspective, natural hand positioning, foreground interaction, standing on a balcony, overlooking a distant horizon, peaceful cityscape, early dawn, soft pink sky, pastel pink clouds, warm golden sunrise, atmospheric perspective, gentle morning breeze, flowing twin tails, romance anime aesthetic, nostalgic atmosphere, dreamy mood, cinematic backlighting, soft rim lighting, delicate highlights, subtle ambient glow, thick clean outlines, expressive character design, beautiful color harmony, carefully rendered background, detailed scenery, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153150759",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/50937b9d-0bfe-4e93-9c16-bd3a3dff7200/original=true/50937b9d-0bfe-4e93-9c16-bd3a3dff7200.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153160330",
+      "title": "Civitai prompt 153160330",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "(masterpiece, best quality, amazing quality, very aesthetic, high resolution, absurdres, newest:1), BitchJN, Furry, furry_female, wolf_girl, wolf, wolf_tail, wolf_ears, blue_eyes, grey_hair, black_nose, long_hair, two-tone_fur, black_fur, grey_fur, eyeshadow, red lipstick, thick lips, 1girl, tail, blushing, toned figure, BREAK indoors, office, morning, cubicles in background, office details, solo, looking at viewer, jewelry,  nail polish, blurry, red nails, long nails, blurry background, standing, legs together, arms crossed, leaning in for a kiss, flirty expression, bedroom eyes, seductive smile, fitted striped dress, sweater dress, multicolored dress, short dress, open collar, long sleeves, black waist belt, strap high heels, open toe heels, big butt, pantylines, fingernails, toenails, long nails, collarbone, depth of field, volumetric lighting, radiant details, detailed, from side, from above,",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153160330",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/845711df-8b99-41c8-b992-838b0fdbb9cf/original=true/845711df-8b99-41c8-b992-838b0fdbb9cf.jpeg",
+      "model_version_ids": [
+        2805959,
+        3327459
+      ],
+      "width": 768,
+      "height": 1344,
+      "seed": 1772130347,
+      "negative_prompt": "bad quality, worst quality, worst detail, unfinished, displeasing, signature, censor, jpeg artifacts, low quality, watermark, oldest, username, scan, text, bad anatomy, chinese text, sound effects, 6 fingers, letterboxed, simple background, white walls, pubes, pubic_hair, male_human, animal, brunette_skin, ebony, bestiality, feral, tan_body, tan_skin",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260765+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "92979f1929d8b3486a8e0ddf786c77d9193190b8c6708731ffe5bcbe0266b24f",
+      "prompt_ar": "(تحفة، أفضل جودة، جودة مذهلة، جمالية للغاية، دقة عالية، سخافات، الأحدث: 1)، BitchJN، Furry، furry_female، wolf_girl، wolf، wolf_tail، wolf_ears، blue_eyes، grey_hair، black_nose، long_hair، two-tone_fur، black_fur، grey_fur، ظلال العيون، أحمر الشفاه الأحمر، شفاه سميكة، 1girl، ذيل، احمرار، منغم الشكل، استراحة في الداخل، مكتب، صباح، مقصورات في الخلفية، تفاصيل المكتب، منفرد، النظر إلى المشاهد، مجوهرات، طلاء أظافر، ضبابي، أظافر حمراء، أظافر طويلة، خلفية ضبابية، الوقوف، الساقين معًا، الأذرع متقاطعة، يميل لتقبيل، تعبير فليرتي، عيون غرفة النوم، ابتسامة مغرية، فستان مخطط مناسب، فستان سترة، فستان متعدد الألوان، فستان قصير، ياقة مفتوحة، أكمام طويلة، حزام خصر أسود، حزام كعب عالٍ، كعب مفتوح عند الأصابع، مؤخرة كبيرة، الخطوط الداخلية، أظافر اليدين، أظافر القدمين، الأظافر الطويلة، عظمة الترقوة، عمق المجال، الإضاءة الحجمية، تفاصيل مشعة، مفصلة، من الجانب، من الأعلى،",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:32Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153160330 image ai-image-prompts (masterpiece, best quality, amazing quality, very aesthetic, high resolution, absurdres, newest:1), bitchjn, furry, furry_female, wolf_girl, wolf, wolf_tail, wolf_ears, blue_eyes, grey_hair, black_nose, long_hair, two-tone_fur, black_fur, grey_fur, eyeshadow, red lipstick, thick lips, 1girl, tail, blushing, toned figure, break indoors, office, morning, cubicles in background, office details, solo, looking at viewer, jewelry, nail polish, blurry, red nails, long nails, blurry background, standing, legs together, arms crossed, leaning in for a kiss, flirty expression, bedroom eyes, seductive smile, fitted striped dress, sweater dress, multicolored dress, short dress, open collar, long sleeves, black waist belt, strap high heels, open toe heels, big butt, pantylines, fingernails, toenails, long nails, collarbone, depth of field, volumetric lighting, radiant details, detailed, from side, from above, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153160330",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/845711df-8b99-41c8-b992-838b0fdbb9cf/original=true/845711df-8b99-41c8-b992-838b0fdbb9cf.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153160283",
+      "title": "Civitai prompt 153160283",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, highly detailed, sharp focus,\nred Lamborghini Huracán, metallic paint, sleek design,\nurban street at night, wet asphalt, rain reflections,\ncinematic lighting, neon lights, soft shadows,\n85mm lens, shallow depth of field, professional photography,\nphotorealistic, 8k, ray tracing",
+      "quality_score": 8.8,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153160283",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4dc4e6c0-bc64-45c9-be42-2935932e4df3/original=true/4dc4e6c0-bc64-45c9-be42-2935932e4df3.jpeg",
+      "model_version_ids": [
+        128713
+      ],
+      "width": 768,
+      "height": 512,
+      "seed": 1690591002,
+      "negative_prompt": "low quality, blurry, jpeg artifacts, noise, watermark, text, logo, signature,\nbad anatomy, extra limbs, extra fingers, deformed hands, distorted car, bad wheels, missing mirrors,\nflat lighting, overexposed, underexposed, harsh shadows, bad lighting, glare,\ncartoon, anime, 3d render, painting, sketch, drawing, illustration, comic,\ncluttered background, busy background, blurry background, out of focus, grainy,\ndistorted body, ugly, deformed, mutation, extra details, bad proportions,\npoorly drawn, abstract, cropped, out of frame",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260780+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "4d90d50da532bb9597c8d1c31d59b0c230aca5b2f8e96398cafabdcb3bd0660b",
+      "prompt_ar": "تحفة، أفضل جودة، مفصلة للغاية، تركيز حاد،\nلامبورغيني هوراكان حمراء، طلاء معدني، تصميم أنيق،\nالشارع الحضري ليلا، الأسفلت الرطب، انعكاسات المطر،\nالإضاءة السينمائية، أضواء النيون، الظلال الناعمة،\nعدسة 85 ملم، عمق مجال ضحل، تصوير احترافي،\nواقعية، 8K، تتبع الأشعة",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:34Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153160283 image ai-image-prompts masterpiece, best quality, highly detailed, sharp focus, red lamborghini huracán, metallic paint, sleek design, urban street at night, wet asphalt, rain reflections, cinematic lighting, neon lights, soft shadows, 85mm lens, shallow depth of field, professional photography, photorealistic, 8k, ray tracing civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153160283",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4dc4e6c0-bc64-45c9-be42-2935932e4df3/original=true/4dc4e6c0-bc64-45c9-be42-2935932e4df3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-152314601",
+      "title": "Civitai prompt 152314601",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Candid documentary-style UGC, this is an amateur candid photo, casual photo.\n\nAn eye-level, medium three-quarter shot captures a 22 years-old adult woman seated in a dark wooden booth, photographed as a candid, unretouched real-life snapshot. She has a warm light-tan complexion with natural skin texture, visible pores, and a bright sheen from direct flash on her forehead and cheekbones. Her face is oval with a defined jawline, prominent cheekbones, and a softly rounded chin. She has a straight nose with a slightly upturned tip, almond-shaped eyes that are partially lidded, and thin, arched light-brown eyebrows. Her lips are full and coated in a glossy pinkish-nude color, parted slightly to reveal a hint of her upper teeth. Her head is turned in a three-quarter profile to her right, with her gaze directed off-camera to the left. She has a medium-to-large breasts and a slender waist, leaning back casually into the corner of the seat.\n\nHer blonde hair is pulled back tightly into a high ponytail, with two long, thin strands left loose to frame the left side of her face. Her left arm is bent sharply at the elbow, raising her left hand to the side of her neck and jawline, where her fingers lightly touch her skin just below her ear, showing long, manicured nails. Her right arm extends downward along her right side, resting against the wooden armrest, with her right hand extending out of the lower left edge of the frame. Her legs are bent as she sits, with her right thigh raised slightly and visible in the lower left foreground.\n\nShe wears thin, dark-rimmed rectangular eyeglasses with a small script logo on the left lens, and small silver hoop earrings in her left ear. She is dressed in a cropped, distressed dark olive-green leather jacket with wide lapels and snap-button details, worn over a crisp white button-up shirt that is left open at the bottom to show a small portion of her midriff. A loose black satin necktie hangs down the center of her white shirt. On her lower body, she wears a dark olive-green leather mini-skirt adorned with metallic grommets, paired with black lace-up thigh-high boots visible at the bottom left.\n\nThe setting is a dimly lit indoor pub or restaurant booth constructed from dark, polished wood with curved, carved armrests. Behind her, the background features dark, aged wooden paneling and a window framed in peeling dark green paint with brass railings and dark glass that faintly reflects warm interior lights. Harsh, direct on-camera flash illuminates the subject, creating bright specular highlights on her skin, white shirt, and leather jacket while casting sharp shadows onto the wood behind her. The photograph exhibits the raw, candid quality of a night-time snapshot with natural digital sensor grain and a shallow depth of field.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/152314601",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1d0a906f-bf3d-4fbf-b82c-4c0bd76ee9c2/original=true/1d0a906f-bf3d-4fbf-b82c-4c0bd76ee9c2.jpeg",
+      "model_version_ids": [],
+      "width": 1080,
+      "height": 1344,
+      "seed": 2009098325,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260819+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "68e43a818853551a51cd2f5e4f08d6a7ce5ad527db8d734c5ab31c2d172e6d89",
+      "prompt_ar": "UGC صريحة على غرار الفيلم الوثائقي، هذه صورة صريحة للهواة، صورة غير رسمية.\n\nلقطة متوسطة بحجم ثلاثة أرباع مستوى العين تلتقط امرأة بالغة تبلغ من العمر 22 عامًا تجلس في كشك خشبي داكن، وتم تصويرها على أنها لقطة صريحة من الحياة الواقعية. تتمتع ببشرة دافئة فاتحة اللون ذات ملمس طبيعي للبشرة، ومسام مرئية، ولمعان مشرق من الوميض المباشر على جبهتها وعظام وجنتيها. وجهها بيضاوي مع خط فك محدد وعظام وجنة بارزة وذقن مستديرة ناعمة. لديها أنف مستقيم مع طرف مقلوب قليلاً، وعيون لوزية الشكل مغطاة جزئيًا، وحواجب رفيعة ومقوسة ذات لون بني فاتح. شفتيها ممتلئة ومغطاة بلون وردي عاري لامع، ومتباعدة قليلاً لتكشف عن لمحة من أسنانها العلوية. يتم إدارة رأسها بشكل جانبي بمقدار ثلاثة أرباع إلى يمينها، مع توجيه نظرتها خارج الكاميرا إلى اليسار. لديها ثديين متوسطين إلى كبيرين وخصر نحيف، وتتكئ للخلف بشكل عرضي في زاوية المقعد.\n\nيتم سحب شعرها الأشقر إلى الخلف بإحكام على شكل ذيل حصان مرتفع، مع ترك خصلتين طويلتين ورفيعتين فضفاضتين لتأطير الجانب الأيسر من وجهها. تنحني ذراعها اليسرى بشكل حاد عند الكوع، وترفع يدها اليسرى إلى جانب رقبتها وخط فكها، حيث تلامس أصابعها بشرتها بخفة أسفل أذنها مباشرةً، وتظهر أظافرها الطويلة المشذبة. تمتد ذراعها اليمنى إلى الأسفل على طول جانبها الأيمن، وتستقر على مسند الذراع الخشبي، وتمتد يدها اليمنى من الحافة اليسرى السفلية للإطار. ساقاها مثنيتان أثناء جلوسها، مع رفع فخذها الأيمن قليلاً ويمكن رؤيته في الجزء السفلي الأيسر من المقدمة.\n\nترتدي نظارة مستطيلة رفيعة ذات إطار داكن مع شعار مكتوب صغير على العدسة اليسرى، وأقراط فضية صغيرة في أذنها اليسرى. إنها ترتدي سترة جلدية قصيرة وممزقة باللون الأخضر الزيتوني الداكن مع طية صدر عريضة وتفاصيل أزرار كبس، وترتديها فوق قميص أبيض هش بأزرار يُترك مفتوحًا في الأسفل لإظهار جزء صغير من بطنها. ربطة عنق فضفاضة من الساتان الأسود تتدلى من منتصف قميصها الأبيض. في الجزء السفلي من جسدها، ترتدي تنورة قصيرة من الجلد باللون الأخضر الزيتوني الداكن مزينة بحلقات معدنية، مع حذاء أسود يصل إلى الفخذ بأربطة يمكن رؤيته في أسفل اليسار.\n\nالمكان عبارة عن حانة داخلية ذات إضاءة خافتة أو كشك مطعم مصنوع من الخشب الداكن المصقول مع مساند للأذرع منحنية ومنحوتة. خلفها، تتميز الخلفية بألواح خشبية داكنة قديمة ونافذة مؤطرة بطلاء أخضر داكن مقشر مع درابزين نحاسي وزجاج داكن يعكس الأضواء الداخلية الدافئة بشكل ضعيف. يضيء فلاش الكاميرا المباشر القاسي الهدف، مما يخلق نقاطًا لامعة ساطعة على بشرتها وقميصها الأبيض وسترة جلدية بينما يلقي ظلالًا حادة على الخشب خلفها. تُظهر الصورة الجودة الأولية والصريحة للقطات ليلية باستخدام مستشعر رقمي طبيعي وعمق مجال ضحل.",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:34Z",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 152314601 architecture ai-image-prompts candid documentary-style ugc, this is an amateur candid photo, casual photo. an eye-level, medium three-quarter shot captures a 22 years-old adult woman seated in a dark wooden booth, photographed as a candid, unretouched real-life snapshot. she has a warm light-tan complexion with natural skin texture, visible pores, and a bright sheen from direct flash on her forehead and cheekbones. her face is oval with a defined jawline, prominent cheekbones, and a softly rounded chin. she has a straight nose with a slightly upturned tip, almond-shaped eyes that are partially lidded, and thin, arched light-brown eyebrows. her lips are full and coated in a glossy pinkish-nude color, parted slightly to reveal a hint of her upper teeth. her head is turned in a three-quarter profile to her right, with her gaze directed off-camera to the left. she has a medium-to-large breasts and a slender waist, leaning back casually into the corner of the seat. her blonde hair is pulled back tightly into a high ponytail, with two long, thin strands left loose to frame the left side of her face. her left arm is bent sharply at the elbow, raising her left hand to the side of her neck and jawline, where her fingers lightly touch her skin just below her ear, showing long, manicured nails. her right arm extends downward along her right side, resting against the wooden armrest, with her right hand extending out of the lower left edge of the frame. her legs are bent as she sits, with her right thigh raised slightly and visible in the lower left foreground. she wears thin, dark-rimmed rectangular eyeglasses with a small script logo on the left lens, and small silver hoop earrings in her left ear. she is dressed in a cropped, distressed dark olive-green leather jacket with wide lapels and snap-button details, worn over a crisp white button-up shirt that is left open at the bottom to show a small portion of her midriff. a loose black satin necktie hangs down the center of her white shirt. on her lower body, she wears a dark olive-green leather mini-skirt adorned with metallic grommets, paired with black lace-up thigh-high boots visible at the bottom left. the setting is a dimly lit indoor pub or restaurant booth constructed from dark, polished wood with curved, carved armrests. behind her, the background features dark, aged wooden paneling and a window framed in peeling dark green paint with brass railings and dark glass that faintly reflects warm interior lights. harsh, direct on-camera flash illuminates the subject, creating bright specular highlights on her skin, white shirt, and leather jacket while casting sharp shadows onto the wood behind her. the photograph exhibits the raw, candid quality of a night-time snapshot with natural digital sensor grain and a shallow depth of field. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/152314601",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1d0a906f-bf3d-4fbf-b82c-4c0bd76ee9c2/original=true/1d0a906f-bf3d-4fbf-b82c-4c0bd76ee9c2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153160032",
+      "title": "Civitai prompt 153160032",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Opulent maximalist fine-art editorial portrait blending hyper-detailed semi-realistic digital oil painting and haute-couture museum photography, East-meets-West Baroque Gothic Wa-Rococo fashion staged at ground level on a dark glossy lacquered hardwood floor scattered with fallen crimson petals, camera low near the reflective wooden floorboards at medium-wide distance so the towering antique gold-leaf folding screen frames her richly above and around. A delicate ethereal young East Asian woman with pale matte porcelain skin, wispy straight jet-black bangs, long sleek face-framing black hair locks, smoky muted vermilion-red eye makeup, tiny beauty marks beneath her eye, and softly parted muted coral-red lips. Her black hair is gathered into an ornate updo crowned with an antique cream ruffled lace Rococo headdress, rust-red silk rosette flowers, tarnished gold hairpins, and long cascading antique gold and crimson beaded chandelier earrings. She wears an extraordinarily ornate maximalist Victorian-meets-Japanese kimono couture gown: fitted matte charcoal-black floral brocade bodice and puff sleeves with antique ivory lace ruffles, clustered rust-red and dusty-blue fabric rosettes, tarnished gold filigree tassels, tangled antique pearl and gemstone necklaces, layered black-and-vermilion Japanese floral kimono obi brocade panels, and an expansive billowing waterfall of faded ivory-cream jacquard satin and vintage lace skirts spreading wide across the floor. Widescreen painterly low-angle composition: reclining half-back against antique black-and-vermilion brocade silk cushions on the dark lacquered floor enveloped in oceans of antique ivory lace ruffles, she raises one graceful lace-sleeved arm softly near her temple with long slender fingers curving delicately, eyes half-closed looking lazily toward the camera with parted lips in decadent classical fine-art sensuality. Directly behind her towers a massive weathered antique gold-leaf Japanese byobu folding screen with visible vertical panel seams and aged patina, painted with sweeping matte-black lacquer curving water waves and pale ivory cherry blossom branches on the upper left, and a huge faded vermilion-red peony with deep muted teal leaves on the right. Cluttered antique lacquered wooden boxes, stacked vintage books, and ornate dark curiosities flank the far left and right edges.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153160032",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0dcade18-6715-4810-afee-81c2cf625e57/original=true/0dcade18-6715-4810-afee-81c2cf625e57.jpeg",
+      "model": "loxsUtopicWorldKrea2_v30Quants_int8",
+      "model_version_ids": [
+        3079753,
+        3340169
+      ],
+      "width": 1536,
+      "height": 1024,
+      "seed": 539852615341850,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260849+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "46f2866f1b0617021a15295c8bd0ce40c03416c20b5bac780201fe757f5077ef",
+      "prompt_ar": "صورة افتتاحية فخمة للفنون الجميلة تمزج بين الرسم الزيتي الرقمي شبه الواقعي المفصل للغاية والتصوير الفوتوغرافي لمتحف الأزياء الراقية، حيث يلتقي الشرق والغرب مع أزياء الباروك القوطية وا-روكوكو التي تم عرضها على مستوى الأرض على أرضية من الخشب الصلب المطلي اللامع الداكن والمتناثرة مع بتلات قرمزية متساقطة، وكاميرا منخفضة بالقرب من ألواح الأرضية الخشبية العاكسة على مسافة متوسطة واسعة، لذا فإن الشاشة الشاهقة القابلة للطي ذات أوراق الذهب العتيقة تؤطرها بشكل غني فوقها وحولها. امرأة شرق آسيوية شابة أثيرية حساسة ذات بشرة خزفية شاحبة غير لامعة، وغرة ناعمة مستقيمة سوداء اللون، وخصلات شعر سوداء طويلة وأنيقة تحيط بوجهها، ومكياج عيون أحمر قرمزي صامت، وعلامات جمال صغيرة تحت عينها، وشفاه حمراء مرجانية صامتة متباعدة بهدوء. تم تجميع شعرها الأسود في تسريحة محدثة مزخرفة متوجة بغطاء رأس روكوكو من الدانتيل ذو الكشكشة باللون الكريمي العتيق، وزهور وردية من الحرير الأحمر الصدأ، ودبابيس شعر ذهبية مشوهة، وأقراط ثريا طويلة من الذهب العتيق والمطرز بالقرمزي. إنها ترتدي ثوبًا مزخرفًا بشكل غير عادي على الطراز الفيكتوري مع الكيمونو الياباني: صديري مزين بالزهور باللون الأسود الفحمي غير اللامع وأكمام منتفخة مع كشكشة من الدانتيل العاجي العتيق، وريدات من القماش الأحمر الصدأ والأزرق المغبر، وشرابات مخرمة ذهبية مشوهة، وقلادات متشابكة من اللؤلؤ والأحجار الكريمة العتيقة، وألواح كيمونو أوبي مطرزة من الزهور اليابانية باللونين الأسود والقرمزي، وقلادة متشابكة من اللؤلؤ والأحجار الكريمة. شلال متدفق ممتد من ساتان الجاكار باللون الكريمي العاجي الباهت وتنانير الدانتيل العتيقة المنتشرة على نطاق واسع على الأرض. تركيبة تصويرية منخفضة الزاوية: مستلقية على نصف ظهرها على وسائد حريرية مطرزة باللونين الأسود والقرمزي على الأرضية المطلية بالورنيش الداكن المغطاة بمحيطات من كشكشة الدانتيل العاجي العتيق، وترفع ذراعًا رشيقة بأكمام من الدانتيل بالقرب من صدغها بأصابع طويلة نحيلة منحنية بلطف، وعينان نصف مغلقتين تنظران بتكاسل نحو الكاميرا بشفاه مفتوحة في شهوانية الفنون الجميلة الكلاسيكية المنحلة. خلف أبراجها مباشرة شاشة بيوبو يابانية عتيقة ضخمة قابلة للطي من أوراق الذهب مع طبقات عمودية مرئية وعتاج قديم، مطلية بموجات مائية منحنية مطلية بورنيش أسود غير لامع وأغصان أزهار الكرز العاجية الشاحبة في الجزء العلوي الأيسر، وفاوانيا ضخمة بلون قرمزي أحمر مع أوراق البط البري الصامتة العميقة على اليمين. تحيط الصناديق الخشبية المطلية العتيقة والكتب القديمة المكدسة والفضول الداكن المزخرف بالحواف اليسرى واليمنى القصوى.",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:34Z",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153160032 fashion ai-image-prompts opulent maximalist fine-art editorial portrait blending hyper-detailed semi-realistic digital oil painting and haute-couture museum photography, east-meets-west baroque gothic wa-rococo fashion staged at ground level on a dark glossy lacquered hardwood floor scattered with fallen crimson petals, camera low near the reflective wooden floorboards at medium-wide distance so the towering antique gold-leaf folding screen frames her richly above and around. a delicate ethereal young east asian woman with pale matte porcelain skin, wispy straight jet-black bangs, long sleek face-framing black hair locks, smoky muted vermilion-red eye makeup, tiny beauty marks beneath her eye, and softly parted muted coral-red lips. her black hair is gathered into an ornate updo crowned with an antique cream ruffled lace rococo headdress, rust-red silk rosette flowers, tarnished gold hairpins, and long cascading antique gold and crimson beaded chandelier earrings. she wears an extraordinarily ornate maximalist victorian-meets-japanese kimono couture gown: fitted matte charcoal-black floral brocade bodice and puff sleeves with antique ivory lace ruffles, clustered rust-red and dusty-blue fabric rosettes, tarnished gold filigree tassels, tangled antique pearl and gemstone necklaces, layered black-and-vermilion japanese floral kimono obi brocade panels, and an expansive billowing waterfall of faded ivory-cream jacquard satin and vintage lace skirts spreading wide across the floor. widescreen painterly low-angle composition: reclining half-back against antique black-and-vermilion brocade silk cushions on the dark lacquered floor enveloped in oceans of antique ivory lace ruffles, she raises one graceful lace-sleeved arm softly near her temple with long slender fingers curving delicately, eyes half-closed looking lazily toward the camera with parted lips in decadent classical fine-art sensuality. directly behind her towers a massive weathered antique gold-leaf japanese byobu folding screen with visible vertical panel seams and aged patina, painted with sweeping matte-black lacquer curving water waves and pale ivory cherry blossom branches on the upper left, and a huge faded vermilion-red peony with deep muted teal leaves on the right. cluttered antique lacquered wooden boxes, stacked vintage books, and ornate dark curiosities flank the far left and right edges. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153160032",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0dcade18-6715-4810-afee-81c2cf625e57/original=true/0dcade18-6715-4810-afee-81c2cf625e57.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153160019",
+      "title": "Civitai prompt 153160019",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Opulent maximalist fine-art editorial portrait blending hyper-detailed semi-realistic digital oil painting and haute-couture museum photography, East-meets-West Baroque Gothic Wa-Rococo fashion staged at ground level on a dark glossy lacquered hardwood floor scattered with fallen crimson petals, camera low near the reflective wooden floorboards at medium-wide distance so the towering antique gold-leaf folding screen frames her richly above and around. A delicate ethereal young East Asian woman with pale matte porcelain skin, wispy straight jet-black bangs, long sleek face-framing black hair locks, smoky muted vermilion-red eye makeup, tiny beauty marks beneath her eye, and softly parted muted coral-red lips. Her black hair is gathered into an ornate updo crowned with an antique cream ruffled lace Rococo headdress, rust-red silk rosette flowers, tarnished gold hairpins, and long cascading antique gold and crimson beaded chandelier earrings. She wears an extraordinarily ornate maximalist Victorian-meets-Japanese kimono couture gown: fitted matte charcoal-black floral brocade bodice and puff sleeves with antique ivory lace ruffles, clustered rust-red and dusty-blue fabric rosettes, tarnished gold filigree tassels, tangled antique pearl and gemstone necklaces, layered black-and-vermilion Japanese floral kimono obi brocade panels, and an expansive billowing waterfall of faded ivory-cream jacquard satin and vintage lace skirts spreading wide across the floor. Seated sideways on the glossy wooden floorboards framed by her sprawling lace and floral kimono skirts, she holds a single lush fresh deep-vermilion peony blossom delicately close to her collarbone and jawline with slender ringed fingers, tilting her head softly toward the flower while glancing sideways directly at the viewer with a secretive, captivating, subtly sultry expression. Directly behind her towers a massive weathered antique gold-leaf Japanese byobu folding screen with visible vertical panel seams and aged patina, painted with sweeping matte-black lacquer curving water waves and pale ivory cherry blossom branches on the upper left, and a huge faded vermilion-red peony with deep muted teal leaves on the right. Cluttered antique lacquered wooden boxes, stacked vintage books, and ornate dark curiosities flank the far left and right edges.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153160019",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f3b3f525-acf9-460d-a981-39c7150a86b4/original=true/f3b3f525-acf9-460d-a981-39c7150a86b4.jpeg",
+      "model": "loxsUtopicWorldKrea2_v30Quants_int8",
+      "model_version_ids": [
+        3079753,
+        3340169
+      ],
+      "width": 1152,
+      "height": 1440,
+      "seed": 677238297224870,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260878+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b0b0112e0f723940ed2f51058ff16271b51bc9d6bed43527bb9c6fbe04edf6de",
+      "prompt_ar": "صورة افتتاحية فخمة للفنون الجميلة تمزج بين الرسم الزيتي الرقمي شبه الواقعي المفصل للغاية والتصوير الفوتوغرافي لمتحف الأزياء الراقية، حيث يلتقي الشرق والغرب مع أزياء الباروك القوطية وا-روكوكو التي تم عرضها على مستوى الأرض على أرضية من الخشب الصلب المطلي اللامع الداكن والمتناثرة مع بتلات قرمزية متساقطة، وكاميرا منخفضة بالقرب من ألواح الأرضية الخشبية العاكسة على مسافة متوسطة واسعة، لذا فإن الشاشة الشاهقة القابلة للطي ذات أوراق الذهب العتيقة تؤطرها بشكل غني فوقها وحولها. امرأة شرق آسيوية شابة أثيرية حساسة ذات بشرة خزفية شاحبة غير لامعة، وغرة ناعمة مستقيمة سوداء اللون، وخصلات شعر سوداء طويلة وأنيقة تحيط بوجهها، ومكياج عيون أحمر قرمزي صامت، وعلامات جمال صغيرة تحت عينها، وشفاه حمراء مرجانية صامتة متباعدة بهدوء. تم تجميع شعرها الأسود في تسريحة محدثة مزخرفة متوجة بغطاء رأس روكوكو من الدانتيل ذو الكشكشة باللون الكريمي العتيق، وزهور وردية من الحرير الأحمر الصدأ، ودبابيس شعر ذهبية مشوهة، وأقراط ثريا طويلة من الذهب العتيق والمطرز بالقرمزي. إنها ترتدي ثوبًا مزخرفًا بشكل غير عادي على الطراز الفيكتوري مع الكيمونو الياباني: صديري مزين بالزهور باللون الأسود الفحمي غير اللامع وأكمام منتفخة مع كشكشة من الدانتيل العاجي العتيق، وريدات من القماش الأحمر الصدأ والأزرق المغبر، وشرابات مخرمة ذهبية مشوهة، وقلادات متشابكة من اللؤلؤ والأحجار الكريمة العتيقة، وألواح كيمونو أوبي مطرزة من الزهور اليابانية باللونين الأسود والقرمزي، وقلادة متشابكة من اللؤلؤ والأحجار الكريمة. شلال متدفق ممتد من ساتان الجاكار باللون الكريمي العاجي الباهت وتنانير الدانتيل العتيقة المنتشرة على نطاق واسع على الأرض. تجلس بشكل جانبي على ألواح الأرضية الخشبية اللامعة التي يحيط بها الدانتيل المترامي الأطراف وتنورات الكيمونو الزهرية، وهي تحمل زهرة الفاوانيا الطازجة المورقة العميقة بالقرب من عظمة الترقوة وخط الفك بأصابعها الحلقية النحيلة، وتميل رأسها بهدوء نحو الزهرة بينما تنظر بشكل جانبي مباشرة إلى المشاهد بتعبير سري وآسر ومثير بمهارة. خلف أبراجها مباشرة شاشة بيوبو يابانية عتيقة ضخمة قابلة للطي من أوراق الذهب مع طبقات عمودية مرئية وعتاج قديم، مطلية بموجات مائية منحنية مطلية بورنيش أسود غير لامع وأغصان أزهار الكرز العاجية الشاحبة في الجزء العلوي الأيسر، وفاوانيا ضخمة بلون قرمزي أحمر مع أوراق البط البري الصامتة العميقة على اليمين. تحيط الصناديق الخشبية المطلية العتيقة والكتب القديمة المكدسة والفضول الداكن المزخرف بالحواف اليسرى واليمنى القصوى.",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:34Z",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153160019 fashion ai-image-prompts opulent maximalist fine-art editorial portrait blending hyper-detailed semi-realistic digital oil painting and haute-couture museum photography, east-meets-west baroque gothic wa-rococo fashion staged at ground level on a dark glossy lacquered hardwood floor scattered with fallen crimson petals, camera low near the reflective wooden floorboards at medium-wide distance so the towering antique gold-leaf folding screen frames her richly above and around. a delicate ethereal young east asian woman with pale matte porcelain skin, wispy straight jet-black bangs, long sleek face-framing black hair locks, smoky muted vermilion-red eye makeup, tiny beauty marks beneath her eye, and softly parted muted coral-red lips. her black hair is gathered into an ornate updo crowned with an antique cream ruffled lace rococo headdress, rust-red silk rosette flowers, tarnished gold hairpins, and long cascading antique gold and crimson beaded chandelier earrings. she wears an extraordinarily ornate maximalist victorian-meets-japanese kimono couture gown: fitted matte charcoal-black floral brocade bodice and puff sleeves with antique ivory lace ruffles, clustered rust-red and dusty-blue fabric rosettes, tarnished gold filigree tassels, tangled antique pearl and gemstone necklaces, layered black-and-vermilion japanese floral kimono obi brocade panels, and an expansive billowing waterfall of faded ivory-cream jacquard satin and vintage lace skirts spreading wide across the floor. seated sideways on the glossy wooden floorboards framed by her sprawling lace and floral kimono skirts, she holds a single lush fresh deep-vermilion peony blossom delicately close to her collarbone and jawline with slender ringed fingers, tilting her head softly toward the flower while glancing sideways directly at the viewer with a secretive, captivating, subtly sultry expression. directly behind her towers a massive weathered antique gold-leaf japanese byobu folding screen with visible vertical panel seams and aged patina, painted with sweeping matte-black lacquer curving water waves and pale ivory cherry blossom branches on the upper left, and a huge faded vermilion-red peony with deep muted teal leaves on the right. cluttered antique lacquered wooden boxes, stacked vintage books, and ornate dark curiosities flank the far left and right edges. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153160019",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f3b3f525-acf9-460d-a981-39c7150a86b4/original=true/f3b3f525-acf9-460d-a981-39c7150a86b4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153038237",
+      "title": "Civitai prompt 153038237",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece,best quality,amazing quality,very aesthetic,high resolution,ultra-detailed,absurdres,digital media,detailed,realistic volumetric lighting,newest,abstract background,very detailed,high quality,solo,upper body,close-up,portrait,medium shot,closed eyes,nightcrawler,marvel,x-men,male,human,two-tone_hair,multicolored_hair,hair_behind_ear,black_hair,yellow,short_hair,clenched_teeth,colored_sclera,red_sclera,colored_skin,blue_skin,hood,pointy_ears,1boy,femboy,earrings,tube top,pink tube top,flat chest,arms up,sweat,blush,steamy,hot,simple background,black background,harada takehito,kotteri,himukai yuuji,digital art,surreal,depth of field,dynamic composition,4k,8k,Ultra HD,hdr,pixel art,lifnob <lora:pixelart:1> <lora:ppw_v7_Animv4:0.6> <lora:Bongfill-guy90-IllustriousV101:0.7> <lora:wide_shot_il_1_d32:0.5> <lora:nightcrawlerMarvel_v1:0.8>",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153038237",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9ebdaa20-ea2d-4745-90d8-f93ea913f0c7/original=true/9ebdaa20-ea2d-4745-90d8-f93ea913f0c7.jpeg",
+      "model": "hyphoriaIlluNAI_v002",
+      "model_version_ids": [
+        1454408,
+        1582690,
+        1646995,
+        1652667,
+        2460956,
+        2862490,
+        3467258
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 7590276672771068000,
+      "negative_prompt": "shota,loli,child,kid,aged down,little,watermark,artist_name,signature,url,patreon_username,patreon_logo,patreon_reward,patreon_link,patreon_url,bad quality,worst quality,worst detail,text,english_text,japanese_text,chinese_text,watermark,sketch,censor,censored,artifacts,easynegative,embedding:Illustrious/style/lazyneg , embedding:Illustrious/style/ILXLneg , embedding:Illustrious/style/neghand",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260890+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f427ad9c0724f200fe3bf77043f12571176e95e320cc85bb7545acb940d8b412",
+      "prompt_ar": "تحفة، أفضل جودة، جودة مذهلة، جمالية للغاية، دقة عالية، فائقة التفاصيل، سخافات، الوسائط الرقمية، مفصلة، إضاءة حجمية واقعية، الأحدث، خلفية مجردة، مفصلة جدًا، جودة عالية، منفرد، الجزء العلوي من الجسم، لقطة مقربة، صورة شخصية، لقطة متوسطة، مغلق عيون،الزاحف الليلي،مارفل،x-الرجال،ذكر،بشري،شعر ثنائي اللون،شعر متعدد الألوان،شعر_خلف الأذن،شعر_أسود،أصفر،شعر_قصير،أسنان مشدودة،صلبة_ملونة،صلبة_حمراء،بشرة_ملونة،بشرة_زرقاء،قلنسوة،آذان_مدببة،1صبي،فيمبوي،أقراط،أنبوب علوي،توب علوي وردي،مسطح صدر، ذراعان، عرق، أحمر خدود، مشبع بالبخار، ساخن، خلفية بسيطة، خلفية سوداء، هارادا تاكيهيتو، كوتيري، هيموكاي يوجي، فن رقمي، سريالي، عمق المجال، تكوين ديناميكي، 4k، 8k، Ultra HD، HDR، فن البكسل، ليفنوب <lora:pixelart:1> <lora:ppw_v7_Animv4:0.6> <lora:Bongfill-guy90-IllustriousV101:0.7> <lora:wide_shot_il_1_d32:0.5> <lora:nightcrawlerMarvel_v1:0.8>",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:34Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153038237 image ai-image-prompts masterpiece,best quality,amazing quality,very aesthetic,high resolution,ultra-detailed,absurdres,digital media,detailed,realistic volumetric lighting,newest,abstract background,very detailed,high quality,solo,upper body,close-up,portrait,medium shot,closed eyes,nightcrawler,marvel,x-men,male,human,two-tone_hair,multicolored_hair,hair_behind_ear,black_hair,yellow,short_hair,clenched_teeth,colored_sclera,red_sclera,colored_skin,blue_skin,hood,pointy_ears,1boy,femboy,earrings,tube top,pink tube top,flat chest,arms up,sweat,blush,steamy,hot,simple background,black background,harada takehito,kotteri,himukai yuuji,digital art,surreal,depth of field,dynamic composition,4k,8k,ultra hd,hdr,pixel art,lifnob <lora:pixelart:1> <lora:ppw_v7_animv4:0.6> <lora:bongfill-guy90-illustriousv101:0.7> <lora:wide_shot_il_1_d32:0.5> <lora:nightcrawlermarvel_v1:0.8> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153038237",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9ebdaa20-ea2d-4745-90d8-f93ea913f0c7/original=true/9ebdaa20-ea2d-4745-90d8-f93ea913f0c7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153038228",
+      "title": "Civitai prompt 153038228",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece,best quality,amazing quality,very aesthetic,high resolution,ultra-detailed,absurdres,digital media,detailed,realistic volumetric lighting,newest,abstract background,very detailed,high quality,solo,upper body,close-up,portrait,medium shot,closed eyes,kizuna_ai_(1st_costume),virtual_youtuber,kizuna_ai_inc.,human,hair_ornament,straight_hair,hair_bow,pink_hairband,short_hair,closed_mouth,symbol-shaped_pupils,blue_eyes,striped_bowtie,black_bowtie,head_tilt,pink_ribbon,1girl,earrings,tube top,pink tube top,large breasts,arms up,sweat,blush,steamy,hot,simple background,black background,harada takehito,kotteri,himukai yuuji,digital art,surreal,depth of field,dynamic composition,4k,8k,Ultra HD,hdr,pixel art,lifnob <lora:pixelart:1> <lora:ppw_v7_Animv4:0.6> <lora:Bongfill-guy90-IllustriousV101:0.7> <lora:wide_shot_il_1_d32:0.5>",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153038228",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e29490f6-757c-40bc-b851-ce2ddfbfa518/original=true/e29490f6-757c-40bc-b851-ce2ddfbfa518.jpeg",
+      "model": "hyphoriaIlluNAI_v002",
+      "model_version_ids": [
+        1454408,
+        1582690,
+        1646995,
+        1652667,
+        2460956,
+        2862490
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 6841539111480164000,
+      "negative_prompt": "shota,loli,child,kid,aged down,little,watermark,artist_name,signature,url,patreon_username,patreon_logo,patreon_reward,patreon_link,patreon_url,bad quality,worst quality,worst detail,text,english_text,japanese_text,chinese_text,watermark,sketch,censor,censored,artifacts,easynegative,embedding:Illustrious/style/lazyneg , embedding:Illustrious/style/ILXLneg , embedding:Illustrious/style/neghand",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260900+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c6cfc5545c3af56379a868f8dbfc99ead37f49c015d58c7f8b08c9a6c54bcddb",
+      "prompt_ar": "تحفة، أفضل جودة، جودة مذهلة، جمالية للغاية، دقة عالية، فائقة التفاصيل، سخافات، الوسائط الرقمية، مفصلة، إضاءة حجمية واقعية، الأحدث، خلفية مجردة، مفصلة جدًا، جودة عالية، منفرد، الجزء العلوي من الجسم، لقطة مقربة، صورة شخصية، لقطة متوسطة، مغلق عيون،kizuna_ai_(الزي_الأول)،virtual_youtuber،kizuna_ai_inc.،إنسان،زخرفة_الشعر،شعر_مستقيم،شعر_فيونكة،عصابة_شعر_وردية،شعر_قصير،فم_مغلق،تلاميذ على شكل رمز،عيون زرقاء،ربطة عنق مخططة،ربطة عنق سوداء،إمالة الرأس،شريط_وردي،فتاة واحدة،أقراط،أنبوب أعلى، أنبوب علوي وردي، ثديين كبيرين، ذراعين لأعلى، عرق، أحمر الخدود، مشبع بالبخار، ساخن، خلفية بسيطة، خلفية سوداء، هارادا تاكيهيتو، كوتيري، هيموكاي يوجي، فن رقمي، سريالي، عمق المجال، تكوين ديناميكي، 4k، 8k، Ultra HD، HDR، فن البكسل، ليفنوب <lora:pixelart:1> <lora:ppw_v7_Animv4:0.6> <lora:Bongfill-guy90-IllustiousV101:0.7> <lora:wide_shot_il_1_d32:0.5>",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:35Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153038228 image ai-image-prompts masterpiece,best quality,amazing quality,very aesthetic,high resolution,ultra-detailed,absurdres,digital media,detailed,realistic volumetric lighting,newest,abstract background,very detailed,high quality,solo,upper body,close-up,portrait,medium shot,closed eyes,kizuna_ai_(1st_costume),virtual_youtuber,kizuna_ai_inc.,human,hair_ornament,straight_hair,hair_bow,pink_hairband,short_hair,closed_mouth,symbol-shaped_pupils,blue_eyes,striped_bowtie,black_bowtie,head_tilt,pink_ribbon,1girl,earrings,tube top,pink tube top,large breasts,arms up,sweat,blush,steamy,hot,simple background,black background,harada takehito,kotteri,himukai yuuji,digital art,surreal,depth of field,dynamic composition,4k,8k,ultra hd,hdr,pixel art,lifnob <lora:pixelart:1> <lora:ppw_v7_animv4:0.6> <lora:bongfill-guy90-illustriousv101:0.7> <lora:wide_shot_il_1_d32:0.5> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153038228",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e29490f6-757c-40bc-b851-ce2ddfbfa518/original=true/e29490f6-757c-40bc-b851-ce2ddfbfa518.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153038225",
+      "title": "Civitai prompt 153038225",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece,best quality,amazing quality,very aesthetic,high resolution,ultra-detailed,absurdres,digital media,detailed,realistic volumetric lighting,newest,abstract background,very detailed,high quality,solo,upper body,close-up,portrait,medium shot,closed eyes,leah_(stardew_valley),stardew_valley,human,hair_over_shoulder,messy_hair,tying_hair,red_hair,low-braided_long_hair,closed_mouth,one_eye_closed,purple_eyes,collared_shirt,head_tilt,1girl,earrings,tube top,pink tube top,large breasts,arms up,sweat,blush,steamy,hot,simple background,black background,harada takehito,kotteri,himukai yuuji,digital art,surreal,depth of field,dynamic composition,4k,8k,Ultra HD,hdr,pixel art,lifnob <lora:pixelart:1> <lora:ppw_v7_Animv4:0.6> <lora:Bongfill-guy90-IllustriousV101:0.7> <lora:wide_shot_il_1_d32:0.5>",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153038225",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/857f1026-c44c-431d-bcfa-4d48bcd0bc49/original=true/857f1026-c44c-431d-bcfa-4d48bcd0bc49.jpeg",
+      "model": "hyphoriaIlluNAI_v002",
+      "model_version_ids": [
+        1454408,
+        1582690,
+        1646995,
+        1652667,
+        2460956,
+        2862490
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1385372276988818400,
+      "negative_prompt": "shota,loli,child,kid,aged down,little,watermark,artist_name,signature,url,patreon_username,patreon_logo,patreon_reward,patreon_link,patreon_url,bad quality,worst quality,worst detail,text,english_text,japanese_text,chinese_text,watermark,sketch,censor,censored,artifacts,easynegative,embedding:Illustrious/style/lazyneg , embedding:Illustrious/style/ILXLneg , embedding:Illustrious/style/neghand",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260910+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "eab7bf5a0d8e9bb01769bce6b0cd2d7dea24a3bf013752ac15dbbd2253f40abf",
+      "prompt_ar": "تحفة، أفضل جودة، جودة مذهلة، جمالية للغاية، دقة عالية، فائقة التفاصيل، سخافات، الوسائط الرقمية، مفصلة، إضاءة حجمية واقعية، الأحدث، خلفية مجردة، مفصلة جدًا، جودة عالية، منفرد، الجزء العلوي من الجسم، لقطة مقربة، صورة شخصية، لقطة متوسطة، مغلق عيون،leah_(stardew_valley)،stardew_valley،بشري،شعر_فوق_الكتف،شعر_فوضوي،ربط_شعر،شعر_أحمر،شعر_طويل_منخفض_مضفر،فم_مغلق،عين_واحدة_مغلقة،عيون_أرجوانية،قميص بقبة، إمالة_الرأس،فتاة واحدة،أقراط،توب علوي،توب أنبوب وردي،صدور كبيرة،أذرع فوق، عرق، أحمر خدود، مشبع بالبخار، حار، خلفية بسيطة، خلفية سوداء، هارادا تاكيهيتو، كوتيري، هيموكاي يوجي، فن رقمي، سريالي، عمق المجال، تكوين ديناميكي، 4k، 8k، Ultra HD، HDR، فن البكسل، ليفنوب <lora:pixelart:1> <lora:ppw_v7_Animv4:0.6> <lora:Bongfill-guy90-IllustiousV101:0.7> <lora:wide_shot_il_1_d32:0.5>",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:35Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153038225 image ai-image-prompts masterpiece,best quality,amazing quality,very aesthetic,high resolution,ultra-detailed,absurdres,digital media,detailed,realistic volumetric lighting,newest,abstract background,very detailed,high quality,solo,upper body,close-up,portrait,medium shot,closed eyes,leah_(stardew_valley),stardew_valley,human,hair_over_shoulder,messy_hair,tying_hair,red_hair,low-braided_long_hair,closed_mouth,one_eye_closed,purple_eyes,collared_shirt,head_tilt,1girl,earrings,tube top,pink tube top,large breasts,arms up,sweat,blush,steamy,hot,simple background,black background,harada takehito,kotteri,himukai yuuji,digital art,surreal,depth of field,dynamic composition,4k,8k,ultra hd,hdr,pixel art,lifnob <lora:pixelart:1> <lora:ppw_v7_animv4:0.6> <lora:bongfill-guy90-illustriousv101:0.7> <lora:wide_shot_il_1_d32:0.5> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153038225",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/857f1026-c44c-431d-bcfa-4d48bcd0bc49/original=true/857f1026-c44c-431d-bcfa-4d48bcd0bc49.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153159530",
+      "title": "Civitai prompt 153159530",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "2D hand-drawn anime illustration in the style of Studio Ghibli and Howl's Moving Castle, dynamic cinematic three-quarter angle from near the tracks. A bustling, lively vintage steampunk urban railway station at late golden sunset transitioning into early evening. Ornate cast-iron arches, brick city buildings with distant clock towers, copper pipes, faint airships in the warm sunset sky, and glowing vintage gas streetlamps already lit along the stone platform, casting soft amber light. On the right foreground of the platform, facing diagonally toward the incoming train so her joyful face and bright blue eyes are clearly visible in three-quarter profile, a cute little child, a young girl with chestnut brown hair, bangs, and a simple worn knitted cardigan, scarf, and modest everyday trousers, enthusiastically waves one hand directly at the arriving locomotive. Right beside her sits a small playful scruffy tan-and-brown mixed-breed mutt dog with messy tousled fur, left ear standing upright and right ear folded down, and a white tip on its tail, gazing excitedly up at the approaching train. Pulling into the station along the tracks on the left is an intricate fantastical steampunk steam locomotive with gleaming brass boilers, exposed copper pipes, large clockwork gears, and glowing amber headlamps, billowing thick clouds of warm white steam. Further down the crowded platform, a uniformed stationmaster holds up a red signal flag, surrounded by passengers with suitcases and porters pushing wooden luggage carts. Traditional flat cel-shaded characters with crisp delicate lineart, hand-painted gouache and watercolor background, rich atmospheric depth, 2000s anime aesthetic, heartwarming nostalgic mood.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153159530",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/455c9904-5b58-45aa-bfdb-829cdc4016ec/original=true/455c9904-5b58-45aa-bfdb-829cdc4016ec.jpeg",
+      "model_version_ids": [
+        3352534
+      ],
+      "width": 1344,
+      "height": 768,
+      "seed": 786553164,
+      "negative_prompt": "3d render, photorealistic, CGI, looking away from train, facing away from tracks, back turned to camera, symmetrical dog ears, empty platform, modern train, plastic skin, harsh neon lighting, blurry faces, distorted hands, extra fingers, low resolution, watermark, text",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260935+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9bb90b36b56dcc20f574173b83ce93e9772d2ad6f552292bb1323771c6b7c4b4",
+      "prompt_ar": "رسم توضيحي للرسوم المتحركة ثنائي الأبعاد مرسوم يدويًا بأسلوب Studio Ghibli وقلعة Howl's Moving Castle، زاوية سينمائية ديناميكية بثلاثة أرباع من بالقرب من المسارات. محطة سكة حديد حضرية صاخبة وحيوية قديمة الطراز في وقت متأخر من غروب الشمس الذهبي وتنتقل إلى وقت مبكر من المساء. أقواس مزخرفة من الحديد الزهر، ومباني مدينة من الطوب مع أبراج ساعة بعيدة، وأنابيب نحاسية، ومناطيد خافتة في سماء غروب الشمس الدافئة، ومصابيح شوارع غازية عتيقة متوهجة مضاءة بالفعل على طول المنصة الحجرية، تلقي ضوءًا كهرمانيًا ناعمًا. في المقدمة اليمنى للمنصة، في مواجهة قطرية نحو القطار القادم، بحيث يمكن رؤية وجهها البهيج وعينيها الزرقاوين اللامعتين بوضوح في صورة جانبية ثلاثية الأرباع، هناك طفلة صغيرة لطيفة، وفتاة صغيرة ذات شعر بني كستنائي، وغرة، وسترة صوفية محبوكة بسيطة، ووشاح، وسروال يومي متواضع، تلوح بحماس بيد واحدة مباشرة نحو القاطرة القادمة. بجانبها مباشرة يجلس كلب صغير مختلط اللون أسمر وبني مع فراء أشعث فوضوي، وأذنه اليسرى واقفة في وضع مستقيم وأذنه اليمنى مطوية لأسفل، وطرف أبيض على ذيله، وهو يحدق بحماس في القطار الذي يقترب. يتم الدخول إلى المحطة على طول المسارات الموجودة على اليسار وهي قاطرة بخارية خيالية معقدة Steampunk مع غلايات نحاسية لامعة وأنابيب نحاسية مكشوفة وتروس كبيرة تعمل بالساعة ومصابيح أمامية كهرمانية متوهجة تتصاعد منها سحب كثيفة من البخار الأبيض الدافئ. وعلى مسافة أبعد من المنصة المزدحمة، يرفع مدير المحطة الذي يرتدي الزي الرسمي علم الإشارة الحمراء، ويحيط به الركاب الذين يحملون حقائب سفر والحمالون الذين يدفعون عربات الأمتعة الخشبية. شخصيات مظللة تقليدية مسطحة مع خطوط خطية دقيقة وواضحة، وخلفية مرسومة يدويًا بألوان الغواش والألوان المائية، وعمق جوي غني، وجماليات الرسوم المتحركة في العقد الأول من القرن الحادي والعشرين، ومزاج حنين دافئ.",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:35Z",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153159530 architecture ai-image-prompts 2d hand-drawn anime illustration in the style of studio ghibli and howl's moving castle, dynamic cinematic three-quarter angle from near the tracks. a bustling, lively vintage steampunk urban railway station at late golden sunset transitioning into early evening. ornate cast-iron arches, brick city buildings with distant clock towers, copper pipes, faint airships in the warm sunset sky, and glowing vintage gas streetlamps already lit along the stone platform, casting soft amber light. on the right foreground of the platform, facing diagonally toward the incoming train so her joyful face and bright blue eyes are clearly visible in three-quarter profile, a cute little child, a young girl with chestnut brown hair, bangs, and a simple worn knitted cardigan, scarf, and modest everyday trousers, enthusiastically waves one hand directly at the arriving locomotive. right beside her sits a small playful scruffy tan-and-brown mixed-breed mutt dog with messy tousled fur, left ear standing upright and right ear folded down, and a white tip on its tail, gazing excitedly up at the approaching train. pulling into the station along the tracks on the left is an intricate fantastical steampunk steam locomotive with gleaming brass boilers, exposed copper pipes, large clockwork gears, and glowing amber headlamps, billowing thick clouds of warm white steam. further down the crowded platform, a uniformed stationmaster holds up a red signal flag, surrounded by passengers with suitcases and porters pushing wooden luggage carts. traditional flat cel-shaded characters with crisp delicate lineart, hand-painted gouache and watercolor background, rich atmospheric depth, 2000s anime aesthetic, heartwarming nostalgic mood. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153159530",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/455c9904-5b58-45aa-bfdb-829cdc4016ec/original=true/455c9904-5b58-45aa-bfdb-829cdc4016ec.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153159802",
+      "title": "Civitai prompt 153159802",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Haunting dreamlike oil painting with cinematic silhouette, distressed surface and a restrained teal and viridian palette. An old-fashioned deep-sea diver in a round brass helmet and heavy dark suit wades toward the viewer through still shallow water, trailing a thick black hose behind him. The helmet window is completely dark. He is centered, occupying one third of the image height. A colossal soft coral-pink sun sits directly behind the helmet, partly swallowed by turbulent sea-green fog. Faint masts of a wrecked ship emerge from layered washes of petroleum blue and black. Scarlet-pink light ripples across his black reflection in the foreground. Thick impasto on the helmet, scraped paint, dry-brush marks, salt-like abrasions, dripping stains, dark corners framing the bright water.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153159802",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c6c518ce-591e-4017-962f-8072520545ea/original=true/c6c518ce-591e-4017-962f-8072520545ea.jpeg",
+      "model": "Krea-2-Turbo-Diffusers",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1024,
+      "seed": 20261222,
+      "negative_prompt": "Title: (Teal) deep-sea diver\nAssisted by: Claude Sonnet 5.6 high\nInspired by @LumaRift work https://civitai.red/images/152401204",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260950+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "7592ee99b781ceed6c8260cf046981b7a154d456d195276f1e74d56ec29b7d6f",
+      "prompt_ar": "لوحة زيتية ساحرة تشبه الحلم مع صورة ظلية سينمائية وسطح متعثر ولوحة ألوان زرقاء وخضراء مقيدة. غواص من أعماق البحار من الطراز القديم يرتدي خوذة نحاسية مستديرة وبدلة داكنة ثقيلة يتجه نحو المشاهد عبر المياه الضحلة، ويجر خلفه خرطومًا أسود سميكًا. نافذة الخوذة مظلمة تمامًا. يتم توسيطه، ويحتل ثلث ارتفاع الصورة. توجد شمس وردية مرجانية ناعمة هائلة خلف الخوذة مباشرة، يبتلعها ضباب البحر الأخضر المضطرب جزئيًا. تظهر الصواري الباهتة للسفينة المحطمة من طبقات من اللون الأزرق النفطي والأسود. يتموج الضوء الوردي القرمزي عبر انعكاسه الأسود في المقدمة. طلاء سميك على الخوذة، طلاء مكشط، علامات فرشاة جافة، سحجات تشبه الملح، بقع متساقطة، زوايا داكنة تؤطر المياه الساطعة.",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:35Z",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153159802 fashion ai-image-prompts haunting dreamlike oil painting with cinematic silhouette, distressed surface and a restrained teal and viridian palette. an old-fashioned deep-sea diver in a round brass helmet and heavy dark suit wades toward the viewer through still shallow water, trailing a thick black hose behind him. the helmet window is completely dark. he is centered, occupying one third of the image height. a colossal soft coral-pink sun sits directly behind the helmet, partly swallowed by turbulent sea-green fog. faint masts of a wrecked ship emerge from layered washes of petroleum blue and black. scarlet-pink light ripples across his black reflection in the foreground. thick impasto on the helmet, scraped paint, dry-brush marks, salt-like abrasions, dripping stains, dark corners framing the bright water. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153159802",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c6c518ce-591e-4017-962f-8072520545ea/original=true/c6c518ce-591e-4017-962f-8072520545ea.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153159799",
+      "title": "Civitai prompt 153159799",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Surreal mixed-media painting, weathered poster texture, expressionist brushwork, monochrome mustard and ochre composition. A tall black stag with vast branching antlers stands facing the viewer in shallow mirror water, small within an immense hazy sky. Its antlers cut a sharp silhouette against an enormous matte black sun ringed by a ragged burnt orange halo. Body painted as a nearly solid dark shape with subtle traces of rust and olive along the chest and neck. Legs dissolve into golden fog. Vague dead trees appear briefly in washes of raw sienna and then melt into abstraction. The elongated reflection fills the lower half, sliced by thin ripples of bright yellow light. Ink splatters, vertical scratches, dragged pigment, gravity drips, rough paper grain, heavy shadow in both lower corners.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153159799",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9be1731a-7378-42f9-b0a0-c48e5ec4ae55/original=true/9be1731a-7378-42f9-b0a0-c48e5ec4ae55.jpeg",
+      "model": "Krea-2-Turbo-Diffusers",
+      "model_version_ids": [],
+      "width": 1024,
+      "height": 1024,
+      "seed": 20261222,
+      "negative_prompt": "Title: (Ochre) stag under a black sun\nAssisted by: Claude Sonnet 5.6 high\nInspired by @LumaRift work https://civitai.red/images/152401204",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-23T20:45:28.260965+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c5159ae1d9cd80fa3e38bc6d291a73cc40602047cde7afc54ee781c4056e2cea",
+      "prompt_ar": "لوحة سريالية متعددة الوسائط، نسيج ملصق متقلب، فرشاة تعبيرية، خردل أحادي اللون وتركيبة مغرة. يقف أيل أسود طويل القامة بقرون متفرعة كبيرة في مواجهة المشاهد في مياه مرآة ضحلة، صغيرًا داخل سماء ضبابية هائلة. تقطع قرونها صورة ظلية حادة مقابل شمس سوداء غير لامعة ضخمة تحيط بها هالة برتقالية محترقة. تم رسم الجسم على شكل شبه صلب داكن مع وجود آثار دقيقة من الصدأ والزيتون على طول الصدر والرقبة. تذوب الأرجل في الضباب الذهبي. تظهر الأشجار الميتة الغامضة لفترة وجيزة في غسلات من السيينا الخام ثم تذوب في التجريد. يملأ الانعكاس المطول النصف السفلي، مقسمًا إلى شرائح بتموجات رقيقة من الضوء الأصفر الساطع. تناثر الحبر، والخدوش الرأسية، والأصباغ المسحوبة، وقطرات الجاذبية، وحبيبات الورق الخشنة، والظل الثقيل في كلا الزاويتين السفليتين.",
+      "translation_status": "translated",
+      "translated_at": "2026-12-23T20:45:35Z",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153159799 image ai-image-prompts surreal mixed-media painting, weathered poster texture, expressionist brushwork, monochrome mustard and ochre composition. a tall black stag with vast branching antlers stands facing the viewer in shallow mirror water, small within an immense hazy sky. its antlers cut a sharp silhouette against an enormous matte black sun ringed by a ragged burnt orange halo. body painted as a nearly solid dark shape with subtle traces of rust and olive along the chest and neck. legs dissolve into golden fog. vague dead trees appear briefly in washes of raw sienna and then melt into abstraction. the elongated reflection fills the lower half, sliced by thin ripples of bright yellow light. ink splatters, vertical scratches, dragged pigment, gravity drips, rough paper grain, heavy shadow in both lower corners. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153159799",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9be1731a-7378-42f9-b0a0-c48e5ec4ae55/original=true/9be1731a-7378-42f9-b0a0-c48e5ec4ae55.jpeg"
+        }
       ]
     }
   ],
-  "generated_at": "2026-12-23T10:23:49.357974+00:00",
-  "prompt_count": 4707,
+  "generated_at": "2026-12-23T20:45:36.668904+00:00",
+  "prompt_count": 4720,
   "translation": {
     "language": "ar",
-    "translated_count": 0,
+    "translated_count": 29,
     "skipped_count": 4683,
-    "failed_count": 24,
-    "updated_at": "2026-12-23T10:23:48Z"
+    "failed_count": 8,
+    "updated_at": "2026-12-23T20:45:35Z"
   }
 }
