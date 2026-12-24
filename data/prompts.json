@@ -5713,7 +5713,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-32c856af4821",
@@ -5783,7 +5783,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-3e1458fb343e",
@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -218506,15 +218506,821 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4a49875b-4be0-44e3-aa4a-2144d194412b/original=true/4a49875b-4be0-44e3-aa4a-2144d194412b.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-153264236",
+      "title": "Civitai prompt 153264236",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "detailed picture, realistic, ultra-realistic photo of Beautiful swedish college woman, platinum blonde short ponytail, gorgeous very super cute face, sweet, small upturned nose, adorable, realistic seemless tanned skin, blue eyes, shy smile, perfect white teeth, perfect female athletic body, large shoulders, tanned skin, wearing a white long-sleeve button-up blouse, white collar visible, small pastel pink ribbon tied neatly at the collar, dark grey pleated plaid skirt, black over-the-knee socks, classic dark academia fashion, Victorian university library, sunshine from outside window, atmosphere refined and calm, cinematic composition, captured with 85mm f1.4 lens, natural color grading, fine-art photography, masterpiece photography, highres, best quality, highly detailed, cinematic still, Expressiveh, masterpiece, high quality, realistic, raw lighting, detailed, warm colors, photorealistic, realistic skin texture, natural skin, natural lighting, photographic, DSLR photo, realistic proportions, subtle imperfections",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153264236",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e3cffccc-d4a9-4ce3-9640-86f66e8ef8e7/original=true/e3cffccc-d4a9-4ce3-9640-86f66e8ef8e7.jpeg",
+      "model_version_ids": [
+        3072332,
+        3371723
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 915102428,
+      "negative_prompt": "nudity, nsfw",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072617+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b658af0da5837a6798b8813e4f8c3b4f730649dc08d99a38fc4d1831b7450fe5",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153264236 food ai-image-prompts detailed picture, realistic, ultra-realistic photo of beautiful swedish college woman, platinum blonde short ponytail, gorgeous very super cute face, sweet, small upturned nose, adorable, realistic seemless tanned skin, blue eyes, shy smile, perfect white teeth, perfect female athletic body, large shoulders, tanned skin, wearing a white long-sleeve button-up blouse, white collar visible, small pastel pink ribbon tied neatly at the collar, dark grey pleated plaid skirt, black over-the-knee socks, classic dark academia fashion, victorian university library, sunshine from outside window, atmosphere refined and calm, cinematic composition, captured with 85mm f1.4 lens, natural color grading, fine-art photography, masterpiece photography, highres, best quality, highly detailed, cinematic still, expressiveh, masterpiece, high quality, realistic, raw lighting, detailed, warm colors, photorealistic, realistic skin texture, natural skin, natural lighting, photographic, dslr photo, realistic proportions, subtle imperfections civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153264236",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e3cffccc-d4a9-4ce3-9640-86f66e8ef8e7/original=true/e3cffccc-d4a9-4ce3-9640-86f66e8ef8e7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153264231",
+      "title": "Civitai prompt 153264231",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "(masterpiece, best quality, newest, absurdres, ultra detailed), Calm lofi scene, cinematic fashion portrait of a mysterious woman wearing an intricately patterned silver metallic hooded garment, the entire fabric covered in delicate luminous calligraphic motifs. She leans forward slightly in a powerful, intense pose, one arm raised beside her face, wearing an ornate reflective silver metallic glove/armor. A jeweled forehead chain with tiny pearls frames her face beneath the hood. Pale luminous skin, piercing icy-blue eyes, dramatic black smoky makeup, glossy dark lips, fierce hypnotic expression. Deep black background, cold blue-silver lighting, strong rim light, subtle atmospheric haze, high contrast chiaroscuro, shimmering metallic reflections, surreal futuristic Middle Eastern-inspired couture, mysterious dark fantasy aesthetic, ultra-detailed textures, cinematic photography, shallow depth of field, volumetric lighting, 85mm lens, photorealistic, high fashion editorial, 9:16 vertical composition",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153264231",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/428a7c29-f13a-4e18-91af-e31d6f4072f5/original=true/428a7c29-f13a-4e18-91af-e31d6f4072f5.jpeg",
+      "model": "Muse by Stable Yogi Krea2 V4.5 Civ INT4-ConvRot C98",
+      "model_version_ids": [
+        3519072
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 2510770893,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072661+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "074ef92a3b9edff283028480b2e0fe6312bc74608707908c9adc0c6b72321d64",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153264231 fashion ai-image-prompts (masterpiece, best quality, newest, absurdres, ultra detailed), calm lofi scene, cinematic fashion portrait of a mysterious woman wearing an intricately patterned silver metallic hooded garment, the entire fabric covered in delicate luminous calligraphic motifs. she leans forward slightly in a powerful, intense pose, one arm raised beside her face, wearing an ornate reflective silver metallic glove/armor. a jeweled forehead chain with tiny pearls frames her face beneath the hood. pale luminous skin, piercing icy-blue eyes, dramatic black smoky makeup, glossy dark lips, fierce hypnotic expression. deep black background, cold blue-silver lighting, strong rim light, subtle atmospheric haze, high contrast chiaroscuro, shimmering metallic reflections, surreal futuristic middle eastern-inspired couture, mysterious dark fantasy aesthetic, ultra-detailed textures, cinematic photography, shallow depth of field, volumetric lighting, 85mm lens, photorealistic, high fashion editorial, 9:16 vertical composition civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153264231",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/428a7c29-f13a-4e18-91af-e31d6f4072f5/original=true/428a7c29-f13a-4e18-91af-e31d6f4072f5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-143725605",
+      "title": "Civitai prompt 143725605",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ElfinSmooth,\n1girl, mature face, cheekbones, grey elf girl, elf ears, girl grey skin, white hair, short hair, side part french bob, messy hair, white eyebrows, big beautiful eyes, blue eyes, skinny, medium round breasts, slender, dark blue top, looking at viewer, full lips, jawline, \nmoody lighting, cinematic, sharp focus, 2.5D style, semi-realistic anime",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/143725605",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6139f118-e6de-4cef-854a-67aba2356363/original=true/6139f118-e6de-4cef-854a-67aba2356363.jpeg",
+      "model_version_ids": [
+        2963582,
+        3002110,
+        3108424,
+        3116043,
+        3122029
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1173494447,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, chromatic aberration, bad anatomy, bad hands, extra fingers, missing fingers, deformed, ugly, watermark, text, logo, signature, cartoon, 3d, doll, plastic, oversaturated, bright, cheerful, smiling, studio lighting, clean background",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072677+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8ebde8c12678dcb57eea56b71fada555ea41b4f4819148b8251c332726592f63",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 143725605 image ai-image-prompts elfinsmooth, 1girl, mature face, cheekbones, grey elf girl, elf ears, girl grey skin, white hair, short hair, side part french bob, messy hair, white eyebrows, big beautiful eyes, blue eyes, skinny, medium round breasts, slender, dark blue top, looking at viewer, full lips, jawline, moody lighting, cinematic, sharp focus, 2.5d style, semi-realistic anime civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/143725605",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6139f118-e6de-4cef-854a-67aba2356363/original=true/6139f118-e6de-4cef-854a-67aba2356363.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-143725603",
+      "title": "Civitai prompt 143725603",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "ElfinSmooth, @FlatColorElfs_by_UdEv, ArsMovieStill, @starcat,\n1girl, mature face, cheekbones, grey elf girl, elf ears, girl grey skin, white hair, short hair, side part french bob, messy hair, white eyebrows, big beautiful eyes, blue eyes, skinny, medium round breasts, slender, dark blue top, looking at viewer, full lips, jawline, \nmoody lighting, cinematic, sharp focus, 2.5D style, semi-realistic anime",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/143725603",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c282f71f-9e74-4928-9603-20d21c72e875/original=true/c282f71f-9e74-4928-9603-20d21c72e875.jpeg",
+      "model_version_ids": [
+        2963582,
+        3002110,
+        3108424,
+        3116043,
+        3122029,
+        3163307
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 1372916177,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, chromatic aberration, bad anatomy, bad hands, extra fingers, missing fingers, deformed, ugly, watermark, text, logo, signature, cartoon, 3d, doll, plastic, oversaturated, bright, cheerful, smiling, studio lighting, clean background",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072689+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "4779e5546aa78a02461191e5c637c3a366cb5f98b80118f373069320b43f7ed9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 143725603 image ai-image-prompts elfinsmooth, @flatcolorelfs_by_udev, arsmoviestill, @starcat, 1girl, mature face, cheekbones, grey elf girl, elf ears, girl grey skin, white hair, short hair, side part french bob, messy hair, white eyebrows, big beautiful eyes, blue eyes, skinny, medium round breasts, slender, dark blue top, looking at viewer, full lips, jawline, moody lighting, cinematic, sharp focus, 2.5d style, semi-realistic anime civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/143725603",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c282f71f-9e74-4928-9603-20d21c72e875/original=true/c282f71f-9e74-4928-9603-20d21c72e875.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153264187",
+      "title": "Civitai prompt 153264187",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "cinematic lighting, using Fujifilm X30, shallow depth of field, low angle shot, low res, analog film style photo dreamy soft focus, analog film aesthetic, Cinematic color grading, tones, minimalist composition, shallow depth of field, dramatic lighting, A Photograph of a person's face captured in a striking profile view, angled diagonally across the frame. The subject's face is oriented toward the right side, showing a closed eye, a defined nose with a subtle ring piercing in the nostril, softly parted lips. The overall mood is intimate, contemplative, enhanced by a dreamlike softness that blurs the sharp edges of the silhouette.The composition is heavily dominated by a powerful play of light, shadow, casting most of the surrounding space into deep obscurity. A soft, directional light source illuminates the bridge of the nose, the cheekbone, the upper lip, creating a gentle gradient that transitions smoothly into absolute darkness. The diagonal tilt of the head adds a dynamic yet peaceful rhythm to the visual structure.The color palette is strictly monochrome, relying entirely on black, white, a rich mid-tone spectrum of grays. This lack of color removes any real-world distractions, forcing the viewer to focus entirely on the emotional weight, abstract beauty of the forms. The stark contrast between the bright highlights on the skin, the pitch-black background creates a classic fine-art aesthetic. The texture of the image is defined by a heavy, atmospheric film grain that blankets the entire shot. This grainy quality gives the image an organic, tactile feel, reminiscent of traditional analog photography. While the skin texture appears smooth beneath the light, the soft-focus effect overlays a hazy, ethereal blur along the edges of the profile, blending the subject seamlessly into the shadows. The framing is an extreme close-up shot that tightly crops the subject's face, completely eliminating any environmental context or background details. Positioned closely on the left, center of the frame, the face emerges directly from a dense black void that fills the entire right margin. This tight, restrictive framing enhances the sense of privacy, draws immediate focus to the subtle facial features",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153264187",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13ccaa24-b640-453f-92ba-e214c21eaeaa/original=true/13ccaa24-b640-453f-92ba-e214c21eaeaa.jpeg",
+      "model": "Realism by Stable Yogi Krea2 V3.5 Extended Civ INT8-ConvRot C96",
+      "model_version_ids": [
+        3498735
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 2798896377,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072721+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "fdf5fd0feef6fc0d6e4e9e4b0c459b049d1c3b45b83b72cf4a96f471ea3bbfdc",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153264187 image ai-image-prompts cinematic lighting, using fujifilm x30, shallow depth of field, low angle shot, low res, analog film style photo dreamy soft focus, analog film aesthetic, cinematic color grading, tones, minimalist composition, shallow depth of field, dramatic lighting, a photograph of a person's face captured in a striking profile view, angled diagonally across the frame. the subject's face is oriented toward the right side, showing a closed eye, a defined nose with a subtle ring piercing in the nostril, softly parted lips. the overall mood is intimate, contemplative, enhanced by a dreamlike softness that blurs the sharp edges of the silhouette.the composition is heavily dominated by a powerful play of light, shadow, casting most of the surrounding space into deep obscurity. a soft, directional light source illuminates the bridge of the nose, the cheekbone, the upper lip, creating a gentle gradient that transitions smoothly into absolute darkness. the diagonal tilt of the head adds a dynamic yet peaceful rhythm to the visual structure.the color palette is strictly monochrome, relying entirely on black, white, a rich mid-tone spectrum of grays. this lack of color removes any real-world distractions, forcing the viewer to focus entirely on the emotional weight, abstract beauty of the forms. the stark contrast between the bright highlights on the skin, the pitch-black background creates a classic fine-art aesthetic. the texture of the image is defined by a heavy, atmospheric film grain that blankets the entire shot. this grainy quality gives the image an organic, tactile feel, reminiscent of traditional analog photography. while the skin texture appears smooth beneath the light, the soft-focus effect overlays a hazy, ethereal blur along the edges of the profile, blending the subject seamlessly into the shadows. the framing is an extreme close-up shot that tightly crops the subject's face, completely eliminating any environmental context or background details. positioned closely on the left, center of the frame, the face emerges directly from a dense black void that fills the entire right margin. this tight, restrictive framing enhances the sense of privacy, draws immediate focus to the subtle facial features civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153264187",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/13ccaa24-b640-453f-92ba-e214c21eaeaa/original=true/13ccaa24-b640-453f-92ba-e214c21eaeaa.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153264086",
+      "title": "Civitai prompt 153264086",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "long dark-brown-haired girl with pale white skin and green eyes and long bangs, she wears mascara and black eyeshadow and has earrings and freckles,\nwearing black and gold mecha armor, black exoskeleton, label: (PSYCORP:2), holding massive futuristic mage trident-staff, armored long skirt,\nfull body, dynamic pose, action pose,\nvisual effects, magic yellow particles, space station, science fiction,\ntraditional media, linear hatching, dramatic cinematic lighting,\n<lora:butterbunnyanima:0.8>, bu113rbunnys1l3, pastel color,\nmasterpiece, best quality, highres, <lora:Turbo-ANIMA-v4.7:1>,",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153264086",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/134074f8-b8fc-476d-850a-7ea48340b079/original=true/134074f8-b8fc-476d-850a-7ea48340b079.jpeg",
+      "model": "CC-DreamIsland 2.9b v2",
+      "model_version_ids": [
+        3493172,
+        3501133,
+        3525121
+      ],
+      "width": 832,
+      "height": 1216,
+      "seed": 3920423775,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, lowres, censor,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072750+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "36bff740e0365b2a93264e14fe2cd6a5537e6aceaa0eb2cb4f7dabfade02c3e6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153264086 image ai-image-prompts long dark-brown-haired girl with pale white skin and green eyes and long bangs, she wears mascara and black eyeshadow and has earrings and freckles, wearing black and gold mecha armor, black exoskeleton, label: (psycorp:2), holding massive futuristic mage trident-staff, armored long skirt, full body, dynamic pose, action pose, visual effects, magic yellow particles, space station, science fiction, traditional media, linear hatching, dramatic cinematic lighting, <lora:butterbunnyanima:0.8>, bu113rbunnys1l3, pastel color, masterpiece, best quality, highres, <lora:turbo-anima-v4.7:1>, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153264086",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/134074f8-b8fc-476d-850a-7ea48340b079/original=true/134074f8-b8fc-476d-850a-7ea48340b079.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153264073",
+      "title": "Civitai prompt 153264073",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A chic 35-year-old woman with a textured dark brown pixie cut, wearing a crisp white button-up shirt, tailored navy trousers, standing with hands on hips in a professional office environment. photorealistic.., This RAW analog cinematic still photograph features very detailed natural skin textures with pores, folds, wrinkles, natural imperfections, skin pigment variations, evident analog film grain, weak vignetting, lens flares, light glares, realistic reflections, incredibly lifelike natural materials, realistic organics. Out of focus spherical aberrations adds to vintage cinematic photography look, feel. Retro look, feel amplified by cinematic color grading, dramatic lighting, high ISO noise of the Kodak Portra 400 35mm analog film",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153264073",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8d72e478-41a9-433f-8473-e162a6c19628/original=true/8d72e478-41a9-433f-8473-e162a6c19628.jpeg",
+      "model": "Muse by Stable Yogi Krea2 V4.5 Civ INT4-ConvRot C98",
+      "model_version_ids": [
+        3519072
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 3829979937,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072766+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "00d96488be338042933b2ee56fd14c4dc86c0dbad158ad8afb2e3cfd7ce35088",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153264073 image ai-image-prompts a chic 35-year-old woman with a textured dark brown pixie cut, wearing a crisp white button-up shirt, tailored navy trousers, standing with hands on hips in a professional office environment. photorealistic.., this raw analog cinematic still photograph features very detailed natural skin textures with pores, folds, wrinkles, natural imperfections, skin pigment variations, evident analog film grain, weak vignetting, lens flares, light glares, realistic reflections, incredibly lifelike natural materials, realistic organics. out of focus spherical aberrations adds to vintage cinematic photography look, feel. retro look, feel amplified by cinematic color grading, dramatic lighting, high iso noise of the kodak portra 400 35mm analog film civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153264073",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8d72e478-41a9-433f-8473-e162a6c19628/original=true/8d72e478-41a9-433f-8473-e162a6c19628.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153264017",
+      "title": "Civitai prompt 153264017",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Wan"
+      ],
+      "prompt": "A brutally authentic New York Christmas street photograph taken directly within the Rockefeller Center Christmas Tree plaza during the evening rush hour. It is completely nighttime, with a deep black December sky framed by towering limestone Art Deco skyscrapers. The colossal 80-foot Rockefeller Center Christmas Tree dominates the background, its enormous natural evergreen branches extending nearly 45 feet across, densely covered in tens of thousands of multicolored Christmas lights, crowned with a brilliant crystalline star. The entire tree is visible from its massive lower branches to its illuminated crown, towering above thousands of tightly packed tourists. The famous sunken ice-skating rink, gilded statue, American flags, illuminated architectural facades establish the unmistakable location., In the immediate foreground, an exhausted native New Yorker wearing a charcoal wool overcoat, loosened tie, battered leather messenger bag desperately squeezes through the overwhelming crowd to catch his train home. His face is the emotional centerpiece of the photograph: deeply furrowed eyebrows, tired bloodshot eyes, clenched jaw, windburned cheeks, an expression of profound misery, disbelief. His shoulders are twisted sideways between strangers as he anxiously checks his wristwatch., Virtually everyone surrounding him wears red-,-white Santa hats, creating an immense sea of festive red stretching toward the Christmas tree. Ecstatic tourists take selfies, smiling couples block his path, hundreds of smartphones are raised overhead, the crowd is packed shoulder to shoulder with almost no visible walking space. He is the only miserable person in an otherwise joyful Christmas celebration., Photographed from within the crowd at shoulder height with a 24mm wide-angle lens at f/5.6, 1/250 second, ISO 3200. The commuter occupies the lower-left foreground, framed from the waist up, with his frustrated face captured in extraordinary photographic detail. The monumental Christmas tree rises prominently behind him, creating dramatic vertical scale, overwhelming environmental depth., Heavy nighttime snowfall, individual snowflakes illuminated against the black sky by thousands of Christmas lights. Melting snow crystals cling to his eyelashes, damp hair, wool overcoat. Visible clouds of breath drift between tightly packed faces. Authentic skin pores, beard stubble, moisture, fabric fibers, snow accumulating on hundreds of Santa hats., Deep black nighttime shadows, brilliant multicolored Christmas lights, warm golden architectural illumination, restrained cold blue reflections. Natural nighttime exposure with rich blacks, realistic highlight bloom, subtle high-ISO film grain, exceptional photographic realism. No daylight, twilight or bright blue sky. Unstaged documentary street photography capturing the chaotic reality of Christmas in New York City., Thousands of people came to experience the magic of Christmas. One exhausted New Yorker just wants to get home",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153264017",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/05b8683c-8801-49a4-8c69-c3f376029624/original=true/05b8683c-8801-49a4-8c69-c3f376029624.jpeg",
+      "model": "Realism by Stable Yogi Krea2 V3.5 Extended Civ INT8-ConvRot C96",
+      "model_version_ids": [
+        3498735
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 559726542,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072803+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c1c30eed94d19dcca08952a82b7507c16bb608c04eba49753b6fab37d4a3dca1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [
+        "Wan"
+      ],
+      "search_text": "civitai prompt 153264017 image ai-image-prompts a brutally authentic new york christmas street photograph taken directly within the rockefeller center christmas tree plaza during the evening rush hour. it is completely nighttime, with a deep black december sky framed by towering limestone art deco skyscrapers. the colossal 80-foot rockefeller center christmas tree dominates the background, its enormous natural evergreen branches extending nearly 45 feet across, densely covered in tens of thousands of multicolored christmas lights, crowned with a brilliant crystalline star. the entire tree is visible from its massive lower branches to its illuminated crown, towering above thousands of tightly packed tourists. the famous sunken ice-skating rink, gilded statue, american flags, illuminated architectural facades establish the unmistakable location., in the immediate foreground, an exhausted native new yorker wearing a charcoal wool overcoat, loosened tie, battered leather messenger bag desperately squeezes through the overwhelming crowd to catch his train home. his face is the emotional centerpiece of the photograph: deeply furrowed eyebrows, tired bloodshot eyes, clenched jaw, windburned cheeks, an expression of profound misery, disbelief. his shoulders are twisted sideways between strangers as he anxiously checks his wristwatch., virtually everyone surrounding him wears red-,-white santa hats, creating an immense sea of festive red stretching toward the christmas tree. ecstatic tourists take selfies, smiling couples block his path, hundreds of smartphones are raised overhead, the crowd is packed shoulder to shoulder with almost no visible walking space. he is the only miserable person in an otherwise joyful christmas celebration., photographed from within the crowd at shoulder height with a 24mm wide-angle lens at f/5.6, 1/250 second, iso 3200. the commuter occupies the lower-left foreground, framed from the waist up, with his frustrated face captured in extraordinary photographic detail. the monumental christmas tree rises prominently behind him, creating dramatic vertical scale, overwhelming environmental depth., heavy nighttime snowfall, individual snowflakes illuminated against the black sky by thousands of christmas lights. melting snow crystals cling to his eyelashes, damp hair, wool overcoat. visible clouds of breath drift between tightly packed faces. authentic skin pores, beard stubble, moisture, fabric fibers, snow accumulating on hundreds of santa hats., deep black nighttime shadows, brilliant multicolored christmas lights, warm golden architectural illumination, restrained cold blue reflections. natural nighttime exposure with rich blacks, realistic highlight bloom, subtle high-iso film grain, exceptional photographic realism. no daylight, twilight or bright blue sky. unstaged documentary street photography capturing the chaotic reality of christmas in new york city., thousands of people came to experience the magic of christmas. one exhausted new yorker just wants to get home civitai ai-image imported api wan wan",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153264017",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/05b8683c-8801-49a4-8c69-c3f376029624/original=true/05b8683c-8801-49a4-8c69-c3f376029624.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263962",
+      "title": "Civitai prompt 153263962",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A breathtaking, photorealistic artistic masterpiece of a desolate winter landscape, rendered almost entirely in striking, high-contrast greyscale. In the center, an intricately detailed, translucent ice dragon is tightly coiled around the frozen, twisting branches of an ancient, snow-laden oak tree. The dragon's scales are etched with microscopic fractal patterns, catching the pale, monochromatic light of a hidden moon. Snowflakes fall in sharp, hyper-realistic detail, each one a unique geometric marvel suspended in the freezing air. The surrounding forest is a deep, moody charcoal, fading into a stark, blinding white fog. However, breaking the strict monochromatic palette is a single, breathtakingly vivid element: the dragon's internal, crystalline nervous system, glowing with an intense, blinding neon cyan light. This vibrant, electric pink energy pulses through the translucent ice veins, casting sharp, colorful reflections onto the surrounding grey snow and dark bark. The striking contrast between the freezing, desolate winter greyscale and the searing, unnatural neon cyan creates a surreal, captivating atmosphere. Shot on medium format film, 8k resolution, extreme micro-detail, volumetric lighting, ray-traced reflections, cinematic composition.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263962",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c8825a2b-8481-4e01-8c88-685ae555b589/original=true/c8825a2b-8481-4e01-8c88-685ae555b589.jpeg",
+      "model_version_ids": [],
+      "width": 1752,
+      "height": 2336,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072823+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "88a0f7bc0cf2a0d3cdf75cd13c7102237add2f2575f61a82f2daff0d867e0245",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153263962 photography ai-image-prompts a breathtaking, photorealistic artistic masterpiece of a desolate winter landscape, rendered almost entirely in striking, high-contrast greyscale. in the center, an intricately detailed, translucent ice dragon is tightly coiled around the frozen, twisting branches of an ancient, snow-laden oak tree. the dragon's scales are etched with microscopic fractal patterns, catching the pale, monochromatic light of a hidden moon. snowflakes fall in sharp, hyper-realistic detail, each one a unique geometric marvel suspended in the freezing air. the surrounding forest is a deep, moody charcoal, fading into a stark, blinding white fog. however, breaking the strict monochromatic palette is a single, breathtakingly vivid element: the dragon's internal, crystalline nervous system, glowing with an intense, blinding neon cyan light. this vibrant, electric pink energy pulses through the translucent ice veins, casting sharp, colorful reflections onto the surrounding grey snow and dark bark. the striking contrast between the freezing, desolate winter greyscale and the searing, unnatural neon cyan creates a surreal, captivating atmosphere. shot on medium format film, 8k resolution, extreme micro-detail, volumetric lighting, ray-traced reflections, cinematic composition. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263962",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c8825a2b-8481-4e01-8c88-685ae555b589/original=true/c8825a2b-8481-4e01-8c88-685ae555b589.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263966",
+      "title": "Civitai prompt 153263966",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "DRKM4GE, a hauntingly beautiful monochromatic dark fantasy portrait of a fallen angel sitting alone in the middle of an abandoned road, combining cinematic realism, gothic photography, post-apocalyptic aesthetics, emotionally powerful visual storytelling., A beautiful adult woman with delicate facial features, pale skin, her messy platinum-blonde hair gathered into a loose high bun, with delicate strands falling naturally around her face. Her head is bowed, her eyes looking downward, her expression conveying profound sadness, exhaustion, loneliness, quiet vulnerability., She sits directly on the weathered asphalt with her knees drawn toward her chest, her forearms resting across her knees, her gloved hands loosely clasped together. Her posture suggests emotional defeat rather than physical weakness., Two enormous, battered black angel wings emerge naturally from her upper back, extending outward on either side of her body. Their individual feathers are weathered, ragged, uneven, partially broken, with intricate feather textures, subtle silver highlights catching the ambient light., She wears a distressed charcoal-gray oversized shirt with torn sleeves, ripped black jeans with exposed knees, worn fingerless leather gloves, heavily weathered high-top canvas sneakers with dirty white rubber toe caps, loosely tied laces. Fragments of tattered black fabric pool naturally around her on the asphalt., An endless deserted road stretches behind her toward distant barren mountains beneath a heavy overcast sky. The desolate landscape gradually disappears into atmospheric haze, reinforcing the overwhelming sense of isolation., Strictly monochromatic black-,-white palette, deep charcoal shadows, luminous silver-gray highlights, rich intermediate gray tones, dramatic natural chiaroscuro, soft diffused overcast lighting, subtle rim lighting outlining her hair, damaged feathers., Intricate feather structures, realistic fabric folds, distressed canvas textures, weathered leather, natural skin imperfections, individual hair strands, textured asphalt, subtle analog film grain, atmospheric depth of field., Emotionally evocative fine art photography, melancholic gothic beauty, grounded supernatural realism, raw vulnerability, quiet despair, cinematic composition, symmetrical frontal perspective, low camera angle, full-body seated portrait, vertical 2:3 composition",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263966",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7362b7f8-7472-4855-b695-824b7a297b35/original=true/7362b7f8-7472-4855-b695-824b7a297b35.jpeg",
+      "model": "Realism By Stable Yogi Moss V2.5 Extended INT6-W6A8 C97",
+      "model_version_ids": [
+        3505816
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 2988820911,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072852+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "508756e124b8891150ee25aa1924259b24267fbbfa4fbbf1ee1ec85f7a32cddf",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153263966 photography ai-image-prompts drkm4ge, a hauntingly beautiful monochromatic dark fantasy portrait of a fallen angel sitting alone in the middle of an abandoned road, combining cinematic realism, gothic photography, post-apocalyptic aesthetics, emotionally powerful visual storytelling., a beautiful adult woman with delicate facial features, pale skin, her messy platinum-blonde hair gathered into a loose high bun, with delicate strands falling naturally around her face. her head is bowed, her eyes looking downward, her expression conveying profound sadness, exhaustion, loneliness, quiet vulnerability., she sits directly on the weathered asphalt with her knees drawn toward her chest, her forearms resting across her knees, her gloved hands loosely clasped together. her posture suggests emotional defeat rather than physical weakness., two enormous, battered black angel wings emerge naturally from her upper back, extending outward on either side of her body. their individual feathers are weathered, ragged, uneven, partially broken, with intricate feather textures, subtle silver highlights catching the ambient light., she wears a distressed charcoal-gray oversized shirt with torn sleeves, ripped black jeans with exposed knees, worn fingerless leather gloves, heavily weathered high-top canvas sneakers with dirty white rubber toe caps, loosely tied laces. fragments of tattered black fabric pool naturally around her on the asphalt., an endless deserted road stretches behind her toward distant barren mountains beneath a heavy overcast sky. the desolate landscape gradually disappears into atmospheric haze, reinforcing the overwhelming sense of isolation., strictly monochromatic black-,-white palette, deep charcoal shadows, luminous silver-gray highlights, rich intermediate gray tones, dramatic natural chiaroscuro, soft diffused overcast lighting, subtle rim lighting outlining her hair, damaged feathers., intricate feather structures, realistic fabric folds, distressed canvas textures, weathered leather, natural skin imperfections, individual hair strands, textured asphalt, subtle analog film grain, atmospheric depth of field., emotionally evocative fine art photography, melancholic gothic beauty, grounded supernatural realism, raw vulnerability, quiet despair, cinematic composition, symmetrical frontal perspective, low camera angle, full-body seated portrait, vertical 2:3 composition civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263966",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7362b7f8-7472-4855-b695-824b7a297b35/original=true/7362b7f8-7472-4855-b695-824b7a297b35.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263868",
+      "title": "Civitai prompt 153263868",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Unpolished candid indoor photo of a 26-year-old woman standing barefoot on the worn concrete steps of a dimly lit, chilly apartment stairwell late at night. Wearing only a loose, thin white cotton tank top, sleep shorts, she cradles a tiny, scruffy stray kitten gently against her bare collarbone with both hands to keep it warm, looking down at it with a quiet, tender smile. Behind her on the landing sits an empty soggy cardboard box next to an old painted radiator. Harsh, unflattering overhead hallway bulb light casting soft shadows, peeling green paint on the walls, authentic everyday imperfection, natural grain., This RAW analog cinematic still photograph features very detailed natural skin textures with pores, folds, wrinkles, natural imperfections, skin pigment variations, evident analog film grain, weak vignetting, lens flares, light glares, realistic reflections, incredibly lifelike natural materials, realistic organics. Out of focus spherical aberrations adds to vintage cinematic photography look, feel. Retro look, feel amplified by cinematic color grading, dramatic lighting, high ISO noise of the Kodak Portra 400 35mm analog film",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263868",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/75b3059a-0d9b-433e-8c23-dc65e1b787b5/original=true/75b3059a-0d9b-433e-8c23-dc65e1b787b5.jpeg",
+      "model": "Muse by Stable Yogi Krea2 V4.5 Civ INT4-ConvRot C98",
+      "model_version_ids": [
+        3519072
+      ],
+      "width": 1024,
+      "height": 1536,
+      "seed": 2574949449,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072871+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2ae166677216c9de11cda445b413ffd2884cbddd196f5a75f2f9725ccc167534",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153263868 image ai-image-prompts unpolished candid indoor photo of a 26-year-old woman standing barefoot on the worn concrete steps of a dimly lit, chilly apartment stairwell late at night. wearing only a loose, thin white cotton tank top, sleep shorts, she cradles a tiny, scruffy stray kitten gently against her bare collarbone with both hands to keep it warm, looking down at it with a quiet, tender smile. behind her on the landing sits an empty soggy cardboard box next to an old painted radiator. harsh, unflattering overhead hallway bulb light casting soft shadows, peeling green paint on the walls, authentic everyday imperfection, natural grain., this raw analog cinematic still photograph features very detailed natural skin textures with pores, folds, wrinkles, natural imperfections, skin pigment variations, evident analog film grain, weak vignetting, lens flares, light glares, realistic reflections, incredibly lifelike natural materials, realistic organics. out of focus spherical aberrations adds to vintage cinematic photography look, feel. retro look, feel amplified by cinematic color grading, dramatic lighting, high iso noise of the kodak portra 400 35mm analog film civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263868",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/75b3059a-0d9b-433e-8c23-dc65e1b787b5/original=true/75b3059a-0d9b-433e-8c23-dc65e1b787b5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153261156",
+      "title": "Civitai prompt 153261156",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "The woman has long, straight brown hair that falls in a single, unbroken flow down her back and over her shoulders. Her hair is parted slightly to the right, with strands softly framing her face. Her eyebrows are naturally arched, and her eyes are wide open, looking directly at the camera with an expression of mild confusion or bewilderment. She holds two peeled bananas, one in each hand, positioned so their stems are near her mouth, partially obscuring it. The bananas’ peels are yellow with some brown spots near the tips, and the inner flesh is pale yellow, visible where the peel is torn open. Her fingernails are painted a bright teal color, and she grips the banana peels with her fingers curled around them. She wears a sleeveless top with a patterned design featuring vertical stripes in shades of brown, orange, and black; the fabric appears to be soft and possibly cotton or a similar material. The background consists of a window with sheer white curtains, allowing diffused daylight to enter. The lighting is even and soft, casting no harsh shadows, illuminating the woman’s face and hands clearly while maintaining a gentle glow on the bananas. The camera angle is head-on, capturing the woman from the chest up, with a shallow depth of field blurring the background into a hazy wash of light and texture. There is no symmetry in the composition, as her hands and the bananas are asymmetrical in placement, creating visual imbalance. The dominant colors in the image are muted: the red of her hair, the yellow of the bananas, and the off-white of the curtains, contrasted by the dark tones of her clothing. The overall style suggests a professional portrait taken indoors with controlled lighting, likely using natural light filtered through the window. The woman’s posture is upright, her arms raised slightly, and her gaze is fixed on the viewer, creating a direct connection. No nudity is present; only her upper torso and hands are visible, and the bananas obscure her mouth and lower face. The image conveys a sense of casual realism, not staged theatricality.",
+      "quality_score": 9.5,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153261156",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/143dc9d6-14f8-406a-8ad6-ca26e028f442/original=true/143dc9d6-14f8-406a-8ad6-ca26e028f442.jpeg",
+      "model": "krea2_turbo_int8_convrot",
+      "model_version_ids": [],
+      "width": 1240,
+      "height": 1896,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072921+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1dd33ddc63ad09050f37a2eeed6e8ebdc4e36f3bd5697c848cad49e449f7c5a6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153261156 image ai-image-prompts the woman has long, straight brown hair that falls in a single, unbroken flow down her back and over her shoulders. her hair is parted slightly to the right, with strands softly framing her face. her eyebrows are naturally arched, and her eyes are wide open, looking directly at the camera with an expression of mild confusion or bewilderment. she holds two peeled bananas, one in each hand, positioned so their stems are near her mouth, partially obscuring it. the bananas’ peels are yellow with some brown spots near the tips, and the inner flesh is pale yellow, visible where the peel is torn open. her fingernails are painted a bright teal color, and she grips the banana peels with her fingers curled around them. she wears a sleeveless top with a patterned design featuring vertical stripes in shades of brown, orange, and black; the fabric appears to be soft and possibly cotton or a similar material. the background consists of a window with sheer white curtains, allowing diffused daylight to enter. the lighting is even and soft, casting no harsh shadows, illuminating the woman’s face and hands clearly while maintaining a gentle glow on the bananas. the camera angle is head-on, capturing the woman from the chest up, with a shallow depth of field blurring the background into a hazy wash of light and texture. there is no symmetry in the composition, as her hands and the bananas are asymmetrical in placement, creating visual imbalance. the dominant colors in the image are muted: the red of her hair, the yellow of the bananas, and the off-white of the curtains, contrasted by the dark tones of her clothing. the overall style suggests a professional portrait taken indoors with controlled lighting, likely using natural light filtered through the window. the woman’s posture is upright, her arms raised slightly, and her gaze is fixed on the viewer, creating a direct connection. no nudity is present; only her upper torso and hands are visible, and the bananas obscure her mouth and lower face. the image conveys a sense of casual realism, not staged theatricality. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153261156",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/143dc9d6-14f8-406a-8ad6-ca26e028f442/original=true/143dc9d6-14f8-406a-8ad6-ca26e028f442.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263719",
+      "title": "Civitai prompt 153263719",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "score_9, score_8_up, score_7_up, very awa, aesthetically pleasing, very aesthetic, masterpiece, best quality, perfect quality, amazing quality, Clean Composition, high quality, good quality, detailed image, high detail, highly detailed, detailed, highres, absurdres, incredibly absurdres, perfect soft lighting, best shadows, shaded, scenery, cinematic, cinematic lighting, volumetric, newest, 2026, in'ei, Chiaroscuro, dark shadows, high contrast, intense highlights.\n<lora:Dorbickmon_(Digimon)_(Krea2)_(AD):1> Dorbickmon, muscular dragon Digimon. \nA high quality high resolution illustrative 8K hyper realistic cel shaded shot of Dorbickmon, muscular dragon Digimon. Digimon style nature background with sky. side view, bent leg, butt.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263719",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8a5ac0cb-176b-48b4-bd23-50210c804176/original=true/8a5ac0cb-176b-48b4-bd23-50210c804176.jpeg",
+      "model": "Stalwart_INT8",
+      "model_version_ids": [
+        3429089,
+        3531839
+      ],
+      "width": 960,
+      "height": 1216,
+      "seed": 2649071539,
+      "negative_prompt": "human, women, human head, human face, breasts, female, female pelvic hair. batman, ironman, ultron. writing, logo, name, title. scared, surprised.",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072935+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c56daf1d1cefd57ff49d2080b5476aec5221fb6456861caefae227c21d876d8f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153263719 photography ai-image-prompts score_9, score_8_up, score_7_up, very awa, aesthetically pleasing, very aesthetic, masterpiece, best quality, perfect quality, amazing quality, clean composition, high quality, good quality, detailed image, high detail, highly detailed, detailed, highres, absurdres, incredibly absurdres, perfect soft lighting, best shadows, shaded, scenery, cinematic, cinematic lighting, volumetric, newest, 2026, in'ei, chiaroscuro, dark shadows, high contrast, intense highlights. <lora:dorbickmon_(digimon)_(krea2)_(ad):1> dorbickmon, muscular dragon digimon. a high quality high resolution illustrative 8k hyper realistic cel shaded shot of dorbickmon, muscular dragon digimon. digimon style nature background with sky. side view, bent leg, butt. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263719",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8a5ac0cb-176b-48b4-bd23-50210c804176/original=true/8a5ac0cb-176b-48b4-bd23-50210c804176.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263649",
+      "title": "Civitai prompt 153263649",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "score_9, score_8_up, score_7_up, very awa, aesthetically pleasing, very aesthetic, masterpiece, best quality, perfect quality, amazing quality, Clean Composition, high quality, good quality, detailed image, high detail, highly detailed, detailed, highres, absurdres, incredibly absurdres, perfect soft lighting, best shadows, shaded, scenery, cinematic, cinematic lighting, volumetric, newest, 2026, in'ei, Chiaroscuro, dark shadows, high contrast, intense highlights.\n<lora:Dorbickmon_(Digimon)_(Krea2)_(AD):1> Dorbickmon, muscular dragon Digimon. \nA high quality high resolution illustrative 8K hyper realistic cel shaded shot of Dorbickmon, muscular dragon Digimon. Digimon style nature background with sky.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263649",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b58d9bac-4fa0-43ca-ad46-6b27a870ad32/original=true/b58d9bac-4fa0-43ca-ad46-6b27a870ad32.jpeg",
+      "model": "Stalwart_INT8",
+      "model_version_ids": [
+        3429089
+      ],
+      "width": 960,
+      "height": 1216,
+      "seed": 3535768449,
+      "negative_prompt": "human, women, human head, human face, breasts, female, female pelvic hair. batman, ironman, ultron. writing, logo, name, title. scared, surprised.",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072947+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "aa846e5deacc71fdc5b96c658e658882c240b02391ba374b0fae457be1529d89",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153263649 photography ai-image-prompts score_9, score_8_up, score_7_up, very awa, aesthetically pleasing, very aesthetic, masterpiece, best quality, perfect quality, amazing quality, clean composition, high quality, good quality, detailed image, high detail, highly detailed, detailed, highres, absurdres, incredibly absurdres, perfect soft lighting, best shadows, shaded, scenery, cinematic, cinematic lighting, volumetric, newest, 2026, in'ei, chiaroscuro, dark shadows, high contrast, intense highlights. <lora:dorbickmon_(digimon)_(krea2)_(ad):1> dorbickmon, muscular dragon digimon. a high quality high resolution illustrative 8k hyper realistic cel shaded shot of dorbickmon, muscular dragon digimon. digimon style nature background with sky. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263649",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b58d9bac-4fa0-43ca-ad46-6b27a870ad32/original=true/b58d9bac-4fa0-43ca-ad46-6b27a870ad32.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263638",
+      "title": "Civitai prompt 153263638",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "score_9, score_8_up, score_7_up, very awa, aesthetically pleasing, very aesthetic, masterpiece, best quality, perfect quality, amazing quality, Clean Composition, high quality, good quality, detailed image, high detail, highly detailed, detailed, highres, absurdres, incredibly absurdres, perfect soft lighting, best shadows, shaded, scenery, cinematic, cinematic lighting, volumetric, newest, 2026, in'ei, Chiaroscuro, dark shadows, high contrast, intense highlights.\n<lora:Dorbickmon_(Digimon)_(Krea2)_(AD):1> Dorbickmon, muscular dragon Digimon. \nA high quality high resolution illustrative 8K hyper realistic cel shaded shot of Dorbickmon, muscular dragon Digimon. Digimon style nature background with sky. lying down on side, bent leg.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263638",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/facbc94d-be2d-406e-a7b6-9b1b25434d41/original=true/facbc94d-be2d-406e-a7b6-9b1b25434d41.jpeg",
+      "model": "Stalwart_INT8",
+      "model_version_ids": [
+        3429089
+      ],
+      "width": 1216,
+      "height": 960,
+      "seed": 3146912554,
+      "negative_prompt": "human, women, human head, human face, breasts, female, female pelvic hair. batman, ironman, ultron. writing, logo, name, title. scared, surprised.",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072959+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "d855b4106e4e012a358b8ce0d22b316e919a0d2695f7d20d38229e35d81ba1a8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153263638 photography ai-image-prompts score_9, score_8_up, score_7_up, very awa, aesthetically pleasing, very aesthetic, masterpiece, best quality, perfect quality, amazing quality, clean composition, high quality, good quality, detailed image, high detail, highly detailed, detailed, highres, absurdres, incredibly absurdres, perfect soft lighting, best shadows, shaded, scenery, cinematic, cinematic lighting, volumetric, newest, 2026, in'ei, chiaroscuro, dark shadows, high contrast, intense highlights. <lora:dorbickmon_(digimon)_(krea2)_(ad):1> dorbickmon, muscular dragon digimon. a high quality high resolution illustrative 8k hyper realistic cel shaded shot of dorbickmon, muscular dragon digimon. digimon style nature background with sky. lying down on side, bent leg. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263638",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/facbc94d-be2d-406e-a7b6-9b1b25434d41/original=true/facbc94d-be2d-406e-a7b6-9b1b25434d41.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153244917",
+      "title": "Civitai prompt 153244917",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A young woman with vibrant, fiery red curly shoulder-length hair stands against a weathered brick wall in an urban alleyway. The sunlight casts a warm glow on her hair, highlighting its bright red hue and the texture of the curls. She wears a gray and black speckled ribbed knit crop top that exposes her midriff and fitted blue jeans with visible stitching and belt loops. Her lips are painted a bold magenta, and she has dark eyeliner and well-defined eyebrows. Her body is turned sideways to the camera, leaning against the wall, with her left arm extended forward, hand resting flat against the wall, fingers slightly spread. Her gaze is direct and confident, with a slight smirk on her lips. The background features a brick wall with some graffiti, including black and white spray-painted designs. To the left, the alleyway stretches into the distance, with a red brick building visible, its windows dimly lit, and a few blurred figures walking along the street. The lighting is natural and bright, suggesting late afternoon or early evening, with shadows cast by the sun creating a contrast between light and dark areas on the wall and the woman's face. The overall atmosphere is urban and edgy, with a focus on the subject's striking appearance and the gritty, textured environment.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153244917",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/46a6692f-ef1e-4710-a370-0f8d244f856d/original=true/46a6692f-ef1e-4710-a370-0f8d244f856d.jpeg",
+      "model": "μKrea2 - Personal Mix",
+      "model_version_ids": [
+        3529924
+      ],
+      "width": 1376,
+      "height": 2048,
+      "seed": 65536,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.072980+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "267443606914aa2e1ca45ce273a4a7b2082d988cb6d66296593c6d46b29ff09f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153244917 architecture ai-image-prompts a young woman with vibrant, fiery red curly shoulder-length hair stands against a weathered brick wall in an urban alleyway. the sunlight casts a warm glow on her hair, highlighting its bright red hue and the texture of the curls. she wears a gray and black speckled ribbed knit crop top that exposes her midriff and fitted blue jeans with visible stitching and belt loops. her lips are painted a bold magenta, and she has dark eyeliner and well-defined eyebrows. her body is turned sideways to the camera, leaning against the wall, with her left arm extended forward, hand resting flat against the wall, fingers slightly spread. her gaze is direct and confident, with a slight smirk on her lips. the background features a brick wall with some graffiti, including black and white spray-painted designs. to the left, the alleyway stretches into the distance, with a red brick building visible, its windows dimly lit, and a few blurred figures walking along the street. the lighting is natural and bright, suggesting late afternoon or early evening, with shadows cast by the sun creating a contrast between light and dark areas on the wall and the woman's face. the overall atmosphere is urban and edgy, with a focus on the subject's striking appearance and the gritty, textured environment. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153244917",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/46a6692f-ef1e-4710-a370-0f8d244f856d/original=true/46a6692f-ef1e-4710-a370-0f8d244f856d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153244915",
+      "title": "Civitai prompt 153244915",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A confident adult woman with short, voluminous, light blonde wavy hair styled in classic retro curls sits upright in a modern armchair with a beige textured fabric seat and backrest, and dark wooden armrests and legs. She wears a tailored dark gray pinstriped suit: a single-breasted blazer with a notched collar, two visible black buttons on the front, and a slightly open jacket revealing a small portion of her chest, paired with matching pinstriped trousers. Her expression is composed and professional, with a neutral, serious demeanor; she has clear blue eyes, well-defined eyebrows, subtle makeup with natural lip color, and a calm, direct gaze fixed forward. She rests her right hand on the chair's armrest, fingers relaxed and slightly curved, while her left arm remains inside the jacket. The background features a large floor-to-ceiling window offering a panoramic view of a densely packed urban cityscape under a bright, clear blue sky, suggesting a high-rise location during daytime. Natural sunlight streams in, casting soft shadows on the walls and floor, highlighting the texture of the suit fabric, the sheen of her skin, and the details of the chair. The overall atmosphere is polished, sophisticated, and professional.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153244915",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dec43d27-f0b3-4ea4-a274-a4cc19955e96/original=true/dec43d27-f0b3-4ea4-a274-a4cc19955e96.jpeg",
+      "model": "μKrea2 - Personal Mix",
+      "model_version_ids": [
+        3529924
+      ],
+      "width": 1376,
+      "height": 2048,
+      "seed": 65536,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.073001+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b77b8c09afca8acb66f9fc81dfc419f5fbccdbf2a37d0177023bd6f137c23f43",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153244915 image ai-image-prompts a confident adult woman with short, voluminous, light blonde wavy hair styled in classic retro curls sits upright in a modern armchair with a beige textured fabric seat and backrest, and dark wooden armrests and legs. she wears a tailored dark gray pinstriped suit: a single-breasted blazer with a notched collar, two visible black buttons on the front, and a slightly open jacket revealing a small portion of her chest, paired with matching pinstriped trousers. her expression is composed and professional, with a neutral, serious demeanor; she has clear blue eyes, well-defined eyebrows, subtle makeup with natural lip color, and a calm, direct gaze fixed forward. she rests her right hand on the chair's armrest, fingers relaxed and slightly curved, while her left arm remains inside the jacket. the background features a large floor-to-ceiling window offering a panoramic view of a densely packed urban cityscape under a bright, clear blue sky, suggesting a high-rise location during daytime. natural sunlight streams in, casting soft shadows on the walls and floor, highlighting the texture of the suit fabric, the sheen of her skin, and the details of the chair. the overall atmosphere is polished, sophisticated, and professional. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153244915",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dec43d27-f0b3-4ea4-a274-a4cc19955e96/original=true/dec43d27-f0b3-4ea4-a274-a4cc19955e96.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153263666",
+      "title": "Civitai prompt 153263666",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "anime screencap,\nscore_9,score_7,score_8,masterpiece,best quality,amazing quality,very aesthetic,highres,incredibly absurdres,detailed fingers,\nmoonlit battlefield, dark storm clouds, purple magic aura, cinematic rim lighting, anime screencap,\n1girl, solo,\nm3g1cul4, very long wavy white hair, floating hair, pale skin, black horns, curled horns, third eye, black sclera, purple eyes, slit pupils, pointy ears, black wings, demon wings, black tail, demon tail, claws, bandages, bandaged lower body, no legs, no feet,\nm3g1cul4_dress, white dress, layered dress, frilled dress,\nfloating, dynamic pose, one hand forward, glowing runes, ribbon, purple energy, narrowed eyes, slight smile, closed mouth,\nlooking at viewer, profile, side view, full body,",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153263666",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2b6b999b-8768-4a14-a096-1a405f5d78c0/original=true/2b6b999b-8768-4a14-a096-1a405f5d78c0.jpeg",
+      "model": "waiANIMA_v10Base10",
+      "model_version_ids": [
+        2983680
+      ],
+      "width": 1200,
+      "height": 1600,
+      "seed": 1278891515,
+      "negative_prompt": "score_3,score_4,score_2,worst quality, lowres, blurry, jpeg artifacts,deformed, mutated, bad anatomy, bad proportions,extra digits, fused fingers, missing fingers, poorly drawn hands,extra legs, three legs, multiple legs, extra limbs, extra feet, bad anatomy, mutated, deformed, (six fingers:1.4), (extra fingers:1.4), \n(extra arms, extra hands, extra legs, extra feet, multiple arms, multiple legs:1.3), three arms, three legs, extra limbs, missing limbs, fused limbs, mutated hands, mutated feet, extra fingers, fused fingers, too many fingers, fewer digits, bad anatomy, twisted torso, disfigured,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-24T20:42:43.073014+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "7308e6ae7713fdc253a03e5374b7754d2ee7d014b68cb1c29e60093694167ce3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153263666 image ai-image-prompts anime screencap, score_9,score_7,score_8,masterpiece,best quality,amazing quality,very aesthetic,highres,incredibly absurdres,detailed fingers, moonlit battlefield, dark storm clouds, purple magic aura, cinematic rim lighting, anime screencap, 1girl, solo, m3g1cul4, very long wavy white hair, floating hair, pale skin, black horns, curled horns, third eye, black sclera, purple eyes, slit pupils, pointy ears, black wings, demon wings, black tail, demon tail, claws, bandages, bandaged lower body, no legs, no feet, m3g1cul4_dress, white dress, layered dress, frilled dress, floating, dynamic pose, one hand forward, glowing runes, ribbon, purple energy, narrowed eyes, slight smile, closed mouth, looking at viewer, profile, side view, full body, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153263666",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2b6b999b-8768-4a14-a096-1a405f5d78c0/original=true/2b6b999b-8768-4a14-a096-1a405f5d78c0.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-24T10:40:05.494306+00:00",
-  "prompt_count": 4749,
+  "generated_at": "2026-12-24T20:42:47.363496+00:00",
+  "prompt_count": 4767,
   "translation": {
     "language": "ar",
-    "translated_count": 29,
-    "skipped_count": 4712,
-    "failed_count": 8,
-    "updated_at": "2026-12-24T10:40:04Z"
+    "translated_count": 0,
+    "skipped_count": 4741,
+    "failed_count": 26,
+    "updated_at": "2026-12-24T20:42:45Z"
   }
 }
