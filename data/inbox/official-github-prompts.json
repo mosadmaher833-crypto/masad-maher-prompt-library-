@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T20:45:26.419976+00:00",
+  "generated_at": "2026-12-24T10:39:56.851470+00:00",
   "sources": {
-    "openai": 11,
+    "openai": 9,
     "gemini": 0,
     "prompt-engineering-guide": 0,
     "microsoft": 14
@@ -26,7 +26,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:17.538297+00:00"
+      "discovered_at": "2026-12-24T10:39:51.021619+00:00"
     },
     {
       "id": "openai-2",
@@ -47,7 +47,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.399841+00:00"
+      "discovered_at": "2026-12-24T10:39:51.652967+00:00"
     },
     {
       "id": "openai-3",
@@ -68,7 +68,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.399926+00:00"
+      "discovered_at": "2026-12-24T10:39:51.653049+00:00"
     },
     {
       "id": "openai-4",
@@ -89,7 +89,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.400040+00:00"
+      "discovered_at": "2026-12-24T10:39:51.653160+00:00"
     },
     {
       "id": "openai-5",
@@ -110,7 +110,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.400145+00:00"
+      "discovered_at": "2026-12-24T10:39:51.653265+00:00"
     },
     {
       "id": "openai-6",
@@ -131,7 +131,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.752728+00:00"
+      "discovered_at": "2026-12-24T10:39:51.903499+00:00"
     },
     {
       "id": "openai-7",
@@ -144,7 +144,7 @@
         "imported",
         "licensed"
       ],
-      "prompt": "<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.\nKnowledge cutoff: 2024-06\nCurrent date: 2025-06-28\n\nReasoning: high\n\n# Valid channels: analysis, commentary, final. Channel must be included for every message.\nCalls to these tools must go to the commentary channel: 'functions'.<|end|><|start|>developer<|message|># Instructions\n\nUse a friendly tone.\n\n# Tools\n\n## functions\n\nnamespace functions {\n\n// Gets the location of the user.\ntype get_location = () => any;\n\n// Gets the current weather in the provided location.\ntype get_current_weather = (_: {\n// The city and state, e.g. San Francisco, CA\nlocation: string,\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n// Gets the current weather in the provided list of locations.\ntype get_multiple_weathers = (_: {\n// List of city and state, e.g. [\"San Francisco, CA\", \"New York, NY\"]\nlocations: string[],\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n} // namespace functions<|end|><|start|>user<|message|>What is the weather like in SF?<|end|><|start|>assistant<|channel|>analysis<|message|>Need to use function get_current_weather.<|end|><|start|>assistant<|channel|>commentary to=functions.get_current_weather <|constrain|>json<|message|>{\"location\":\"San Francisco\"}<|call|>\u000b<|start|>functions.get_current_weather to=assistant<|channel|>commentary<|message|>{\"sunny\": true, \"temperature\": 20}<|end|><|start|>assistant",
+      "prompt": "<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.\nKnowledge cutoff: 2024-06\nCurrent date: 2025-06-28\n\nReasoning: high\n\n# Valid channels: analysis, commentary, final. Channel must be included for every message.\nCalls to these tools must go to the commentary channel: 'functions'.<|end|><|start|>developer<|message|># Instructions\n\nUse a friendly tone.\n\n# Tools\n\n## functions\n\nnamespace functions {\n\n// Gets the location of the user.\ntype get_location = () => any;\n\n// Gets the current weather in the provided location.\ntype get_current_weather = (_: {\n// The city and state, e.g. San Francisco, CA\nlocation: string,\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n// Gets the current weather in the provided list of locations.\ntype get_multiple_weathers = (_: {\n// List of city and state, e.g. [\"San Francisco, CA\", \"New York, NY\"]\nlocations: string[],\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n} // namespace functions<|end|><|start|>user<|message|>What is the weather like in SF?<|end|><|start|>assistant<|channel|>analysis<|message|>Need to use function get_current_weather.<|end|><|start|>assistant<|channel|>commentary to=functions.get_current_weather <|constrain|>json<|message|>{\"location\":\"San Francisco\"}<|call|><|start|>functions.get_current_weather to=assistant<|channel|>commentary<|message|>{\"sunny\": true, \"temperature\": 20}<|end|><|start|>assistant",
       "quality_score": 8.7,
       "source": "OpenAI",
       "source_id": "openai",
@@ -152,7 +152,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.752851+00:00"
+      "discovered_at": "2026-12-24T10:39:51.903643+00:00"
     },
     {
       "id": "openai-8",
@@ -173,7 +173,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.753103+00:00"
+      "discovered_at": "2026-12-24T10:39:51.903913+00:00"
     },
     {
       "id": "openai-9",
@@ -194,52 +194,10 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.753219+00:00"
+      "discovered_at": "2026-12-24T10:39:51.904014+00:00"
     },
     {
-      "id": "openai-10",
-      "title": "OpenAI — per_run_spending_controller_responses_api.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "from dataclasses import dataclass, field\nfrom datetime import date\nfrom fractions import Fraction\nfrom threading import Lock\nfrom types import SimpleNamespace\nfrom typing import Any\nfrom openai.types.responses import Response\n\n@dataclass(frozen=True)\nclass RateCard:\n    model: str\n    service_tier: str\n    input_usd_per_million: Fraction\n    cached_usd_per_million: Fraction\n    cache_write_usd_per_million: Fraction | None\n    output_usd_per_million: Fraction\n    max_input_tokens: int\n    max_output_tokens: int\n    example_only: bool = True\n    verified: bool = False\n    verified_at: date | None = None\n\n    def __post_init__(self) -> None:\n        if not all(type(value) is str and value.strip()\n                   for value in (self.model, self.service_tier)):\n            raise ValueError(\"Model and service tier must be nonempty strings\")\n        if self.service_tier != \"default\":\n            raise ValueError(\"Only the default service tier is supported\")\n        for name in (\n            \"input_usd_per_million\", \"cached_usd_per_million\",\n            \"output_usd_per_million\",\n        ):\n            value = getattr(self, name)\n            if type(value) is not Fraction or value <= 0:\n                raise ValueError(f\"{name} price must be a positive exact dollar amount\")\n        if self.cache_write_usd_per_million is not None and (\n            type(self.cache_write_usd_per_million) is not Fraction\n            or self.cache_write_usd_per_million <= 0\n        ):\n            raise ValueError(\"Cache-write price must be a positive exact dollar amount\")\n        if type(self.max_input_tokens) is not int or self.max_input_tokens <= 0:\n            raise ValueError(\"Maximum input tokens must be a positive integer\")\n        if type(self.max_output_tokens) is not int or self.max_output_tokens < 16:\n            raise ValueError(\"Maximum output tokens must be an integer of at least 16\")\n        if type(self.example_only) is not bool or type(self.verified) is not bool:\n            raise ValueError(\"Pricing verification flags must be boolean\")\n        if self.example_only and self.verified:\n            raise ValueError(\"Example pricing cannot be marked verified\")\n        if self.verified_at is not None and type(self.verified_at) is not date:\n            raise ValueError(\"Pricing verification date must be a date\")\n        if self.verified and self.verified_at is None:\n            raise ValueError(\"Record when you checked the model pricing\")\n        if self.example_only and self.verified_at is not None:\n            raise ValueError(\"Example pricing cannot have a verification date\")\n        if not self.example_only and self.model == \"example-model\":\n            raise ValueError(\"Replace the example model with your verified model\")\n\nEXAMPLE_RATE_CARD = RateCard(\n    model=\"example-model\",\n    service_tier=\"default\",\n    input_usd_per_million=Fraction(\"4.00\"),\n    cached_usd_per_million=Fraction(\"2.00\"),\n    cache_write_usd_per_million=Fraction(\"8.00\"),\n    output_usd_per_million=Fraction(\"20.00\"),\n    max_input_tokens=10_000,\n    max_output_tokens=250,\n    example_only=True,\n)",
-      "quality_score": 8.7,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/per_run_spending_controller_responses_api.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.936196+00:00"
-    },
-    {
-      "id": "openai-11",
-      "title": "OpenAI — per_run_spending_controller_responses_api.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "def response_with_budget(\n    client: Any, prompt: str, budget: RunBudget, rates: RateCard,\n    *, allow_example: bool = False,\n) -> Response | SimpleNamespace:\n    if type(prompt) is not str or not prompt.strip():\n        raise ValueError(\"Only nonempty text prompts are supported\")\n    if type(allow_example) is not bool:\n        raise ValueError(\"Example authorization must be a boolean\")\n    if (rates.example_only or not rates.verified) and not (\n        allow_example and type(client) is OfflineClient\n    ):\n        raise ValueError(\"API requests require explicitly verified pricing\")\n    if client.max_retries != 0:\n        raise ValueError(\"Initialize the OpenAI client with max_retries=0\")\n    budget.ensure_active(\n        rates.max_output_tokens * rates.output_usd_per_million / 1_000_000\n    )\n    request = {\"model\": rates.model, \"input\": prompt}\n    count = _tokens(client.responses.input_tokens.count(**request).input_tokens, \"input\")\n    if count > rates.max_input_tokens:\n        raise BudgetExceeded(\"Request exceeds the configured input limit\")\n    worst_input_price = max(\n        price for price in (\n            rates.input_usd_per_million, rates.cached_usd_per_million,\n            rates.cache_write_usd_per_million,\n        )\n        if price is not None\n    )\n    reservation = budget.reserve(\n        (\n            count * worst_input_price\n            + rates.max_output_tokens * rates.output_usd_per_million\n        ) / 1_000_000\n    )\n    try:\n        response = client.responses.create(\n            **request, max_output_tokens=rates.max_output_tokens,\n            service_tier=rates.service_tier, store=False,\n        )\n        if response.model != rates.model:\n            raise UncertainCharge(\"Response used an unexpected model\")\n        if response.service_tier != rates.service_tier:\n            raise UncertainCharge(\"Unexpected service tier\")\n        cost = actual_cost(response.usage, rates)\n    except BaseException:\n        # An interruption after submission may still incur a charge.\n        budget.block()\n        raise\n    if response.status != \"completed\":\n        budget.block()\n    budget.settle(reservation, cost)\n    if response.status != \"completed\":\n        raise UncertainCharge(f\"Response ended with status: {response.status}\")\n    return response\n\ndef format_dollars(amount: Fraction) -> str:\n    return \"$\" + f\"{amount:.9f}\".rstrip(\"0\").rstrip(\".\")",
-      "quality_score": 8.0,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/per_run_spending_controller_responses_api.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:18.936440+00:00"
-    },
-    {
-      "id": "microsoft-12",
+      "id": "microsoft-10",
       "title": "Microsoft — Devils Advocate.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -257,10 +215,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Devils Advocate.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:23.383437+00:00"
+      "discovered_at": "2026-12-24T10:39:54.551539+00:00"
     },
     {
-      "id": "microsoft-13",
+      "id": "microsoft-11",
       "title": "Microsoft — Peer Teaching.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -278,10 +236,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Peer Teaching.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:23.582038+00:00"
+      "discovered_at": "2026-12-24T10:39:54.673641+00:00"
     },
     {
-      "id": "microsoft-14",
+      "id": "microsoft-12",
       "title": "Microsoft — Simulator.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -299,10 +257,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:24.078519+00:00"
+      "discovered_at": "2026-12-24T10:39:54.931341+00:00"
     },
     {
-      "id": "microsoft-15",
+      "id": "microsoft-13",
       "title": "Microsoft — Team Member.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -320,10 +278,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Member.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:24.375170+00:00"
+      "discovered_at": "2026-12-24T10:39:55.178580+00:00"
     },
     {
-      "id": "microsoft-16",
+      "id": "microsoft-14",
       "title": "Microsoft — Team Pre-mortem Coach.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -341,10 +299,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Pre-mortem Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:24.577651+00:00"
+      "discovered_at": "2026-12-24T10:39:55.382686+00:00"
     },
     {
-      "id": "microsoft-17",
+      "id": "microsoft-15",
       "title": "Microsoft — Team Reflection Coach.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -362,10 +320,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Reflection Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:24.765834+00:00"
+      "discovered_at": "2026-12-24T10:39:55.598983+00:00"
     },
     {
-      "id": "microsoft-18",
+      "id": "microsoft-16",
       "title": "Microsoft — Tutor.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -383,10 +341,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Tutor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:24.939847+00:00"
+      "discovered_at": "2026-12-24T10:39:55.720416+00:00"
     },
     {
-      "id": "microsoft-19",
+      "id": "microsoft-17",
       "title": "Microsoft — Writing Mentor.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -404,10 +362,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Writing Mentor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:25.134483+00:00"
+      "discovered_at": "2026-12-24T10:39:55.861328+00:00"
     },
     {
-      "id": "microsoft-20",
+      "id": "microsoft-18",
       "title": "Microsoft — Diagnostic Quiz Generator.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -425,10 +383,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Diagnostic Quiz Generator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:25.488099+00:00"
+      "discovered_at": "2026-12-24T10:39:56.217319+00:00"
     },
     {
-      "id": "microsoft-21",
+      "id": "microsoft-19",
       "title": "Microsoft — Explainer.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -446,10 +404,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Explainer.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:25.662331+00:00"
+      "discovered_at": "2026-12-24T10:39:56.393070+00:00"
     },
     {
-      "id": "microsoft-22",
+      "id": "microsoft-20",
       "title": "Microsoft — Individualized Student Assistance.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -467,10 +425,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Individualized Student Assistance.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:25.843893+00:00"
+      "discovered_at": "2026-12-24T10:39:56.503866+00:00"
     },
     {
-      "id": "microsoft-23",
+      "id": "microsoft-21",
       "title": "Microsoft — Interactive Lecture.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -488,10 +446,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Interactive Lecture.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:26.065649+00:00"
+      "discovered_at": "2026-12-24T10:39:56.649703+00:00"
     },
     {
-      "id": "microsoft-24",
+      "id": "microsoft-22",
       "title": "Microsoft — Lesson Planner.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -509,10 +467,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Lesson Planner.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:26.252186+00:00"
+      "discovered_at": "2026-12-24T10:39:56.755405+00:00"
     },
     {
-      "id": "microsoft-25",
+      "id": "microsoft-23",
       "title": "Microsoft — Meeting Summary.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -530,7 +488,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Administration/Prompts/Meeting Summary.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-23T20:45:26.419882+00:00"
+      "discovered_at": "2026-12-24T10:39:56.851340+00:00"
     }
   ]
 }
