@@ -5713,7 +5713,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-32c856af4821",
@@ -5783,7 +5783,7 @@
         }
       ],
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request"
+      "translation_error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gh-3e1458fb343e",
@@ -35933,7 +35933,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "cefc97847913d18e25f27bb831eca7a6dae1bffdf12de0747f25d32ce5c4b07a",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -86653,7 +86653,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "fe7782b44e3cdb13ea687fd77eba60eceb302c4b694e0d25c3b66b938372aa3c",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -222330,15 +222330,1342 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8a54173c-b8dc-466b-b505-816d7dc69fb5/original=true/8a54173c-b8dc-466b-b505-816d7dc69fb5.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-153536060",
+      "title": "Civitai prompt 153536060",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "archn_perso, An extraordinarily cute 25-years-old adult Asian woman, fair skin, soft features, long straight snow white hair, brilliant blue grey eyes, adult proportions, sitting cross-legged on a giant macaron cushion, tangled in soft pink yarn, shy surprised smile, puffed cheeks, holding knitting needles and a half-finished tiny sweater, a round fluffy plush spider with big sparkly eyes perched on her head wearing a little pink bow, more tiny plush spiders helping carry yarn balls, a heart-shaped web knitted from pink yarn behind her, oversized cream knit sweater with a satin ribbon, pleated pink skirt, white thigh-high socks, spider hair clip, cozy pastel craft room, strawberry cake and hot cocoa with marshmallows, fairy lights, soft warm light, shallow depth of field, sharp focus on her face, photorealistic",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153536060",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f13476e6-b852-42c9-ae33-13d2cccd391b/original=true/f13476e6-b852-42c9-ae33-13d2cccd391b.jpeg",
+      "model_version_ids": [
+        3072332,
+        3529746
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 113351834,
+      "negative_prompt": "carving, engraving, sculpture relief, wooden owl, real feathers, smooth surface, pile of tools on floor, human, blurry, low quality, text, watermark",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712687+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b40ac9b09f7e092a3e2815df57d5313fa37a705d7c3f246d717eaeffe37635ae",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153536060 image ai-image-prompts archn_perso, an extraordinarily cute 25-years-old adult asian woman, fair skin, soft features, long straight snow white hair, brilliant blue grey eyes, adult proportions, sitting cross-legged on a giant macaron cushion, tangled in soft pink yarn, shy surprised smile, puffed cheeks, holding knitting needles and a half-finished tiny sweater, a round fluffy plush spider with big sparkly eyes perched on her head wearing a little pink bow, more tiny plush spiders helping carry yarn balls, a heart-shaped web knitted from pink yarn behind her, oversized cream knit sweater with a satin ribbon, pleated pink skirt, white thigh-high socks, spider hair clip, cozy pastel craft room, strawberry cake and hot cocoa with marshmallows, fairy lights, soft warm light, shallow depth of field, sharp focus on her face, photorealistic civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153536060",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f13476e6-b852-42c9-ae33-13d2cccd391b/original=true/f13476e6-b852-42c9-ae33-13d2cccd391b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153536009",
+      "title": "Civitai prompt 153536009",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": ", Gca4ron, Sca5ron masterpiece, best quality, score_7, safe, \nmasterpiece, best quality, absurdres, ultra detailed, 8k, striking visual impact, eye-catching composition, cinematic dramatic lighting, sharp focus, highly detailed face and eyes, vibrant colors with strong contrast, wide angle, centered composition, head to thigh shot, head_to_thigh_shot, cowboy_shot, perfect centered framing, balanced compositions ,\n1 boy, otoko no ko, young male, dark brown skin, brown skin, dark blonde hair, medium length hair, hair reaching shoulder, wavy hair, pixie cut, boyish hairstyle, grey eyes, green pupil, full lashes, freckles, moles, facial mole_(beauty marks), flat chest, petite body, short build, slim body, curvy round hips, slim kawaii legs, plump lips, glossy lips, burgundy lips.\n), denim vest jacket, open jacket, crop jacket, open jacket exposing dress, black dress, strapless dress, short dress reaching mid-thigh, knitted dress, \nStanding upright, legs apart, arms crossed, confident, flustered cheeks, black nails, choker, necklace,\nOutdoors, in front of a convenience store, \nWarm lighting, soft lighting, calm atmosphere,",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153536009",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/78566afb-3a7d-4f00-9986-479491706976/original=true/78566afb-3a7d-4f00-9986-479491706976.jpeg",
+      "model_version_ids": [
+        3072332,
+        3413867,
+        3501439
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1973450225,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712739+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c2bfb51ad83723fdc304b5f1337a28326edbd2884212867bf721bf2415e1c1e5",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153536009 image ai-image-prompts , gca4ron, sca5ron masterpiece, best quality, score_7, safe, masterpiece, best quality, absurdres, ultra detailed, 8k, striking visual impact, eye-catching composition, cinematic dramatic lighting, sharp focus, highly detailed face and eyes, vibrant colors with strong contrast, wide angle, centered composition, head to thigh shot, head_to_thigh_shot, cowboy_shot, perfect centered framing, balanced compositions , 1 boy, otoko no ko, young male, dark brown skin, brown skin, dark blonde hair, medium length hair, hair reaching shoulder, wavy hair, pixie cut, boyish hairstyle, grey eyes, green pupil, full lashes, freckles, moles, facial mole_(beauty marks), flat chest, petite body, short build, slim body, curvy round hips, slim kawaii legs, plump lips, glossy lips, burgundy lips. ), denim vest jacket, open jacket, crop jacket, open jacket exposing dress, black dress, strapless dress, short dress reaching mid-thigh, knitted dress, standing upright, legs apart, arms crossed, confident, flustered cheeks, black nails, choker, necklace, outdoors, in front of a convenience store, warm lighting, soft lighting, calm atmosphere, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153536009",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/78566afb-3a7d-4f00-9986-479491706976/original=true/78566afb-3a7d-4f00-9986-479491706976.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153536002",
+      "title": "Civitai prompt 153536002",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from Surma, wearing traditional embroidered attire with modern cyberpunk neon accents. Large expressive eyes lock the viewer in a piercing gaze; sensuous lips slightly parted under glowing light reflections on her wet skin as if misted by ambient glow lights of virtual cityscape at night—she wears sleek steel-framed glasses that mirror radiant digital pulses around them — innate charisma radiates through every subtle gesture captured mid-motion near shimmering holographic data streams beneath starlit urban haze．Medium close-up shot framed tightly against dreamy bokeh created softly diffused luminous dust particles floating like motes among silent but rhythmic energy beats pulsating just behind and above where she stands silently within electrically charged atmosphere suspended between tradition-and-future worlds",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153536002",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6791e6e8-1acf-4ade-9a4d-37fbff220761/original=true/6791e6e8-1acf-4ade-9a4d-37fbff220761.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712773+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "d74afb4312696eae1e91c1fcf6ff0247584f5c94ef6c381baa575964811acca0",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153536002 image ai-image-prompts a beautiful young woman from surma, wearing traditional embroidered attire with modern cyberpunk neon accents. large expressive eyes lock the viewer in a piercing gaze; sensuous lips slightly parted under glowing light reflections on her wet skin as if misted by ambient glow lights of virtual cityscape at night—she wears sleek steel-framed glasses that mirror radiant digital pulses around them — innate charisma radiates through every subtle gesture captured mid-motion near shimmering holographic data streams beneath starlit urban haze．medium close-up shot framed tightly against dreamy bokeh created softly diffused luminous dust particles floating like motes among silent but rhythmic energy beats pulsating just behind and above where she stands silently within electrically charged atmosphere suspended between tradition-and-future worlds civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153536002",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6791e6e8-1acf-4ade-9a4d-37fbff220761/original=true/6791e6e8-1acf-4ade-9a4d-37fbff220761.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153536001",
+      "title": "Civitai prompt 153536001",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from Vodaabe, draped in traditional attire with intricate embroidery and flowing fabric textures; large expressive eyes locked on the viewer conveying piercing intensity paired seamlessly to sensuous lips curving just slightly upward. Her moist skin glows under neon cyberpunk ambient lighting that flickers across metallic surfaces around her—glasses of steely frame subtly reflect fragmented holographic advertisements floating overhead like digital ghosts suspended midair inside an urban alleyway where fog clings softly near pulsing lights below feet-level recessed displays embedded within graffiti-caked concrete pillars she stands beside while rhythmically shaking head gently as if syncing pace step-by-step precisely without ever missing a beat—the medium close-up shot captures only torso upwards until chestline framed intentionally shallow depth field allowing",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153536001",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/94df0971-37a9-49b7-9062-4a613e0ce7ac/original=true/94df0971-37a9-49b7-9062-4a613e0ce7ac.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712799+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "723a48dbfaa7fa17765730fd6e6622bea71a217322d04ec7ce22533d91698362",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153536001 image ai-image-prompts a beautiful young woman from vodaabe, draped in traditional attire with intricate embroidery and flowing fabric textures; large expressive eyes locked on the viewer conveying piercing intensity paired seamlessly to sensuous lips curving just slightly upward. her moist skin glows under neon cyberpunk ambient lighting that flickers across metallic surfaces around her—glasses of steely frame subtly reflect fragmented holographic advertisements floating overhead like digital ghosts suspended midair inside an urban alleyway where fog clings softly near pulsing lights below feet-level recessed displays embedded within graffiti-caked concrete pillars she stands beside while rhythmically shaking head gently as if syncing pace step-by-step precisely without ever missing a beat—the medium close-up shot captures only torso upwards until chestline framed intentionally shallow depth field allowing civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153536001",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/94df0971-37a9-49b7-9062-4a613e0ce7ac/original=true/94df0971-37a9-49b7-9062-4a613e0ce7ac.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535997",
+      "title": "Civitai prompt 153535997",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from the Waaba tribe, clad in traditional attire with rich textures and earthy tones under neon cyberpunk lighting that casts electric glows across her skin. Her large expressive eyes pierce through space—sharp yet warm—with a subtle smile hiding intelligence beneath its charm; small nose framing soft sensual lips glistening as if kissed by digital light reflections on wet-looking surface texture she embodies organic rawness against synthetic backdrop of tight confined cinematic setting saturated into pulsing musical rhythm synced to beat pulses where bokeh blurred background shimmered dust particles float mid-air like suspended data echoes amplifying emotional tension while camera lingers delicately capturing harmony between ancient essence—and hypermodern glow framed tightly without margins allowing intimate connection observed clearly up close via shallow depth-of",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535997",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/15c36d09-151e-4a3a-b663-c0ea7d4b5f00/original=true/15c36d09-151e-4a3a-b663-c0ea7d4b5f00.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712825+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ca55163fae009fc4f1b08440e08a02d20da4b1738fc9ff4458673c9a3c94720b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535997 image ai-image-prompts a beautiful young woman from the waaba tribe, clad in traditional attire with rich textures and earthy tones under neon cyberpunk lighting that casts electric glows across her skin. her large expressive eyes pierce through space—sharp yet warm—with a subtle smile hiding intelligence beneath its charm; small nose framing soft sensual lips glistening as if kissed by digital light reflections on wet-looking surface texture she embodies organic rawness against synthetic backdrop of tight confined cinematic setting saturated into pulsing musical rhythm synced to beat pulses where bokeh blurred background shimmered dust particles float mid-air like suspended data echoes amplifying emotional tension while camera lingers delicately capturing harmony between ancient essence—and hypermodern glow framed tightly without margins allowing intimate connection observed clearly up close via shallow depth-of civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535997",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/15c36d09-151e-4a3a-b663-c0ea7d4b5f00/original=true/15c36d09-151e-4a3a-b663-c0ea7d4b5f00.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535996",
+      "title": "Civitai prompt 153535996",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from the high-tech Hausa tribe, medium-closeup shot with shallow depth of field and bokeh effect; she wears steel-framed glasses that reflect neon cyberpunk lights—large expressive eyes pierce through shadows while her sensuous lips glisten against moist skin. Set in a cramped narrow space filled only by floating dust particles shimmering rhythmically under syncopated music’s pulse—the composition is deeply cinematic yet tight-focused on character expression amidst industrial grit.</s>",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535996",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/16502d45-176a-401a-9c5d-6a9bfba5ee6c/original=true/16502d45-176a-401a-9c5d-6a9bfba5ee6c.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712843+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "37d2eb506f1cfb7ca14f88d115a0bbfbdc0fb69126b9a32bc5efa211e223bcbe",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535996 image ai-image-prompts a beautiful young woman from the high-tech hausa tribe, medium-closeup shot with shallow depth of field and bokeh effect; she wears steel-framed glasses that reflect neon cyberpunk lights—large expressive eyes pierce through shadows while her sensuous lips glisten against moist skin. set in a cramped narrow space filled only by floating dust particles shimmering rhythmically under syncopated music’s pulse—the composition is deeply cinematic yet tight-focused on character expression amidst industrial grit.</s> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535996",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/16502d45-176a-401a-9c5d-6a9bfba5ee6c/original=true/16502d45-176a-401a-9c5d-6a9bfba5ee6c.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535995",
+      "title": "Civitai prompt 153535995",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from the high-tech Hausa tribe, dressed in traditional tribal attire with a sleek modern twist scaled to 1.2x realism; she wears steel-framed glasses that amplify her intellectual intensity and piercing gaze—her moisturized skin glows warmly under neon city lights as if lit by ambient electronic pulse rhythms；she strides forward into tight confinement space filled avec floating dust particles suspended midair like cosmic motes，surrounded cinematically bathed within cyberpunk aesthetic through shallow depth of field blur juxtaposed against vivid bokeh highlights—a subtle smirk radiates charismatic magnetism capturing viewer’s focus directly eye-to-eye using medium close-up framing for intimate dynamorphism",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535995",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1ef20edf-df3b-4ace-ad28-108e3c8534e3/original=true/1ef20edf-df3b-4ace-ad28-108e3c8534e3.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712864+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "af206557464595052aeb1fe24479a1773e205fe7c32bfcef676fcdc3151c885b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535995 image ai-image-prompts a beautiful young woman from the high-tech hausa tribe, dressed in traditional tribal attire with a sleek modern twist scaled to 1.2x realism; she wears steel-framed glasses that amplify her intellectual intensity and piercing gaze—her moisturized skin glows warmly under neon city lights as if lit by ambient electronic pulse rhythms；she strides forward into tight confinement space filled avec floating dust particles suspended midair like cosmic motes，surrounded cinematically bathed within cyberpunk aesthetic through shallow depth of field blur juxtaposed against vivid bokeh highlights—a subtle smirk radiates charismatic magnetism capturing viewer’s focus directly eye-to-eye using medium close-up framing for intimate dynamorphism civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535995",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1ef20edf-df3b-4ace-ad28-108e3c8534e3/original=true/1ef20edf-df3b-4ace-ad28-108e3c8534e3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535994",
+      "title": "Civitai prompt 153535994",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from the high-tech Hausa tribe stands in a narrow neon-lit urban corridor at night, her traditional tribal attire seamlessly fused with sleek cybernetic accents. Her large expressive eyes reflect intelligence and depth beneath steel-framed glasses that amplify an otherworldly glow against pulsing ambient lights of cyberspace crossroads behind them—bokeh twinkles like dancing dust motes to rhythmic beats unseen but felt through sensory vibrancy.. Mid-closeup captures intricate details: delicately sculpted nosebridges shimmer subtly under cyan-drenched streetglow; sensuous lips curve just barely open as if humming secret code between breaths while dewy skin catches fleeting light reflecting off holographic data trails rising gently around footspace into digital",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535994",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/684ce315-e5ad-4bbb-80b5-d277417863f2/original=true/684ce315-e5ad-4bbb-80b5-d277417863f2.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712886+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b1f4fae6829b2b929a8e00ac7549e9e0c5a48491d80168c740582253c767d005",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535994 image ai-image-prompts a beautiful young woman from the high-tech hausa tribe stands in a narrow neon-lit urban corridor at night, her traditional tribal attire seamlessly fused with sleek cybernetic accents. her large expressive eyes reflect intelligence and depth beneath steel-framed glasses that amplify an otherworldly glow against pulsing ambient lights of cyberspace crossroads behind them—bokeh twinkles like dancing dust motes to rhythmic beats unseen but felt through sensory vibrancy.. mid-closeup captures intricate details: delicately sculpted nosebridges shimmer subtly under cyan-drenched streetglow; sensuous lips curve just barely open as if humming secret code between breaths while dewy skin catches fleeting light reflecting off holographic data trails rising gently around footspace into digital civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535994",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/684ce315-e5ad-4bbb-80b5-d277417863f2/original=true/684ce315-e5ad-4bbb-80b5-d277417863f2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535992",
+      "title": "Civitai prompt 153535992",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from the high-tech Igbo tribe, clad in neon cyberpunk-inspired traditional tribal attire with glowing fabric details and steel-framed glasses reflecting ambient light. Her vibrant skin shimmers subtly under dim LED lighting as she commands attention through an intense gaze和sensual lips; charismatic presence radiating confidence within a narrow corridor pulsing to rhythmic music — dust particles suspended mid-air glow like micro-lit constellations against kinetic motion blur background created by deep shallow depth-of-field bokeh effects that soften surroundings into abstract streaked patterns—medium close-up composition centers on her face & shoulders while foreground remains sharp yet environment melts softly out of focus conveying both intimacy + immersion Into digitaltribal future aesthetics",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535992",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9e0025aa-a631-4559-b27b-e9b4dbdaf29c/original=true/9e0025aa-a631-4559-b27b-e9b4dbdaf29c.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712909+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "52bb4a75b052352011e189b0190e61269622c2abfaee680e6df3587eae9b7663",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535992 image ai-image-prompts a beautiful young woman from the high-tech igbo tribe, clad in neon cyberpunk-inspired traditional tribal attire with glowing fabric details and steel-framed glasses reflecting ambient light. her vibrant skin shimmers subtly under dim led lighting as she commands attention through an intense gaze和sensual lips; charismatic presence radiating confidence within a narrow corridor pulsing to rhythmic music — dust particles suspended mid-air glow like micro-lit constellations against kinetic motion blur background created by deep shallow depth-of-field bokeh effects that soften surroundings into abstract streaked patterns—medium close-up composition centers on her face & shoulders while foreground remains sharp yet environment melts softly out of focus conveying both intimacy + immersion into digitaltribal future aesthetics civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535992",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9e0025aa-a631-4559-b27b-e9b4dbdaf29c/original=true/9e0025aa-a631-4559-b27b-e9b4dbdaf29c.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535990",
+      "title": "Civitai prompt 153535990",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young woman from the high-tech Fulani tribe, clad in traditional tribal attire infused with cyberpunk neon accents that glow dynamically under artificial lighting. Her large piercing eyes reflect prism-like intelligence and curiosity as she gazes directly into镜头; small elegantly symmetrical nose complements her sensuous lips slightly parted to reveal a hint of wet skin glowing beneath cinematic illumination enhanced by LED-style ambient light sources behind or around scene edges without clear discernible origin point — sharp steel-framed glasses add futuristic precision paired closely at brow level during focused expression directed towards viewer while centered mid-frame tight medium close-up framing compressively isolates subject surrounded softly blurred background bokeh composed only faint outlines electric luminance lights fading indiscernibly out-of-focus within narrow confined",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535990",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2bd73d99-ff9d-47d4-8f4a-06f73d6734c2/original=true/2bd73d99-ff9d-47d4-8f4a-06f73d6734c2.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712932+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "71a1691f1891a162bec289f953c679d7119e738a66340b332bec2f83b34b1cd1",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535990 image ai-image-prompts a beautiful young woman from the high-tech fulani tribe, clad in traditional tribal attire infused with cyberpunk neon accents that glow dynamically under artificial lighting. her large piercing eyes reflect prism-like intelligence and curiosity as she gazes directly into镜头; small elegantly symmetrical nose complements her sensuous lips slightly parted to reveal a hint of wet skin glowing beneath cinematic illumination enhanced by led-style ambient light sources behind or around scene edges without clear discernible origin point — sharp steel-framed glasses add futuristic precision paired closely at brow level during focused expression directed towards viewer while centered mid-frame tight medium close-up framing compressively isolates subject surrounded softly blurred background bokeh composed only faint outlines electric luminance lights fading indiscernibly out-of-focus within narrow confined civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535990",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2bd73d99-ff9d-47d4-8f4a-06f73d6734c2/original=true/2bd73d99-ff9d-47d4-8f4a-06f73d6734c2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535982",
+      "title": "Civitai prompt 153535982",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A striking young Oromo woman with piercing large eyes, sharp gaze and delicate nose stands alone in a narrow cramped corridor bathed in atmospheric gloom; her sensual lips glisten under moisture droplets as she wears an advanced high-tech tribe costume merging cyberpunk aesthetics—sleek metallic armor layered over soft fabric—with stylish steel-framed glasses reflecting neon lights amidst floating dust motes. The medium-close-up shot captures focus sharply on她的 face while the background dissolves into deep shadowy blur contrasting vibrant reflections around她—a lone figure suspended between tribal heritage和技术 futurism within this confined sci-fi setting.</p>",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535982",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1118fd0f-40ff-441b-9d25-bb519ed80c30/original=true/1118fd0f-40ff-441b-9d25-bb519ed80c30.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712952+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "b7f52553a1852a29ce4b622df6048e34c6b97a5babd915890ed7a151c2a51141",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535982 image ai-image-prompts a striking young oromo woman with piercing large eyes, sharp gaze and delicate nose stands alone in a narrow cramped corridor bathed in atmospheric gloom; her sensual lips glisten under moisture droplets as she wears an advanced high-tech tribe costume merging cyberpunk aesthetics—sleek metallic armor layered over soft fabric—with stylish steel-framed glasses reflecting neon lights amidst floating dust motes. the medium-close-up shot captures focus sharply on她的 face while the background dissolves into deep shadowy blur contrasting vibrant reflections around她—a lone figure suspended between tribal heritage和技术 futurism within this confined sci-fi setting.</p> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535982",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1118fd0f-40ff-441b-9d25-bb519ed80c30/original=true/1118fd0f-40ff-441b-9d25-bb519ed80c30.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535955",
+      "title": "Civitai prompt 153535955",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": ", Gca4ron, Sca5ron masterpiece, best quality, score_7, safe, \nmasterpiece, best quality, absurdres, ultra detailed, 8k, striking visual impact, eye-catching composition, cinematic dramatic lighting, sharp focus, highly detailed face and eyes, vibrant colors with strong contrast, wide angle, centered composition, head to thigh shot, head_to_thigh_shot, cowboy_shot, perfect centered framing, balanced compositions ,\n1 girl, gorgeous and beautiful girl, young female, , dark brown skin, brown skin, dark blonde hair, medium length hair, hair reaching shoulder, wavy hair, pixie cut, boyish hairstyle, grey eyes, green pupil, full lashes, freckles, moles, facial mole_(beauty marks), small chest, petite body, short build, slim body, curvy round hips, slim kawaii legs, plump lips, glossy lips, burgundy lips.\n), denim vest jacket, open jacket, crop jacket, open jacket exposing dress, black dress, strapless dress, short dress reaching mid-thigh, knitted dress, denim thigh high boots, boots visible at thigh, denim boots \nStanding upright, legs apart, arms crossed, confident, flustered cheeks, black nails, choker, necklace,\nOutdoors, in front of a convenience store, \nWarm lighting, soft lighting, calm atmosphere,",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535955",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/aa0d2069-db47-4b17-aeb2-4a484e764831/original=true/aa0d2069-db47-4b17-aeb2-4a484e764831.jpeg",
+      "model_version_ids": [
+        3072332,
+        3413867,
+        3501439
+      ],
+      "width": 768,
+      "height": 1376,
+      "seed": 1117736761,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.712988+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "dd76d87762b961cffdf7bb5a4d546b5c81902d598e395539719be72c094fb59f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535955 image ai-image-prompts , gca4ron, sca5ron masterpiece, best quality, score_7, safe, masterpiece, best quality, absurdres, ultra detailed, 8k, striking visual impact, eye-catching composition, cinematic dramatic lighting, sharp focus, highly detailed face and eyes, vibrant colors with strong contrast, wide angle, centered composition, head to thigh shot, head_to_thigh_shot, cowboy_shot, perfect centered framing, balanced compositions , 1 girl, gorgeous and beautiful girl, young female, , dark brown skin, brown skin, dark blonde hair, medium length hair, hair reaching shoulder, wavy hair, pixie cut, boyish hairstyle, grey eyes, green pupil, full lashes, freckles, moles, facial mole_(beauty marks), small chest, petite body, short build, slim body, curvy round hips, slim kawaii legs, plump lips, glossy lips, burgundy lips. ), denim vest jacket, open jacket, crop jacket, open jacket exposing dress, black dress, strapless dress, short dress reaching mid-thigh, knitted dress, denim thigh high boots, boots visible at thigh, denim boots standing upright, legs apart, arms crossed, confident, flustered cheeks, black nails, choker, necklace, outdoors, in front of a convenience store, warm lighting, soft lighting, calm atmosphere, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535955",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/aa0d2069-db47-4b17-aeb2-4a484e764831/original=true/aa0d2069-db47-4b17-aeb2-4a484e764831.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535919",
+      "title": "Civitai prompt 153535919",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young Nigerian woman with cybernetic eyes glowing neon green, large and luminous; her tiny nose subtly highlighted under holographic ambient light. Her sensual lips are slightly parted as if whispering secrets in a high-tech alleyway at night — chrome-rimmed glasses reflect flickering LEDs amid data streams suspended through the air—Neon Cyberpunk aesthetic dominates every detail of this macro closeup shot captured by an ultra-wide aperture lens: shallow bokeh softly blurs gritty urban textures behind while airborne dust floats delicately around unseen currents—the glow dances across dewy skin that glistens like liquid obsidian beneath digital rainbows.\nDew drops cling to translucent cheekbones below floating particles against blurred metal facades lit up not just for show",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535919",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e38a0bf9-efe7-4f2a-b1ca-9a638ab0b80e/original=true/e38a0bf9-efe7-4f2a-b1ca-9a638ab0b80e.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713013+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "2970a93e0f9ec60d44c8fb263849a3c248414d97d62b89def64817f9d8131122",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535919 image ai-image-prompts a beautiful young nigerian woman with cybernetic eyes glowing neon green, large and luminous; her tiny nose subtly highlighted under holographic ambient light. her sensual lips are slightly parted as if whispering secrets in a high-tech alleyway at night — chrome-rimmed glasses reflect flickering leds amid data streams suspended through the air—neon cyberpunk aesthetic dominates every detail of this macro closeup shot captured by an ultra-wide aperture lens: shallow bokeh softly blurs gritty urban textures behind while airborne dust floats delicately around unseen currents—the glow dances across dewy skin that glistens like liquid obsidian beneath digital rainbows. dew drops cling to translucent cheekbones below floating particles against blurred metal facades lit up not just for show civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535919",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e38a0bf9-efe7-4f2a-b1ca-9a638ab0b80e/original=true/e38a0bf9-efe7-4f2a-b1ca-9a638ab0b80e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535917",
+      "title": "Civitai prompt 153535917",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young Nigerian woman in elaborate traditional attire woven with holographic neons and gold-threaded layers, captured in close-up macro shot under studio lighting; voluminous eyes shimmer intensely as if reflecting digital streams of data amidst floating glowing dust motes that sparkle like quantum particles surrounding her;detailed metallic-rimmed glasses refract prismatic light beams across the frame while cool ambient tones highlight soft wet skin textures from dewy moisture on air;surreal neon cyberpunk aesthetic merges cultural heritage against ethereal technological decay—all set within a softly blurred atmospheric background full suspended particulates.",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535917",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e4c643d-449f-42bc-8e2b-baf1b4bab0ff/original=true/4e4c643d-449f-42bc-8e2b-baf1b4bab0ff.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713033+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3f3b65739c1d6651342c92f136d30904c7125d90686e6c3487f3360b50fbf9d7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535917 image ai-image-prompts a beautiful young nigerian woman in elaborate traditional attire woven with holographic neons and gold-threaded layers, captured in close-up macro shot under studio lighting; voluminous eyes shimmer intensely as if reflecting digital streams of data amidst floating glowing dust motes that sparkle like quantum particles surrounding her;detailed metallic-rimmed glasses refract prismatic light beams across the frame while cool ambient tones highlight soft wet skin textures from dewy moisture on air;surreal neon cyberpunk aesthetic merges cultural heritage against ethereal technological decay—all set within a softly blurred atmospheric background full suspended particulates. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535917",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e4c643d-449f-42bc-8e2b-baf1b4bab0ff/original=true/4e4c643d-449f-42bc-8e2b-baf1b4bab0ff.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535913",
+      "title": "Civitai prompt 153535913",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Closeup macro portrait of a beautiful young Algerian woman in traditional embroidered attire, wearing sleek steel-framed glasses and gazing with piercing luminous eyes that convey calm intensity. Her delicate features—small nose—and softly moist skin tone glow under neon cyberpunk lighting within an atmospheric nocturnal urban landscape filled avec floating dust motes shimmering like particles caught mid-air by cinematic spotlights . Traditional fabric flows dynamically against stylized futuristic cityscapes rendered as glowing holograms beneath vibrant electric hues blending teal , magenta  and cyan accents across skyscrapers & street signage — the entire composition pulses alive yet eerily serene through contrast between cultural heritage details vs synthetic urbanscape aesthetic",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535913",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/83561f98-8c3f-45bd-aae8-a9c605e39950/original=true/83561f98-8c3f-45bd-aae8-a9c605e39950.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713055+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f08a4bd0dde6ff75864a30cfacb49c34b3b19d5992a1ceff9a194a1cdd3f4ecd",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153535913 photography ai-image-prompts closeup macro portrait of a beautiful young algerian woman in traditional embroidered attire, wearing sleek steel-framed glasses and gazing with piercing luminous eyes that convey calm intensity. her delicate features—small nose—and softly moist skin tone glow under neon cyberpunk lighting within an atmospheric nocturnal urban landscape filled avec floating dust motes shimmering like particles caught mid-air by cinematic spotlights . traditional fabric flows dynamically against stylized futuristic cityscapes rendered as glowing holograms beneath vibrant electric hues blending teal , magenta and cyan accents across skyscrapers & street signage — the entire composition pulses alive yet eerily serene through contrast between cultural heritage details vs synthetic urbanscape aesthetic civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535913",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/83561f98-8c3f-45bd-aae8-a9c605e39950/original=true/83561f98-8c3f-45bd-aae8-a9c605e39950.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535912",
+      "title": "Civitai prompt 153535912",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A stunning young Algerian woman in traditional attire, her large expressive eyes and piercing gaze dominate the frame under neon cyberpunk lighting; she wears sleek steel-framed glasses with glistening wet skin accentuating sensual lips—macro close-up capturing every detail of texture. Floating dust particles swirl around她的 face against a surreal urban street at night illuminated by holographic signage reflecting off metallic fabric trim on garments that shimmer like liquid chrome or obsidian scales woven into tradition-surreal fusion fashion design . Ambient light glows dramatically across surface planes as if caught mid-communication within an immersive futuristic dystopian setting where technology fuses mythic elegance through high-tech materiality — technical precision renders motionless intensity wrapped seamlessly between poetic decay & advanced artificial glow fields while maintaining hyper",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535912",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/173805a5-5a50-4fd5-98cc-3889b7fcb3ab/original=true/173805a5-5a50-4fd5-98cc-3889b7fcb3ab.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713079+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e0c5a0f7a93d258f299313aa129c12a41866a476f6d0f5785e7286f7ad222052",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153535912 fashion ai-image-prompts a stunning young algerian woman in traditional attire, her large expressive eyes and piercing gaze dominate the frame under neon cyberpunk lighting; she wears sleek steel-framed glasses with glistening wet skin accentuating sensual lips—macro close-up capturing every detail of texture. floating dust particles swirl around她的 face against a surreal urban street at night illuminated by holographic signage reflecting off metallic fabric trim on garments that shimmer like liquid chrome or obsidian scales woven into tradition-surreal fusion fashion design . ambient light glows dramatically across surface planes as if caught mid-communication within an immersive futuristic dystopian setting where technology fuses mythic elegance through high-tech materiality — technical precision renders motionless intensity wrapped seamlessly between poetic decay & advanced artificial glow fields while maintaining hyper civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535912",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/173805a5-5a50-4fd5-98cc-3889b7fcb3ab/original=true/173805a5-5a50-4fd5-98cc-3889b7fcb3ab.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535909",
+      "title": "Civitai prompt 153535909",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Close-up macro portrait of a stunning young Ghanaian woman in elaborate traditional attire, her intense gaze framed by large expressive eyes and delicate nose; sensuous lips glowing with neon cyberpunk lighting. Floating dust motes shimmer as light dances through the air behindher — bokeh effect enhances ethereal depth—she appears suspended mid-air against abstract futuristic backgrounds blending vibrant hues or dark urban textures—with subtle glow effects catching every contour under dynamic artificial illumination.—Her expression radiates quiet power while embracing cultural elegance fused into high-tech aesthetics",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535909",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e15b6fa-6a0c-4742-8ffd-6d5b53d392f6/original=true/4e15b6fa-6a0c-4742-8ffd-6d5b53d392f6.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713098+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e07ba17bbea48b22f8593293da7f3d21c1558a7d5bb849d1a99d17b117e32c75",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535909 image ai-image-prompts close-up macro portrait of a stunning young ghanaian woman in elaborate traditional attire, her intense gaze framed by large expressive eyes and delicate nose; sensuous lips glowing with neon cyberpunk lighting. floating dust motes shimmer as light dances through the air behindher — bokeh effect enhances ethereal depth—she appears suspended mid-air against abstract futuristic backgrounds blending vibrant hues or dark urban textures—with subtle glow effects catching every contour under dynamic artificial illumination.—her expression radiates quiet power while embracing cultural elegance fused into high-tech aesthetics civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535909",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e15b6fa-6a0c-4742-8ffd-6d5b53d392f6/original=true/4e15b6fa-6a0c-4742-8ffd-6d5b53d392f6.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535906",
+      "title": "Civitai prompt 153535906",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Close-up macro shot of a beautiful young Ghanaian woman wearing traditional attire, her piercing gaze and expressive lips accentuated by luminous skin. She dons sleek steel-framed glasses with futuristic neon cyberpunk aesthetic reflecting in the light around them; fine dust particles swirl dynamically behind as bokeh background elements float mid-air — cinematic depth-of-field focus on face only while surroundings blur into electric violet-and-crimson glow tones enhanced for immersive digital surrealism style under ambient low-light diffusion effects emphasizing textures & contours through high-resolution studio-like rendering process",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535906",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6a829714-17b8-4f66-b35b-f158dd54ab7c/original=true/6a829714-17b8-4f66-b35b-f158dd54ab7c.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713117+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "5cd2a1fb190a8b50178b09f05242b317fe010fc1a6d428055df1d8807b5cbdb8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535906 image ai-image-prompts close-up macro shot of a beautiful young ghanaian woman wearing traditional attire, her piercing gaze and expressive lips accentuated by luminous skin. she dons sleek steel-framed glasses with futuristic neon cyberpunk aesthetic reflecting in the light around them; fine dust particles swirl dynamically behind as bokeh background elements float mid-air — cinematic depth-of-field focus on face only while surroundings blur into electric violet-and-crimson glow tones enhanced for immersive digital surrealism style under ambient low-light diffusion effects emphasizing textures & contours through high-resolution studio-like rendering process civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535906",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6a829714-17b8-4f66-b35b-f158dd54ab7c/original=true/6a829714-17b8-4f66-b35b-f158dd54ab7c.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535898",
+      "title": "Civitai prompt 153535898",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Close-up macro portrait of a beautiful young Senegalese woman in traditional attire, her expressive large eyes piercing through the frame with intense gaze and sensuous lips slightly parted. She wears steel-framed glasses that reflect neon city lights; radiant moisture on skin glints under dramatic cinematic neons casting sharp highlights across facial features against ambient glow haze-drenched urban nightscape backdrop illuminated by digital cyborg-style glowing bokeh effects suspended mid-air—floating dust particles sparkle like data-lit pixels around light source without motion suggesting stillness yet vibrating energy radiating from presence itself as she stands centered within this cyberpunk metropolis rendering realism via synthetic lighting depth contrast rendered hyper-realistic studio quality shot evoking visual poetry meets AI future noir",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535898",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fd088467-a5a2-4773-a24a-47c84c8b1362/original=true/fd088467-a5a2-4773-a24a-47c84c8b1362.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713139+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9aafa25f3f69811f27eeb5ce375baee31efb25025afbde5d13273bded4781a84",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535898 image ai-image-prompts close-up macro portrait of a beautiful young senegalese woman in traditional attire, her expressive large eyes piercing through the frame with intense gaze and sensuous lips slightly parted. she wears steel-framed glasses that reflect neon city lights; radiant moisture on skin glints under dramatic cinematic neons casting sharp highlights across facial features against ambient glow haze-drenched urban nightscape backdrop illuminated by digital cyborg-style glowing bokeh effects suspended mid-air—floating dust particles sparkle like data-lit pixels around light source without motion suggesting stillness yet vibrating energy radiating from presence itself as she stands centered within this cyberpunk metropolis rendering realism via synthetic lighting depth contrast rendered hyper-realistic studio quality shot evoking visual poetry meets ai future noir civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535898",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fd088467-a5a2-4773-a24a-47c84c8b1362/original=true/fd088467-a5a2-4773-a24a-47c84c8b1362.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535897",
+      "title": "Civitai prompt 153535897",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Close-up macro portrait of a beautiful young woman from Senegal, adorned in traditional attire with cyberpunk neon aesthetics reflecting off metallic surfaces. Her large expressive eyes gaze penetratingly into the camera under ambient lighting enhanced by artificial neons that cast glowing reflections on her skin and surroundings. She wears sleek steel-framed glasses complementing sharp facial features: small nose paired elegantly alongside sensuous lips glossed to appear moist beneath soft cinematic light haze.\nBokeh softly blurs background while capturing floating dust particles suspended mid-air as radiant glows pierce through airwaves around them—evoking an otherworldy digital dusk atmosphere layered between tradition meets futuristic design aesthetic seamlessly interwoven across composition lines without breaking visual harmony or depth perception within frame focus squarely placed upon",
+      "quality_score": 9.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535897",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fdc9b268-ee82-42d9-b09e-41f9c6394ca5/original=true/fdc9b268-ee82-42d9-b09e-41f9c6394ca5.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713162+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "863ee0caee54ba04e80472c68860212d5d6179acfef6e973c4f71f1df5a3cd41",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535897 image ai-image-prompts close-up macro portrait of a beautiful young woman from senegal, adorned in traditional attire with cyberpunk neon aesthetics reflecting off metallic surfaces. her large expressive eyes gaze penetratingly into the camera under ambient lighting enhanced by artificial neons that cast glowing reflections on her skin and surroundings. she wears sleek steel-framed glasses complementing sharp facial features: small nose paired elegantly alongside sensuous lips glossed to appear moist beneath soft cinematic light haze. bokeh softly blurs background while capturing floating dust particles suspended mid-air as radiant glows pierce through airwaves around them—evoking an otherworldy digital dusk atmosphere layered between tradition meets futuristic design aesthetic seamlessly interwoven across composition lines without breaking visual harmony or depth perception within frame focus squarely placed upon civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535897",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fdc9b268-ee82-42d9-b09e-41f9c6394ca5/original=true/fdc9b268-ee82-42d9-b09e-41f9c6394ca5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535892",
+      "title": "Civitai prompt 153535892",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young Ethiopian woman in traditional attire, her piercing gaze intense and captivating under a vibrant neon cyberpunk aesthetic. Dust particles glow faintly midair around她的 face as the scene pulses with futuristic streetlight bokeh behindsher . Close-up macro shot highlights luminous skin texture beneath steel-framed glasses that reflect cold urban glows against soft ambient light reflections on wet pavement nearby.\nThis detail-focused view captures cultural heritage fused into high-tech futurism — elegance contrasted by electric decay of cityscapes seen only through layered lens flares along edge shadows she cuts across atmospheric haze formed between glowing wires above sidewalk crossings near holographic billboards fading softly from red-green-blue neons toward distant smog-filtering skyline pillars outlined sharp-edged metallic",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535892",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4ea59f41-d853-4c90-b96c-eef18a3c71c1/original=true/4ea59f41-d853-4c90-b96c-eef18a3c71c1.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713184+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3bfdb739ba62063451073b0542a39af201e4af5db55f2d5034170e894ff2a0f7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535892 image ai-image-prompts a beautiful young ethiopian woman in traditional attire, her piercing gaze intense and captivating under a vibrant neon cyberpunk aesthetic. dust particles glow faintly midair around她的 face as the scene pulses with futuristic streetlight bokeh behindsher . close-up macro shot highlights luminous skin texture beneath steel-framed glasses that reflect cold urban glows against soft ambient light reflections on wet pavement nearby. this detail-focused view captures cultural heritage fused into high-tech futurism — elegance contrasted by electric decay of cityscapes seen only through layered lens flares along edge shadows she cuts across atmospheric haze formed between glowing wires above sidewalk crossings near holographic billboards fading softly from red-green-blue neons toward distant smog-filtering skyline pillars outlined sharp-edged metallic civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535892",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4ea59f41-d853-4c90-b96c-eef18a3c71c1/original=true/4ea59f41-d853-4c90-b96c-eef18a3c71c1.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535880",
+      "title": "Civitai prompt 153535880",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A stunning young woman from South Africa, dressed in vibrant traditional attire with intricate details and glowing neon cyberpunk accents. She wears steel-rimmed glasses that reflect ambient light; her large expressive eyes lock directly into the viewer’s gaze while small nose curves gracefully above luminous skin-toned lips subtly parted as if caught mid-sip or whisper — radiant charisma exudes effortless confidence even through pixelated digital textures surrounding sheathed like glitch art reflections on chrome surfaces nearby under studio-controlled lighting gradients enhancing holographic bokeh glows swirling around at low-angle depth-of-field medium close-up shot focusing exclusively onto upper face body torsos blending fashion-tech surrealism effortlessly across 50mm focal plane",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535880",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/02aa0365-81b7-47b9-9141-d7414a25ddb7/original=true/02aa0365-81b7-47b9-9141-d7414a25ddb7.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713206+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e5b2bb1b62f9f52047e23e672730d0dd3e8e6482d2cf6d63f1ef8b7181c90683",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153535880 fashion ai-image-prompts a stunning young woman from south africa, dressed in vibrant traditional attire with intricate details and glowing neon cyberpunk accents. she wears steel-rimmed glasses that reflect ambient light; her large expressive eyes lock directly into the viewer’s gaze while small nose curves gracefully above luminous skin-toned lips subtly parted as if caught mid-sip or whisper — radiant charisma exudes effortless confidence even through pixelated digital textures surrounding sheathed like glitch art reflections on chrome surfaces nearby under studio-controlled lighting gradients enhancing holographic bokeh glows swirling around at low-angle depth-of-field medium close-up shot focusing exclusively onto upper face body torsos blending fashion-tech surrealism effortlessly across 50mm focal plane civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535880",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/02aa0365-81b7-47b9-9141-d7414a25ddb7/original=true/02aa0365-81b7-47b9-9141-d7414a25ddb7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535879",
+      "title": "Civitai prompt 153535879",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A beautiful young South African woman in intricate traditional attire, wearing steel-framed glasses and exuding innate charisma with large expressive eyes piercing through neon cyberpunk city lights. Her small nose frames sensual lips of moist skin tone under a harsh backlight that edges her cheekbones for dramatic contrast against glowing bokeh particles suspended mid-air — cinematic soft glow radiates from ambient haze around floating digital sparks caught at 35mm equivalent focal length medium-closeup shot featuring shallow depth-of-field motion blur as if filmed during slow-motion panning zoom flicker flash capture—urban grit meets ethereal elegance within vivid urban fantasy surrealism.\nCinematic lens captures this moment where tradition clashes defiantly yet gracefully beneath pixelated skylines streaked across twilight sky glints",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535879",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6c308848-8731-4c50-852c-f5707a0eabfe/original=true/6c308848-8731-4c50-852c-f5707a0eabfe.jpeg",
+      "model": "GonzalomoRedefinedFp8",
+      "model_version_ids": [
+        3504172
+      ],
+      "width": 1256,
+      "height": 1672,
+      "seed": 0,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713229+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c734ea1d70a25c466e30aa83bfa69b00e5eae63b80e91976c38322956cc2fbe7",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535879 image ai-image-prompts a beautiful young south african woman in intricate traditional attire, wearing steel-framed glasses and exuding innate charisma with large expressive eyes piercing through neon cyberpunk city lights. her small nose frames sensual lips of moist skin tone under a harsh backlight that edges her cheekbones for dramatic contrast against glowing bokeh particles suspended mid-air — cinematic soft glow radiates from ambient haze around floating digital sparks caught at 35mm equivalent focal length medium-closeup shot featuring shallow depth-of-field motion blur as if filmed during slow-motion panning zoom flicker flash capture—urban grit meets ethereal elegance within vivid urban fantasy surrealism. cinematic lens captures this moment where tradition clashes defiantly yet gracefully beneath pixelated skylines streaked across twilight sky glints civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535879",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6c308848-8731-4c50-852c-f5707a0eabfe/original=true/6c308848-8731-4c50-852c-f5707a0eabfe.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535358",
+      "title": "Civitai prompt 153535358",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), full body, standing, cherry blossoms, festival, evening, paper lanterns",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535358",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ea49ea18-2ca3-4f8d-a404-f9df39a6febf/original=true/ea49ea18-2ca3-4f8d-a404-f9df39a6febf.jpeg",
+      "model": "unholyDesireMixSinister_v90",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 399029505,
+      "negative_prompt": "worst quality, low quality, lowres, bad anatomy, bad hands, bad face, extra fingers, missing fingers, fused fingers, extra limbs, extra arms, deformed, mutated, disfigured, asymmetric eyes, cross-eyed, watermark, signature, text, logo, username, jpeg artifacts, blurry, nsfw, nude, nipples, censored, 2girls, multiple girls, extra person, group, crowd",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713240+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "7814cb81b35d1e654d92671fc612ad9ba2969781f304c538e3f806fc46de057c",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535358 image ai-image-prompts uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), full body, standing, cherry blossoms, festival, evening, paper lanterns civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535358",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ea49ea18-2ca3-4f8d-a404-f9df39a6febf/original=true/ea49ea18-2ca3-4f8d-a404-f9df39a6febf.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535356",
+      "title": "Civitai prompt 153535356",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), full body, running, gymnasium, dynamic pose, motion blur background",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535356",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/060d9cac-0fe2-46e5-b898-29138bc2cb22/original=true/060d9cac-0fe2-46e5-b898-29138bc2cb22.jpeg",
+      "model": "oneObsession_v24",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 1603310035,
+      "negative_prompt": "worst quality, low quality, lowres, bad anatomy, bad hands, bad face, extra fingers, missing fingers, fused fingers, extra limbs, extra arms, deformed, mutated, disfigured, asymmetric eyes, cross-eyed, watermark, signature, text, logo, username, jpeg artifacts, blurry, nsfw, nude, nipples, censored, 2girls, multiple girls, extra person, group, crowd",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713252+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8ed751c9767687b807388f6b5a5fe83392e0edaee8ce8990eaea90da9808702a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535356 image ai-image-prompts uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), full body, running, gymnasium, dynamic pose, motion blur background civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535356",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/060d9cac-0fe2-46e5-b898-29138bc2cb22/original=true/060d9cac-0fe2-46e5-b898-29138bc2cb22.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535190",
+      "title": "Civitai prompt 153535190",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), portrait, close-up, side view, calm expression, looking away, natural light, shallow depth of field",
+      "quality_score": 10.0,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535190",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c60d2b86-0da6-4418-bada-58fec74aed9b/original=true/c60d2b86-0da6-4418-bada-58fec74aed9b.jpeg",
+      "model": "oneObsessionBranch_v7Matureeps",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 1611906211,
+      "negative_prompt": "worst quality, low quality, lowres, bad anatomy, bad hands, bad face, extra fingers, missing fingers, fused fingers, extra limbs, extra arms, deformed, mutated, disfigured, asymmetric eyes, cross-eyed, watermark, signature, text, logo, username, jpeg artifacts, blurry, nsfw, nude, nipples, censored, 2girls, multiple girls, extra person, group, crowd",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713263+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f6bac505c0501088740ef57051fd26b4213f244a525f41568e7dcadc092cb006",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535190 image ai-image-prompts uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), portrait, close-up, side view, calm expression, looking away, natural light, shallow depth of field civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535190",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c60d2b86-0da6-4418-bada-58fec74aed9b/original=true/c60d2b86-0da6-4418-bada-58fec74aed9b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535189",
+      "title": "Civitai prompt 153535189",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), upper body, standing, looking at viewer, gentle smile, plain studio background, soft window light",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535189",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d52000f4-1f76-4abf-b40a-3ef82240c89f/original=true/d52000f4-1f76-4abf-b40a-3ef82240c89f.jpeg",
+      "model": "oneObsession_v24",
+      "model_version_ids": [],
+      "width": 1248,
+      "height": 1824,
+      "seed": 1208165255,
+      "negative_prompt": "worst quality, low quality, lowres, bad anatomy, bad hands, bad face, extra fingers, missing fingers, fused fingers, extra limbs, extra arms, deformed, mutated, disfigured, asymmetric eyes, cross-eyed, watermark, signature, text, logo, username, jpeg artifacts, blurry, nsfw, nude, nipples, censored, 2girls, multiple girls, extra person, group, crowd",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713274+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "ac3ea2ecea8f811d39be4b6dd49c07c202ab647484638257969bed3e8bbb7279",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535189 image ai-image-prompts uta_(one_piece), masterpiece, best quality, amazing quality, very aesthetic, absurdres, highres, detailed face, detailed eyes, sharp focus, film grain, 1girl, solo, (multicolored hair:1.25), (red hair:1.25), (white hair:1.25), (hair over one eye:1.25), (headphones:1.25), (purple eyes:1.25), (dress:1.25), (hair rings:1.25), (long hair:1.15), (white dress:1.15), (twintails:1.15), (ribbon:1.15), (breasts:1.15), neck ribbon, large breasts, black ribbon, gloves, jacket, jewelry, sleeveless, (wings:1.15), upper body, standing, looking at viewer, gentle smile, plain studio background, soft window light civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535189",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d52000f4-1f76-4abf-b40a-3ef82240c89f/original=true/d52000f4-1f76-4abf-b40a-3ef82240c89f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535668",
+      "title": "Civitai prompt 153535668",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Kling"
+      ],
+      "prompt": "masterpiece, best quality, ultra detailed, breathtaking anime illustration, cinematic fantasy atmosphere, beautiful young anime woman with long flowing black hair, violet purple eyes, elegant gothic black and purple outfit, purple ribbons, violet flower hair ornament, butterfly hair accessory, gentle smile, sitting on a snowy wooden rooftop, resting her cheek on one hand, fluffy white cat sitting close beside her, adorable peaceful cat, purple collar with golden bell, cozy winter night, enormous glowing full moon, magnificent medieval fantasy castle in the distance, beautiful snow covered village, warm glowing windows, magical lantern in foreground, PlayStation symbol on lantern, black gamer coffee mug, FC Barcelona flag waving in the background, sparkling snowflakes, deep blue night sky, violet magical lighting, warm golden illumination, beautiful color contrast, atmospheric perspective, intricate background details, cinematic composition, masterpiece, highly detailed eyes, professional anime art, sharp focus",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535668",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a55bc7ed-5448-4d31-bae2-b05737f78bad/original=true/a55bc7ed-5448-4d31-bae2-b05737f78bad.jpeg",
+      "model_version_ids": [
+        3264407
+      ],
+      "width": 1024,
+      "height": 1024,
+      "seed": 1000083147,
+      "negative_prompt": "worst quality, low quality, blurry, bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, deformed face, poorly drawn eyes, duplicate character, multiple swords, text, watermark, logo, realistic photograph, 3d render, plastic skin",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713291+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "607c973dda0a91df4098fdfc0b7fc2b24ec9722261b5a53058da0218cc952493",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [
+        "Kling"
+      ],
+      "search_text": "civitai prompt 153535668 fashion ai-image-prompts masterpiece, best quality, ultra detailed, breathtaking anime illustration, cinematic fantasy atmosphere, beautiful young anime woman with long flowing black hair, violet purple eyes, elegant gothic black and purple outfit, purple ribbons, violet flower hair ornament, butterfly hair accessory, gentle smile, sitting on a snowy wooden rooftop, resting her cheek on one hand, fluffy white cat sitting close beside her, adorable peaceful cat, purple collar with golden bell, cozy winter night, enormous glowing full moon, magnificent medieval fantasy castle in the distance, beautiful snow covered village, warm glowing windows, magical lantern in foreground, playstation symbol on lantern, black gamer coffee mug, fc barcelona flag waving in the background, sparkling snowflakes, deep blue night sky, violet magical lighting, warm golden illumination, beautiful color contrast, atmospheric perspective, intricate background details, cinematic composition, masterpiece, highly detailed eyes, professional anime art, sharp focus civitai ai-image imported api kling kling",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535668",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a55bc7ed-5448-4d31-bae2-b05737f78bad/original=true/a55bc7ed-5448-4d31-bae2-b05737f78bad.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535663",
+      "title": "Civitai prompt 153535663",
+      "category": "food",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "masterpiece, best quality, ultra detailed anime illustration, Marvel superhero comedy scene, Tony Stark, Iron Man armor, casually relaxing in a luxurious modern kitchen, wearing his iconic red and gold Iron Man helmet on his head, wearing a funny kitchen apron over his armor, cooking a delicious family dinner, holding a wooden spoon, stirring a large pot on the stove, steam rising from the food, vegetables and ingredients scattered across the kitchen counter, futuristic holographic cooking assistant, glowing arc reactor on his chest, cozy warm kitchen lighting, funny facial expression, cinematic composition, detailed metallic armor, vibrant colors, humorous everyday superhero moment, anime art style",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535663",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a6bc1471-f8b0-41a7-91b7-d27c825adc43/original=true/a6bc1471-f8b0-41a7-91b7-d27c825adc43.jpeg",
+      "model_version_ids": [
+        3226360,
+        3264407
+      ],
+      "width": 1216,
+      "height": 832,
+      "seed": 1423812817,
+      "negative_prompt": "worst quality, low quality, blurry, bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, deformed face, poorly drawn eyes, duplicate character, multiple swords, text, watermark, logo, realistic photograph, 3d render, plastic skin",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713307+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "9e43396c315b4582c1a7fa73cbafd893278a40f026536922cba5238db9bc32f3",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153535663 food ai-image-prompts masterpiece, best quality, ultra detailed anime illustration, marvel superhero comedy scene, tony stark, iron man armor, casually relaxing in a luxurious modern kitchen, wearing his iconic red and gold iron man helmet on his head, wearing a funny kitchen apron over his armor, cooking a delicious family dinner, holding a wooden spoon, stirring a large pot on the stove, steam rising from the food, vegetables and ingredients scattered across the kitchen counter, futuristic holographic cooking assistant, glowing arc reactor on his chest, cozy warm kitchen lighting, funny facial expression, cinematic composition, detailed metallic armor, vibrant colors, humorous everyday superhero moment, anime art style civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535663",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a6bc1471-f8b0-41a7-91b7-d27c825adc43/original=true/a6bc1471-f8b0-41a7-91b7-d27c825adc43.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153535605",
+      "title": "Civitai prompt 153535605",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A poised, young woman named 3v3lyn with voluminous platinum blonde hair styled in a 1970s-inspired bouffant with soft waves and bangs framing her face, wearing large round-framed tortoiseshell glasses with thin metallic rims, her gaze directed slightly upward and to the side with a sultry, confident expression, lips parted slightly revealing glossy orange-red lipstick, holding a white cigarette between her index and middle fingers with long, sharply tapered orange nail polish on all visible nails, dressed in a luxurious satin robe or wrap dress featuring bold abstract swirls of peach, burnt orange, cream, and deep blue tones with a plunging V-neckline that reveals her collarbone and upper chest, the fabric draping fluidly around her body with gathered ruched sleeves at the elbows and a tied knot at the waist, adorned with a statement necklace composed of oversized translucent spherical beads in gradient hues of amber, pink, and dark brown with gold-toned metal connectors, seated at a reflective surface such as a polished marble table or bar counter, positioned in a low-angle shot from the front-left, emphasizing her silhouette against a dimly lit background suggesting an upscale interior space with blurred architectural elements like windows or doors, harsh directional sunlight streaming from the left casting strong highlights across her cheekbones, hair strands, and the front of her attire while creating deep shadows on the right side of her face and body, the lighting accentuating the sheen of her skin, the glossiness of the satin fabric, and the translucency of the necklace beads, the composition tightly framed in a medium close-up capturing her from the mid-chest up, focusing on her expressive eyes, facial features, and the intricate details of her clothing and accessories, the overall mood evoking a cinematic, glamorous, retro-futuristic aesthetic reminiscent of 1970s fashion photography with high contrast, saturated color grading, and dramatic chiaroscuro lighting, no text or logos present in the image, the scene devoid of any other people or distracting objects, maintaining absolute focus on the subject’s commanding presence and sensual allure. <lora:krea2_Evelyn_AI_v2_epoch_10:1.2> <lora:krea2_lh_Detail_Slider:1.5> <lora:krea2_natural_expressions_V2:1.0> <lora:krea2_fd_FlowShift:0.5>",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153535605",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1375ddf2-3b8e-4a8b-8b29-6c7862f70639/original=true/1375ddf2-3b8e-4a8b-8b29-6c7862f70639.jpeg",
+      "model": "krea2_turbo_bf16.safetensors",
+      "model_version_ids": [
+        3072332,
+        3121642,
+        3238717,
+        3350181,
+        3534474
+      ],
+      "width": 1728,
+      "height": 2592,
+      "seed": 344,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T10:29:45.713358+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f487fb672baec43d398343ffb16cac2c10a77b4e32a0a17f60785fd34e063381",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153535605 architecture ai-image-prompts a poised, young woman named 3v3lyn with voluminous platinum blonde hair styled in a 1970s-inspired bouffant with soft waves and bangs framing her face, wearing large round-framed tortoiseshell glasses with thin metallic rims, her gaze directed slightly upward and to the side with a sultry, confident expression, lips parted slightly revealing glossy orange-red lipstick, holding a white cigarette between her index and middle fingers with long, sharply tapered orange nail polish on all visible nails, dressed in a luxurious satin robe or wrap dress featuring bold abstract swirls of peach, burnt orange, cream, and deep blue tones with a plunging v-neckline that reveals her collarbone and upper chest, the fabric draping fluidly around her body with gathered ruched sleeves at the elbows and a tied knot at the waist, adorned with a statement necklace composed of oversized translucent spherical beads in gradient hues of amber, pink, and dark brown with gold-toned metal connectors, seated at a reflective surface such as a polished marble table or bar counter, positioned in a low-angle shot from the front-left, emphasizing her silhouette against a dimly lit background suggesting an upscale interior space with blurred architectural elements like windows or doors, harsh directional sunlight streaming from the left casting strong highlights across her cheekbones, hair strands, and the front of her attire while creating deep shadows on the right side of her face and body, the lighting accentuating the sheen of her skin, the glossiness of the satin fabric, and the translucency of the necklace beads, the composition tightly framed in a medium close-up capturing her from the mid-chest up, focusing on her expressive eyes, facial features, and the intricate details of her clothing and accessories, the overall mood evoking a cinematic, glamorous, retro-futuristic aesthetic reminiscent of 1970s fashion photography with high contrast, saturated color grading, and dramatic chiaroscuro lighting, no text or logos present in the image, the scene devoid of any other people or distracting objects, maintaining absolute focus on the subject’s commanding presence and sensual allure. <lora:krea2_evelyn_ai_v2_epoch_10:1.2> <lora:krea2_lh_detail_slider:1.5> <lora:krea2_natural_expressions_v2:1.0> <lora:krea2_fd_flowshift:0.5> civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153535605",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1375ddf2-3b8e-4a8b-8b29-6c7862f70639/original=true/1375ddf2-3b8e-4a8b-8b29-6c7862f70639.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-26T19:26:11.402646+00:00",
-  "prompt_count": 4831,
+  "generated_at": "2026-12-27T10:29:51.193218+00:00",
+  "prompt_count": 4861,
   "translation": {
     "language": "ar",
-    "translated_count": 10,
-    "skipped_count": 4813,
-    "failed_count": 8,
-    "updated_at": "2026-12-26T19:26:10Z"
+    "translated_count": 0,
+    "skipped_count": 4823,
+    "failed_count": 38,
+    "updated_at": "2026-12-27T10:29:49Z"
   }
 }
