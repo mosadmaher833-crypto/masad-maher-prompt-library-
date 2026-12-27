@@ -35933,7 +35933,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "cefc97847913d18e25f27bb831eca7a6dae1bffdf12de0747f25d32ce5c4b07a",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 429: Too Many Requests",
+      "translation_error": "HTTP Error 400: Bad Request",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -223657,15 +223657,1247 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1375ddf2-3b8e-4a8b-8b29-6c7862f70639/original=true/1375ddf2-3b8e-4a8b-8b29-6c7862f70639.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-153579193",
+      "title": "Civitai prompt 153579193",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "<lora:@matt_betteker:1> @matt_betteker,\ndark (theme), best quality, masterpiece,\nsolo, sfw, dark fantasy, horror,\nview from side, view from below, cowboy shot, close up, cropped torso, \nhand focus, low angle view,\nflat of the hand, reaching to the viewer, hand to viewer,\nred hood, print, ring, leather bodysuit, bracelet, armlet, cape,\nblack skin, corrupted skin, \nsharp fingernails, long fingrnails, excessive fingernails, red fingernails,\nfaceless, eyeless, noseless, mouthless, circlet, \ndepth of field, black background, motion blur,",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153579193",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/71053630-3101-43f5-a171-3abe760eac4e/original=true/71053630-3101-43f5-a171-3abe760eac4e.jpeg",
+      "model": "hassakuXLIllustrious_v13StyleA",
+      "model_version_ids": [
+        1240288,
+        3188139
+      ],
+      "width": 1248,
+      "height": 1824,
+      "seed": 3603697266,
+      "negative_prompt": "worst quality, low quality, lowres, artist name, signature, nude, nsfw, ass,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434683+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "3bd38fe85b9a8afd1ee53bbb12eea77125b91f8a0541bf62a93ac5aa8ccc8848",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153579193 image ai-image-prompts <lora:@matt_betteker:1> @matt_betteker, dark (theme), best quality, masterpiece, solo, sfw, dark fantasy, horror, view from side, view from below, cowboy shot, close up, cropped torso, hand focus, low angle view, flat of the hand, reaching to the viewer, hand to viewer, red hood, print, ring, leather bodysuit, bracelet, armlet, cape, black skin, corrupted skin, sharp fingernails, long fingrnails, excessive fingernails, red fingernails, faceless, eyeless, noseless, mouthless, circlet, depth of field, black background, motion blur, civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153579193",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/71053630-3101-43f5-a171-3abe760eac4e/original=true/71053630-3101-43f5-a171-3abe760eac4e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153579123",
+      "title": "Civitai prompt 153579123",
+      "category": "photography",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "freyamuse, raw candid 35mm outdoor photograph on a rocky Dolomites alpine mountain trail in bright crisp 6000K midday sunlight with snowy peaks and cool blue sky behind her, windblown copper-red wavy hair, bright playful smile, bare natural freckled face, wearing a slate-navy quilted vest over a cream knit sweater, calibrated neutral 5600K daylight, 50mm lens",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153579123",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bed5167f-b25c-4258-abe4-86b3b4e4bf1d/original=true/bed5167f-b25c-4258-abe4-86b3b4e4bf1d.jpeg",
+      "model": "Krea 2 Turbo",
+      "model_version_ids": [
+        3072332,
+        3529591,
+        3536049
+      ],
+      "width": 864,
+      "height": 1152,
+      "seed": 91001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434719+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "20b6e6c40e185706422cf15ecf5c2691fe9b42d3d5f40bb40290df92af860464",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153579123 photography ai-image-prompts freyamuse, raw candid 35mm outdoor photograph on a rocky dolomites alpine mountain trail in bright crisp 6000k midday sunlight with snowy peaks and cool blue sky behind her, windblown copper-red wavy hair, bright playful smile, bare natural freckled face, wearing a slate-navy quilted vest over a cream knit sweater, calibrated neutral 5600k daylight, 50mm lens civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153579123",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bed5167f-b25c-4258-abe4-86b3b4e4bf1d/original=true/bed5167f-b25c-4258-abe4-86b3b4e4bf1d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153579116",
+      "title": "Civitai prompt 153579116",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "freyamuse, breathtaking 35mm candid editorial portrait standing beside dramatic misty emerald-green Scottish Highland cliffs overlooking cool slate-blue North Atlantic ocean water under crisp 6400K overcast sky, wind softly lifting her long voluminous copper-red waves, wearing a chunky cream cable-knit fisherman sweater, serene magnetic slight smile with natural freckles and bright jade-green eyes, pure cool natural coastal daylight, 85mm f/1.8 lens, 100% SFW",
+      "quality_score": 8.1,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153579116",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ec05a4ae-e4fa-462f-aea8-38e680663aa8/original=true/ec05a4ae-e4fa-462f-aea8-38e680663aa8.jpeg",
+      "model": "Krea 2 Turbo",
+      "model_version_ids": [
+        3072332,
+        3529591,
+        3536049
+      ],
+      "width": 864,
+      "height": 1152,
+      "seed": 91016,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434730+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8fed0a7e815332c4a4952ae2b45b479afaf86d68986698e7e69c05836bb627b5",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153579116 fashion ai-image-prompts freyamuse, breathtaking 35mm candid editorial portrait standing beside dramatic misty emerald-green scottish highland cliffs overlooking cool slate-blue north atlantic ocean water under crisp 6400k overcast sky, wind softly lifting her long voluminous copper-red waves, wearing a chunky cream cable-knit fisherman sweater, serene magnetic slight smile with natural freckles and bright jade-green eyes, pure cool natural coastal daylight, 85mm f/1.8 lens, 100% sfw civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153579116",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ec05a4ae-e4fa-462f-aea8-38e680663aa8/original=true/ec05a4ae-e4fa-462f-aea8-38e680663aa8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153579118",
+      "title": "Civitai prompt 153579118",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "freyamuse, high-fashion 35mm evening editorial portrait inside a classic Parisian grand hotel foyer with warm golden chandelier bokeh, wearing a sleek deep-emerald green velvet evening dress with delicate gold drop earrings, refined subtle evening makeup with warm bronze eyeshadow and satin rose-berry lips, poised magnetic gaze into the camera, rich 3200K warm ambient lighting, 85mm f/1.4 lens, 100% SFW",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153579118",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e0b4e46e-b387-42b4-abbf-aad536e4c42f/original=true/e0b4e46e-b387-42b4-abbf-aad536e4c42f.jpeg",
+      "model": "Krea 2 Turbo",
+      "model_version_ids": [
+        3072332,
+        3529591,
+        3536049
+      ],
+      "width": 864,
+      "height": 1152,
+      "seed": 91015,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434739+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "54bfe621a4fa061c3fe8f65812a6f336d13812dcb66d88b92104e26b80b9007a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153579118 fashion ai-image-prompts freyamuse, high-fashion 35mm evening editorial portrait inside a classic parisian grand hotel foyer with warm golden chandelier bokeh, wearing a sleek deep-emerald green velvet evening dress with delicate gold drop earrings, refined subtle evening makeup with warm bronze eyeshadow and satin rose-berry lips, poised magnetic gaze into the camera, rich 3200k warm ambient lighting, 85mm f/1.4 lens, 100% sfw civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153579118",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e0b4e46e-b387-42b4-abbf-aad536e4c42f/original=true/e0b4e46e-b387-42b4-abbf-aad536e4c42f.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153579128",
+      "title": "Civitai prompt 153579128",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "freyamuse, intimate candid evening portrait seated at a candlelit Parisian wine bistro table with soft bokeh wine glasses, wearing an emerald-green silk camisole under a draped black blazer, warm playful flirtatious smile, rich warm 2900K candlelit tungsten chiaroscuro lighting, 50mm f/1.4 lens",
+      "quality_score": 8.2,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153579128",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e1443ef-09ea-4e31-b79f-1fd0e56c76f9/original=true/4e1443ef-09ea-4e31-b79f-1fd0e56c76f9.jpeg",
+      "model": "Krea 2 Turbo",
+      "model_version_ids": [
+        3072332,
+        3529591,
+        3536049
+      ],
+      "width": 864,
+      "height": 1152,
+      "seed": 91004,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434748+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "117c7dd4d321144af58667afc47bd62d7bfdf3a69d22e94f1f3a344a1c69704f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153579128 image ai-image-prompts freyamuse, intimate candid evening portrait seated at a candlelit parisian wine bistro table with soft bokeh wine glasses, wearing an emerald-green silk camisole under a draped black blazer, warm playful flirtatious smile, rich warm 2900k candlelit tungsten chiaroscuro lighting, 50mm f/1.4 lens civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153579128",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e1443ef-09ea-4e31-b79f-1fd0e56c76f9/original=true/4e1443ef-09ea-4e31-b79f-1fd0e56c76f9.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153577509",
+      "title": "Civitai prompt 153577509",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. Only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. The figure stands to one side of the frame and is turned three-quarters away from the camera, working toward the far edge of the picture, leaving the near half calm and open. Painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, with the subject and the wall behind him evenly bright; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere.\n\nA flower shop before opening. An adult anthro deer man in his forties, tall and lean, short antlers in velvet, long ears, strips the lower leaves from a stem with one paw held flat, the other paw turning the stem, working along the bench from the left edge of the frame. He wears a canvas apron over a soft collared shirt with the sleeves rolled. The buckets stand in rows on the floor with their stems cut level, and the bench is wiped down. One thing is out of place: the discarded leaves have been swept into one small heap at the end of the bench and not yet picked up.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153577509",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a6c45bae-5333-427c-ac4b-58e7e98cbf69/original=true/a6c45bae-5333-427c-ac4b-58e7e98cbf69.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1170001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434767+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "bd6a801d6d58e48c38905ba210ea10b8baf93d5989bfc2bb68d7d82f6116dcfc",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153577509 fashion ai-image-prompts camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. the figure stands to one side of the frame and is turned three-quarters away from the camera, working toward the far edge of the picture, leaving the near half calm and open. painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, with the subject and the wall behind him evenly bright; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere. a flower shop before opening. an adult anthro deer man in his forties, tall and lean, short antlers in velvet, long ears, strips the lower leaves from a stem with one paw held flat, the other paw turning the stem, working along the bench from the left edge of the frame. he wears a canvas apron over a soft collared shirt with the sleeves rolled. the buckets stand in rows on the floor with their stems cut level, and the bench is wiped down. one thing is out of place: the discarded leaves have been swept into one small heap at the end of the bench and not yet picked up. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153577509",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a6c45bae-5333-427c-ac4b-58e7e98cbf69/original=true/a6c45bae-5333-427c-ac4b-58e7e98cbf69.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153577403",
+      "title": "Civitai prompt 153577403",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Cinematic still from a hand painted animated film, framed in three planes. Foreground: a dark mass of the nearest furniture runs along the bottom of the picture and stays soft, so it frames the shot without naming itself. Middle ground: the subject fills the center of the frame from the chest up, seen from a few steps away on a slightly wide lens, the room opening up and away behind his shoulder. Background: the far room reads as shapes and light, softer and cooler, never competing with him. One directional light comes in low from a window behind his left shoulder and clips the edge of his face, leaving the near cheek in shadow. The floor and the walls each read as one flat tone. His face is sharp and his eyes are readable. Only one figure is in the picture. Painterly brushwork, visible grain, deep saturated shadow, edges cut hard, screen-print poster quality.\n\nA coin laundry at two in the morning. An adult anthro raccoon man in his thirties, pointed face, ringed mask, stands at an ironing board pressing the collar of a shirt, one hand flat on the fabric, the other rocking the iron forward, his tongue at the corner of his mouth. He wears a plaid shirt open over a tee and track trousers. The machines behind him stand in a row, all dark and finished, their drums empty. The single hanging bulb over the board is the only light and it picks out the steam off the iron. He has just reached the collar and is going slowly, because this shirt matters.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153577403",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/97790502-f16e-4e2e-9845-ced28c0cb29d/original=true/97790502-f16e-4e2e-9845-ced28c0cb29d.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1320001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434784+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "e13587144ac8945a91ea40af99613e7e26fb84580c71c282eaff581b9599b520",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153577403 image ai-image-prompts cinematic still from a hand painted animated film, framed in three planes. foreground: a dark mass of the nearest furniture runs along the bottom of the picture and stays soft, so it frames the shot without naming itself. middle ground: the subject fills the center of the frame from the chest up, seen from a few steps away on a slightly wide lens, the room opening up and away behind his shoulder. background: the far room reads as shapes and light, softer and cooler, never competing with him. one directional light comes in low from a window behind his left shoulder and clips the edge of his face, leaving the near cheek in shadow. the floor and the walls each read as one flat tone. his face is sharp and his eyes are readable. only one figure is in the picture. painterly brushwork, visible grain, deep saturated shadow, edges cut hard, screen-print poster quality. a coin laundry at two in the morning. an adult anthro raccoon man in his thirties, pointed face, ringed mask, stands at an ironing board pressing the collar of a shirt, one hand flat on the fabric, the other rocking the iron forward, his tongue at the corner of his mouth. he wears a plaid shirt open over a tee and track trousers. the machines behind him stand in a row, all dark and finished, their drums empty. the single hanging bulb over the board is the only light and it picks out the steam off the iron. he has just reached the collar and is going slowly, because this shirt matters. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153577403",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/97790502-f16e-4e2e-9845-ced28c0cb29d/original=true/97790502-f16e-4e2e-9845-ced28c0cb29d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153577205",
+      "title": "Civitai prompt 153577205",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Shot at night in the lee of a wall, camera at chest height a step back on a 50mm lens, the subject filling the left half and the ground falling into the dark. An adult anthro lynx man in his forties, broad-faced with tufted ears, in a canvas coat with the collar up, crouches with a map spread flat on the ground between his knees, one paw holding it down at the corner against the wind, the other holding a cheap lighter up close and lit. The flame is the only light: it lights the underside of his jaw, his chin, the pads of the paw holding the lighter, the creases of the map, and the edge of his ear; everything above his cheekbones and everything beyond the map is dark. The map carries: pen circles, a pencil line, a fold worn white, a torn corner, a fingerprint of dirt. Beyond the light: gravel, a boot print, a thermos on its side, the base of a fence, and a black horizon with no sky detail. Painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges. The frame holds exactly one character: no duplicate of him, no mirror image, no twin, no second copy of the same body or face anywhere in the picture.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153577205",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1368604d-73fb-48b5-96ce-d79b33b7f23a/original=true/1368604d-73fb-48b5-96ce-d79b33b7f23a.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 4600000,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434798+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "97a8b5c65417b741d6603a26917460c43907f988f8b18919a5dcb569fe0971c0",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153577205 image ai-image-prompts shot at night in the lee of a wall, camera at chest height a step back on a 50mm lens, the subject filling the left half and the ground falling into the dark. an adult anthro lynx man in his forties, broad-faced with tufted ears, in a canvas coat with the collar up, crouches with a map spread flat on the ground between his knees, one paw holding it down at the corner against the wind, the other holding a cheap lighter up close and lit. the flame is the only light: it lights the underside of his jaw, his chin, the pads of the paw holding the lighter, the creases of the map, and the edge of his ear; everything above his cheekbones and everything beyond the map is dark. the map carries: pen circles, a pencil line, a fold worn white, a torn corner, a fingerprint of dirt. beyond the light: gravel, a boot print, a thermos on its side, the base of a fence, and a black horizon with no sky detail. painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges. the frame holds exactly one character: no duplicate of him, no mirror image, no twin, no second copy of the same body or face anywhere in the picture. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153577205",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1368604d-73fb-48b5-96ce-d79b33b7f23a/original=true/1368604d-73fb-48b5-96ce-d79b33b7f23a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153576220",
+      "title": "Civitai prompt 153576220",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Vertical shot across a cracked dry salt lake at noon, camera standing at human height with a 40mm lens, four fifths of the frame given to empty pale ground and a bare white sky. One adult anthro coyote man in his forties, small, low in the lower third, kneels beside a shallow trial pit he has dug, in a sun-bleached field shirt with the sleeves cut off, a wide hat on the ground beside him, both paws setting a folding surveyor's level onto a tripod foot, his shadow sharp and short under him. A single long crack in the salt crust runs from the very bottom edge of the frame, meandering, straight to his knee. Nothing else for two hundred meters: a tin bucket, a coil of tape, a thermos lying on its side, tyre tracks that stop well short and turn around. Flat hard light, no drama in the sky, heat shimmer near the ground. Painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153576220",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e244fd72-3782-46b1-b475-04a9255deb0d/original=true/e244fd72-3782-46b1-b475-04a9255deb0d.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 1792,
+      "height": 2384,
+      "seed": 3900000,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434810+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "142c84e039044f9e83f8100df55c0189f1faa6d0284bc5d32bbac654dc03b73d",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153576220 image ai-image-prompts vertical shot across a cracked dry salt lake at noon, camera standing at human height with a 40mm lens, four fifths of the frame given to empty pale ground and a bare white sky. one adult anthro coyote man in his forties, small, low in the lower third, kneels beside a shallow trial pit he has dug, in a sun-bleached field shirt with the sleeves cut off, a wide hat on the ground beside him, both paws setting a folding surveyor's level onto a tripod foot, his shadow sharp and short under him. a single long crack in the salt crust runs from the very bottom edge of the frame, meandering, straight to his knee. nothing else for two hundred meters: a tin bucket, a coil of tape, a thermos lying on its side, tyre tracks that stop well short and turn around. flat hard light, no drama in the sky, heat shimmer near the ground. painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153576220",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e244fd72-3782-46b1-b475-04a9255deb0d/original=true/e244fd72-3782-46b1-b475-04a9255deb0d.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153576170",
+      "title": "Civitai prompt 153576170",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Vertical shot from inside a vast abandoned concrete structure at dusk, camera on a tripod at chest height, a 24mm lens, the opening ahead framing the subject like a doorway. The frame is dark concrete: broken beams overhead, rusted rebar ends, a curved wall on the left covered in old whitewash and fresh graffiti, standing water on the floor with a reflection. In the middle of that opening, silhouetted against the pale outside light, stands an adult anthro hare man in his thirties, tall and lanky with long ears laid back, in a work coat and boots, one hand on the wall and the other holding a hard hat down at his side, stopped, looking out, not posing: he stepped in to get out of the wind. Scattered at his feet: a cigarette butt, a crushed can, a coil of cable, a folded tarp weighted with a brick. Cold grey light outside, deep interior shadow. Painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153576170",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a8d54af0-a8e9-4929-a330-eacc10b56ea7/original=true/a8d54af0-a8e9-4929-a330-eacc10b56ea7.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 1792,
+      "height": 2384,
+      "seed": 3800002,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434823+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "39e5176bce2be81b5157138af6e95974bf7f08402f262bf201d249f921d6ec42",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153576170 architecture ai-image-prompts vertical shot from inside a vast abandoned concrete structure at dusk, camera on a tripod at chest height, a 24mm lens, the opening ahead framing the subject like a doorway. the frame is dark concrete: broken beams overhead, rusted rebar ends, a curved wall on the left covered in old whitewash and fresh graffiti, standing water on the floor with a reflection. in the middle of that opening, silhouetted against the pale outside light, stands an adult anthro hare man in his thirties, tall and lanky with long ears laid back, in a work coat and boots, one hand on the wall and the other holding a hard hat down at his side, stopped, looking out, not posing: he stepped in to get out of the wind. scattered at his feet: a cigarette butt, a crushed can, a coil of cable, a folded tarp weighted with a brick. cold grey light outside, deep interior shadow. painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153576170",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a8d54af0-a8e9-4929-a330-eacc10b56ea7/original=true/a8d54af0-a8e9-4929-a330-eacc10b56ea7.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153576034",
+      "title": "Civitai prompt 153576034",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Wide shot in a harvested field in late afternoon, camera at waist height, the low sun behind the subjects so their edges flare. An old adult anthro donkey man in his sixties, grey at the muzzle and heavy around the middle, bends over a bale of straw with a length of rope between his teeth, one knee down in the stubble, both hands pulling the knot tight. His shirt is open and soaked through at the back, sleeves rolled past the elbow, a straw hat pushed back off his forehead. Beside him a real brown draft horse stands with its head down, harness still on, flies at its flank, one ear turned back toward him. Around them: loose straw, a wooden rake, a canvas bag, a chipped enamel jug, the tractor parked further off with its bonnet up, the field running back into haze. Dust in the low sun, sweat darkening his shirt. Painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153576034",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/eeae1531-2bf6-41d2-adfa-a4913875d490/original=true/eeae1531-2bf6-41d2-adfa-a4913875d490.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 3600002,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434835+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "352d510519d46eb2b9412843418edf983c58da8f819f07a0059dabb7cda2145e",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153576034 image ai-image-prompts wide shot in a harvested field in late afternoon, camera at waist height, the low sun behind the subjects so their edges flare. an old adult anthro donkey man in his sixties, grey at the muzzle and heavy around the middle, bends over a bale of straw with a length of rope between his teeth, one knee down in the stubble, both hands pulling the knot tight. his shirt is open and soaked through at the back, sleeves rolled past the elbow, a straw hat pushed back off his forehead. beside him a real brown draft horse stands with its head down, harness still on, flies at its flank, one ear turned back toward him. around them: loose straw, a wooden rake, a canvas bag, a chipped enamel jug, the tractor parked further off with its bonnet up, the field running back into haze. dust in the low sun, sweat darkening his shirt. painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153576034",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/eeae1531-2bf6-41d2-adfa-a4913875d490/original=true/eeae1531-2bf6-41d2-adfa-a4913875d490.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153575998",
+      "title": "Civitai prompt 153575998",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Extreme close-up at night, camera at cheek height and slightly below, a 50mm lens wide open. A weather-beaten adult anthro grey wolf man in his late thirties fills the left two thirds of the frame, seen from the side and front at once, his face lit by exactly one source: a cheap plastic lighter he is flicking, held in his own paw at chin level. The flame is small, yellow-white, flaring and unstable, so it carves one hard edge down his muzzle and cheekbone and leaves the rest of his head in near blackness; the eye nearest the flame catches a wet pinpoint, the far eye is only a suggestion. Fur on the back of his wrist stands against the light. His other paw is cupped around the flame, tendons up, an old scar across two knuckles. A cigarette is clamped between his teeth, unlit end still pale. Behind him, nothing but dark and one out-of-focus streak of neon reflected in wet ground. Smoke already drifting. Painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153575998",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ef70a247-2ce2-4966-a3ce-ae3bf575ff07/original=true/ef70a247-2ce2-4966-a3ce-ae3bf575ff07.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 3600000,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434847+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "41bf3aaf1dcac1043abd9472415107e42c8f49aebe3d433f8cd009bc8a173775",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153575998 image ai-image-prompts extreme close-up at night, camera at cheek height and slightly below, a 50mm lens wide open. a weather-beaten adult anthro grey wolf man in his late thirties fills the left two thirds of the frame, seen from the side and front at once, his face lit by exactly one source: a cheap plastic lighter he is flicking, held in his own paw at chin level. the flame is small, yellow-white, flaring and unstable, so it carves one hard edge down his muzzle and cheekbone and leaves the rest of his head in near blackness; the eye nearest the flame catches a wet pinpoint, the far eye is only a suggestion. fur on the back of his wrist stands against the light. his other paw is cupped around the flame, tendons up, an old scar across two knuckles. a cigarette is clamped between his teeth, unlit end still pale. behind him, nothing but dark and one out-of-focus streak of neon reflected in wet ground. smoke already drifting. painterly digital illustration with crisp edges, strong value structure, film-still lighting, props and limbs cropped by the frame edges. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153575998",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ef70a247-2ce2-4966-a3ce-ae3bf575ff07/original=true/ef70a247-2ce2-4966-a3ce-ae3bf575ff07.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153574703",
+      "title": "Civitai prompt 153574703",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A photorealistic 1966 Palm Springs modernist villa midnight jewel-caper film still beside a deserted backyard swimming pool. Janet, a beautiful clearly adult 27-year-old African American woman with warm glowing medium-deep brown skin with natural pores, a soft heart-shaped oval face, strikingly high sculpted cheekbones, expressive deep dark brown almond-shaped doe eyes, very full lips, and long flowing silky jet-black hair in soft waves, petite 5'4\" athletic dancer build. She wears a 1960s cobalt silk cocktail dress with a champagne silk scarf knotted at her wrist. Having just fished a small brass-clasped case out of the pool with a long pool net, she sits on the dry tiled pool edge turned to the side with both arms braced behind her and her legs folded beside her, the dripping case and the net resting on the tiles beside her hip, head turned over her shoulder toward the house with a triumphant, breathless grin. A home-movie projector on the patio throws a projector beam full of dust motes and drifting mist across the pool onto a white breeze-block cabana wall, warming one side of her face in split light while cool cyan light from submerged pool fixtures throws rippling water caustics over the other half of her face, her shoulders and the tiles. In the background an adult party guard in a white dinner jacket looks the wrong way under the cabana's breeze-block archway that frames the scene. Wide shot, full body in the environment from across the pool at deck level, a cocktail glass on the near deck soft and out of focus in the foreground in a rack-focus feel with Janet sharp, glossy wet tiles reflecting both light sources, shot on Kodak Portra 400 with warm natural skin tones and fine grain. Photorealistic 35mm cinema still, all people adults, no text or logos.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153574703",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e80e1dce-66d1-4c35-8d2c-5804b24e0855/original=true/e80e1dce-66d1-4c35-8d2c-5804b24e0855.jpeg",
+      "model_version_ids": [],
+      "width": 1280,
+      "height": 720,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434866+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a11504b724b3b72e3e4a840be9abe9ae7c4ceae2edb9d90382f006cd1eff8673",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153574703 image ai-image-prompts a photorealistic 1966 palm springs modernist villa midnight jewel-caper film still beside a deserted backyard swimming pool. janet, a beautiful clearly adult 27-year-old african american woman with warm glowing medium-deep brown skin with natural pores, a soft heart-shaped oval face, strikingly high sculpted cheekbones, expressive deep dark brown almond-shaped doe eyes, very full lips, and long flowing silky jet-black hair in soft waves, petite 5'4\" athletic dancer build. she wears a 1960s cobalt silk cocktail dress with a champagne silk scarf knotted at her wrist. having just fished a small brass-clasped case out of the pool with a long pool net, she sits on the dry tiled pool edge turned to the side with both arms braced behind her and her legs folded beside her, the dripping case and the net resting on the tiles beside her hip, head turned over her shoulder toward the house with a triumphant, breathless grin. a home-movie projector on the patio throws a projector beam full of dust motes and drifting mist across the pool onto a white breeze-block cabana wall, warming one side of her face in split light while cool cyan light from submerged pool fixtures throws rippling water caustics over the other half of her face, her shoulders and the tiles. in the background an adult party guard in a white dinner jacket looks the wrong way under the cabana's breeze-block archway that frames the scene. wide shot, full body in the environment from across the pool at deck level, a cocktail glass on the near deck soft and out of focus in the foreground in a rack-focus feel with janet sharp, glossy wet tiles reflecting both light sources, shot on kodak portra 400 with warm natural skin tones and fine grain. photorealistic 35mm cinema still, all people adults, no text or logos. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153574703",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e80e1dce-66d1-4c35-8d2c-5804b24e0855/original=true/e80e1dce-66d1-4c35-8d2c-5804b24e0855.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153574702",
+      "title": "Civitai prompt 153574702",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A photorealistic 2061 orbital-station greenhouse sci-fi thriller film still demonstrating overlapping colored shadows. Shamhat, a beautiful clearly adult 25-year-old Mesopotamian woman with warm medium-olive to medium-brown skin with natural pores and a golden sheen, a strong oval face with defined cheekbones and a firm elegant jaw, large heavy-lidded dark brown almond eyes rimmed in kohl, thick arched dark brows, a straight slightly prominent nose, a full natural mouth, and very dark brown-black hair braided and coiled neatly around her head, lean toned athletic 5'6\" build. She wears a fitted gunmetal station work jumpsuit with sleeves pushed up and a sage-green tool harness. She lies prone in a low maintenance crawlway beneath a rack of hydroponic lettuce trays, propped on her elbows, fingertips of both hands pinching a tiny seed capsule up toward a leaking irrigation valve, gazing upward with an exhausted but focused expression after a long night shift. Behind her an adult engineer in a visor welds a bracket, the sparks from his welding torch throwing a cold cyan-white light from frame left, while an amber sodium grow lamp glows from frame right in cross lighting from two opposing sources, warm versus cool. The hanging irrigation valve blocks both lights and casts two offset colored shadows onto the matte white bulkhead beside her: an amber-tinted shadow where only the grow lamp reaches, a cyan-tinted shadow where only the welding light reaches, and a darker shared core where they overlap. Medium shot from just above floor level, deep focus with foreground to background sharp, Shamhat on the right third of the frame, floating sparks and faint condensation haze, restrained teal-and-orange grade. Photorealistic 35mm cinema still, all people adults, no text or logos.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153574702",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a6b38a03-63b7-4cde-a097-7cb887544bf9/original=true/a6b38a03-63b7-4cde-a097-7cb887544bf9.jpeg",
+      "model_version_ids": [],
+      "width": 1280,
+      "height": 720,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434883+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "06bfff60d2a83a44f707130114c90c86ed11f9e841702b0c65ed2af84217d4a8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153574702 image ai-image-prompts a photorealistic 2061 orbital-station greenhouse sci-fi thriller film still demonstrating overlapping colored shadows. shamhat, a beautiful clearly adult 25-year-old mesopotamian woman with warm medium-olive to medium-brown skin with natural pores and a golden sheen, a strong oval face with defined cheekbones and a firm elegant jaw, large heavy-lidded dark brown almond eyes rimmed in kohl, thick arched dark brows, a straight slightly prominent nose, a full natural mouth, and very dark brown-black hair braided and coiled neatly around her head, lean toned athletic 5'6\" build. she wears a fitted gunmetal station work jumpsuit with sleeves pushed up and a sage-green tool harness. she lies prone in a low maintenance crawlway beneath a rack of hydroponic lettuce trays, propped on her elbows, fingertips of both hands pinching a tiny seed capsule up toward a leaking irrigation valve, gazing upward with an exhausted but focused expression after a long night shift. behind her an adult engineer in a visor welds a bracket, the sparks from his welding torch throwing a cold cyan-white light from frame left, while an amber sodium grow lamp glows from frame right in cross lighting from two opposing sources, warm versus cool. the hanging irrigation valve blocks both lights and casts two offset colored shadows onto the matte white bulkhead beside her: an amber-tinted shadow where only the grow lamp reaches, a cyan-tinted shadow where only the welding light reaches, and a darker shared core where they overlap. medium shot from just above floor level, deep focus with foreground to background sharp, shamhat on the right third of the frame, floating sparks and faint condensation haze, restrained teal-and-orange grade. photorealistic 35mm cinema still, all people adults, no text or logos. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153574702",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a6b38a03-63b7-4cde-a097-7cb887544bf9/original=true/a6b38a03-63b7-4cde-a097-7cb887544bf9.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153574699",
+      "title": "Civitai prompt 153574699",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A photorealistic 1971 Valparaíso hillside rooftop wedding-feast caper film still with a tilt-shift miniature-world effect. Steep overhead three-quarter view looking down from a neighboring rooftop onto a narrow whitewashed terrace where a long oiled-wood banquet table runs straight through the center of the frame in strict central symmetry, crowded on both sides by elegantly dressed adult wedding guests in their thirties and forties raising glasses, lit by candlelight from tall brass candelabras along the table, with volumetric shafts of grill smoke drifting through the warm candle glow. A narrow horizontal band of crisp focus crosses the terrace parapet at the right end of the table; the rooftops of colorful hillside houses above and the harbor lights below melt into gradual tilt-shift blur, so the real scene reads like a meticulously built miniature without plastic toy textures. In that sharp band is Marisol, a clearly adult 25-year-old Afro-Cuban woman with rich medium-deep brown skin with warm golden undertones and natural pores, a rounded oval face with high full cheekbones, large bright dark brown almond eyes with a subtle wing of liner, full arched dark brows, a softly broad refined nose, full red-painted lips, glossy black shoulder-length hair in sculpted vintage pin curls with a white gardenia above one ear, and a curvy 5'6\" hourglass figure. She wears a saffron raw-silk 1970s halter maxi dress and gold hoop earrings, and sits on the edge of the stone parapet with one leg dangling over the drop and one hand gripping the parapet edge, the other hand pressing a stolen cracked-leather ledger to her ribs, head turned back over her shoulder toward the wedding table with a wistful half-smile as she prepares to slip away down the outside stairway. 28mm wide lens with slight perspective stretch, faded 1970s color with lifted blacks and fine film grain. Photorealistic 35mm cinema still, all people adults, no text or logos.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153574699",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7bd3a85c-9494-48ba-834b-534fa6e28d7e/original=true/7bd3a85c-9494-48ba-834b-534fa6e28d7e.jpeg",
+      "model_version_ids": [],
+      "width": 1280,
+      "height": 720,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434913+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "86ed394e9e2e5018b80f9ae9a260a7bcc47aed8f826f3dc986f52d6b75089f4a",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153574699 image ai-image-prompts a photorealistic 1971 valparaíso hillside rooftop wedding-feast caper film still with a tilt-shift miniature-world effect. steep overhead three-quarter view looking down from a neighboring rooftop onto a narrow whitewashed terrace where a long oiled-wood banquet table runs straight through the center of the frame in strict central symmetry, crowded on both sides by elegantly dressed adult wedding guests in their thirties and forties raising glasses, lit by candlelight from tall brass candelabras along the table, with volumetric shafts of grill smoke drifting through the warm candle glow. a narrow horizontal band of crisp focus crosses the terrace parapet at the right end of the table; the rooftops of colorful hillside houses above and the harbor lights below melt into gradual tilt-shift blur, so the real scene reads like a meticulously built miniature without plastic toy textures. in that sharp band is marisol, a clearly adult 25-year-old afro-cuban woman with rich medium-deep brown skin with warm golden undertones and natural pores, a rounded oval face with high full cheekbones, large bright dark brown almond eyes with a subtle wing of liner, full arched dark brows, a softly broad refined nose, full red-painted lips, glossy black shoulder-length hair in sculpted vintage pin curls with a white gardenia above one ear, and a curvy 5'6\" hourglass figure. she wears a saffron raw-silk 1970s halter maxi dress and gold hoop earrings, and sits on the edge of the stone parapet with one leg dangling over the drop and one hand gripping the parapet edge, the other hand pressing a stolen cracked-leather ledger to her ribs, head turned back over her shoulder toward the wedding table with a wistful half-smile as she prepares to slip away down the outside stairway. 28mm wide lens with slight perspective stretch, faded 1970s color with lifted blacks and fine film grain. photorealistic 35mm cinema still, all people adults, no text or logos. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153574699",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7bd3a85c-9494-48ba-834b-534fa6e28d7e/original=true/7bd3a85c-9494-48ba-834b-534fa6e28d7e.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153574698",
+      "title": "Civitai prompt 153574698",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A photorealistic 1911 Mongolian steppe historical survival adventure film still shot with the classic day-for-night technique: hard afternoon sun underexposed and graded cool so it reads as bright moonlight, with long crisp moon-shadows across the grass and a dark deep-indigo sky that is not daytime blue. Kohana, a beautiful clearly adult 25-year-old Japanese woman with fair luminous porcelain skin with fine natural pores, an elegant slender oval face with softly defined cheekbones, calm dark brown almond eyes touched faintly with crimson at the outer corners, softly arched fine dark brows, a small straight nose, graceful medium-full lips painted deep crimson, and glossy blue-black hair in a loosened shimada updo with windblown strands, slim 5'3\" graceful build. She wears a dusty ochre quilted travel deel coat over dark wool trousers, a cracked-leather courier satchel across her body, and riding boots. She kneels upright in the trampled steppe grass with both legs swept to one side beside an overturned, burning wooden supply cart, both hands resting together in her lap around a rescued brass compass, the burning wreckage lighting her face and coat from below and the side with flickering orange while the cool moon-like sun rims her shoulders and hair from behind; her expression is grief-struck, eyes fixed on the flames. Over-the-shoulder shot from an adult mounted horseman in the foreground, his fur-trimmed shoulder and his horse's mane soft and out of focus at frame left in a rack-focus feel with Kohana's face sharp, while three more adult riders on horseback wait on a distant ridge. Vast empty steppe and sky above them as large negative space for isolation, drifting embers and smoke, muted desaturated palette with a cool steel grade and restrained shadow detail, fine 35mm film grain. Photorealistic cinema still, all people adults, no text or logos.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153574698",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/529ae3fa-460b-4fdf-8aa1-0f03e98ba879/original=true/529ae3fa-460b-4fdf-8aa1-0f03e98ba879.jpeg",
+      "model_version_ids": [],
+      "width": 1280,
+      "height": 720,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434931+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "12f5971c4c8e3fde9829e48bf54eb7d35499423cfd758e09a3218e03722ca592",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153574698 image ai-image-prompts a photorealistic 1911 mongolian steppe historical survival adventure film still shot with the classic day-for-night technique: hard afternoon sun underexposed and graded cool so it reads as bright moonlight, with long crisp moon-shadows across the grass and a dark deep-indigo sky that is not daytime blue. kohana, a beautiful clearly adult 25-year-old japanese woman with fair luminous porcelain skin with fine natural pores, an elegant slender oval face with softly defined cheekbones, calm dark brown almond eyes touched faintly with crimson at the outer corners, softly arched fine dark brows, a small straight nose, graceful medium-full lips painted deep crimson, and glossy blue-black hair in a loosened shimada updo with windblown strands, slim 5'3\" graceful build. she wears a dusty ochre quilted travel deel coat over dark wool trousers, a cracked-leather courier satchel across her body, and riding boots. she kneels upright in the trampled steppe grass with both legs swept to one side beside an overturned, burning wooden supply cart, both hands resting together in her lap around a rescued brass compass, the burning wreckage lighting her face and coat from below and the side with flickering orange while the cool moon-like sun rims her shoulders and hair from behind; her expression is grief-struck, eyes fixed on the flames. over-the-shoulder shot from an adult mounted horseman in the foreground, his fur-trimmed shoulder and his horse's mane soft and out of focus at frame left in a rack-focus feel with kohana's face sharp, while three more adult riders on horseback wait on a distant ridge. vast empty steppe and sky above them as large negative space for isolation, drifting embers and smoke, muted desaturated palette with a cool steel grade and restrained shadow detail, fine 35mm film grain. photorealistic cinema still, all people adults, no text or logos. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153574698",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/529ae3fa-460b-4fdf-8aa1-0f03e98ba879/original=true/529ae3fa-460b-4fdf-8aa1-0f03e98ba879.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578786",
+      "title": "Civitai prompt 153578786",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Painterly digital illustration built like a clean editorial print: flat overhead utility light, slightly green-white, falling straight down so the floor and the tops of things are bright and the corners fall into grey; a broad dry-brush texture with visible bristle streaks, never airbrushed; stainless steel and wet tile holding long vertical specular streaks; every surface carrying a fine film of grime and use, hand-worn edges on metal; a restrained palette of cold white, dirty cream, oxidised steel grey and one note of rust red; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges.\n\nThe pit of a small car repair shop, mid-afternoon. An adult anthro bull man in his forties stands with one boot on the edge of the greased pit and one boot down inside it, leaning into the engine bay of a car above him, one paw on a wrench that is stuck on a bolt and visibly not turning; his forearm is braced and the veins stand out. Grease is smeared across his cheek where he wiped it with the back of his hand, and oil is dripping from his wrist onto the concrete. Beside the pit: a tray of loose sockets spilled over, a rag black with use, a thermos on its side, a dropped bolt that rolled under the car. Behind him a corroded tool chest, a wall of hanging hoses, a clipboard with a job sheet, and a strip light that is the only light in the room.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578786",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cc1ec3aa-785a-4b95-922f-2c2e03ef5239/original=true/cc1ec3aa-785a-4b95-922f-2c2e03ef5239.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 900001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434948+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "678592bfd576449622ff40d9992ea9b3438b69154464d58af462c1e513477c72",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578786 fashion ai-image-prompts painterly digital illustration built like a clean editorial print: flat overhead utility light, slightly green-white, falling straight down so the floor and the tops of things are bright and the corners fall into grey; a broad dry-brush texture with visible bristle streaks, never airbrushed; stainless steel and wet tile holding long vertical specular streaks; every surface carrying a fine film of grime and use, hand-worn edges on metal; a restrained palette of cold white, dirty cream, oxidised steel grey and one note of rust red; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges. the pit of a small car repair shop, mid-afternoon. an adult anthro bull man in his forties stands with one boot on the edge of the greased pit and one boot down inside it, leaning into the engine bay of a car above him, one paw on a wrench that is stuck on a bolt and visibly not turning; his forearm is braced and the veins stand out. grease is smeared across his cheek where he wiped it with the back of his hand, and oil is dripping from his wrist onto the concrete. beside the pit: a tray of loose sockets spilled over, a rag black with use, a thermos on its side, a dropped bolt that rolled under the car. behind him a corroded tool chest, a wall of hanging hoses, a clipboard with a job sheet, and a strip light that is the only light in the room. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578786",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cc1ec3aa-785a-4b95-922f-2c2e03ef5239/original=true/cc1ec3aa-785a-4b95-922f-2c2e03ef5239.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578598",
+      "title": "Civitai prompt 153578598",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, falling straight down so the floor and the tops of things are bright and the corners fall off gently; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges.\n\nThe returns desk of a small public library, mid-afternoon. An adult anthro hare man in his forties stands behind the counter pressing a label onto the spine of a closed book with both paws, head down over the work, one ear folded back over itself. The counter is clear apart from the book in his paws, a cup of tea on a saucer, and a pen lying parallel to the edge. Beside him a returns trolley is loaded with books stacked square and neat. Behind him the shelves run back in even rows and are properly filled. One thing is out of place: a single book has slid forward off the top of the trolley and is caught halfway down, hanging there.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578598",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c3f59943-4a37-470b-860a-99e455832f12/original=true/c3f59943-4a37-470b-860a-99e455832f12.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1010001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434964+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "027591580f41e8d09f409f059f0acc54935d80f7af6e346cc9e5217f3989eef4",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578598 fashion ai-image-prompts painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, falling straight down so the floor and the tops of things are bright and the corners fall off gently; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges. the returns desk of a small public library, mid-afternoon. an adult anthro hare man in his forties stands behind the counter pressing a label onto the spine of a closed book with both paws, head down over the work, one ear folded back over itself. the counter is clear apart from the book in his paws, a cup of tea on a saucer, and a pen lying parallel to the edge. beside him a returns trolley is loaded with books stacked square and neat. behind him the shelves run back in even rows and are properly filled. one thing is out of place: a single book has slid forward off the top of the trolley and is caught halfway down, hanging there. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578598",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c3f59943-4a37-470b-860a-99e455832f12/original=true/c3f59943-4a37-470b-860a-99e455832f12.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578564",
+      "title": "Civitai prompt 153578564",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, falling straight down so the floor and the tops of things are bright and the corners fall off gently; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges.\n\nA dental surgery at the end of the day. An adult anthro crocodile man in his forties, long flat snout, heavy scaled jaw, lies back in the chair with his mouth open wide and held open by a block, one paw gripping the armrest hard enough to show the tendons, his eyes fixed on the ceiling. The overhead lamp is pulled down close over his face and is the only strong light. The instrument tray beside him is laid out in a clean row, every tool in its place, the waste bin lidded. His shirt is open at the collar and folded over the chair arm. One thing is out of place: his reading glasses, folded, sit on the floor where they fell.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578564",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ac47595e-fbef-41e5-9a94-dd5b02516db3/original=true/ac47595e-fbef-41e5-9a94-dd5b02516db3.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1020001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434978+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "26fbf10a355d429a4c0df1d41bf697ef2b01a6839c59f958b7ef4ff777858c21",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578564 fashion ai-image-prompts painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, falling straight down so the floor and the tops of things are bright and the corners fall off gently; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges. a dental surgery at the end of the day. an adult anthro crocodile man in his forties, long flat snout, heavy scaled jaw, lies back in the chair with his mouth open wide and held open by a block, one paw gripping the armrest hard enough to show the tendons, his eyes fixed on the ceiling. the overhead lamp is pulled down close over his face and is the only strong light. the instrument tray beside him is laid out in a clean row, every tool in its place, the waste bin lidded. his shirt is open at the collar and folded over the chair arm. one thing is out of place: his reading glasses, folded, sit on the floor where they fell. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578564",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ac47595e-fbef-41e5-9a94-dd5b02516db3/original=true/ac47595e-fbef-41e5-9a94-dd5b02516db3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578542",
+      "title": "Civitai prompt 153578542",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, falling straight down so the floor and the tops of things are bright and the corners fall off gently; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges.\n\nA county archive, after hours. An adult anthro mole man in his forties, low and broad, small deep-set eyes, heavy forepaws, pushes a flat trolley along the narrow gap between rolling stacks, both paws on the handle, leaning into it. The trolley carries one row of boxed files stacked square. The stacks stand closed and aligned and the aisle floor is swept clean. A clipboard hangs on the end of the stack without being touched. One thing is out of place: one stack has been left open a handspan, and the drawer face sticks out into the aisle.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578542",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/069bbc5d-6c70-411e-9e09-3b23c2035c69/original=true/069bbc5d-6c70-411e-9e09-3b23c2035c69.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1040001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.434991+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "1a234b63c06439a1aa1c8a3f841f2fd14c607bb93429838c0df5dcf62c72708f",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578542 fashion ai-image-prompts painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, falling straight down so the floor and the tops of things are bright and the corners fall off gently; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him, and small dense detail confined to the edges. a county archive, after hours. an adult anthro mole man in his forties, low and broad, small deep-set eyes, heavy forepaws, pushes a flat trolley along the narrow gap between rolling stacks, both paws on the handle, leaning into it. the trolley carries one row of boxed files stacked square. the stacks stand closed and aligned and the aisle floor is swept clean. a clipboard hangs on the end of the stack without being touched. one thing is out of place: one stack has been left open a handspan, and the drawer face sticks out into the aisle. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578542",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/069bbc5d-6c70-411e-9e09-3b23c2035c69/original=true/069bbc5d-6c70-411e-9e09-3b23c2035c69.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578499",
+      "title": "Civitai prompt 153578499",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. Painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, with the subject and the wall behind him evenly bright; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him.\n\nA driving school classroom in the evening. An adult anthro weasel man in his forties, long low body, small rounded ears, sharp narrow face, sits at a desk filling in an answer sheet with a pencil, shoulders hunched over the paper. The desks around him are empty and aligned. The projector screen behind him carries a diagram. His mug stands on the floor beside the desk leg where it will not be knocked. One thing is out of place: the pencil sharpener lies on its side with the shavings still in it.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578499",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e7427d6-d06c-4b52-b053-caad06a1763a/original=true/4e7427d6-d06c-4b52-b053-caad06a1763a.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1070001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435005+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c67fddf2d7efc95b7af0cb49d4da3a61dffbcfddba098a09c0e6379cd7d177d8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578499 fashion ai-image-prompts camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, with the subject and the wall behind him evenly bright; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere; the subject kept to one side of the frame with a calm open space beside him. a driving school classroom in the evening. an adult anthro weasel man in his forties, long low body, small rounded ears, sharp narrow face, sits at a desk filling in an answer sheet with a pencil, shoulders hunched over the paper. the desks around him are empty and aligned. the projector screen behind him carries a diagram. his mug stands on the floor beside the desk leg where it will not be knocked. one thing is out of place: the pencil sharpener lies on its side with the shavings still in it. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578499",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e7427d6-d06c-4b52-b053-caad06a1763a/original=true/4e7427d6-d06c-4b52-b053-caad06a1763a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578494",
+      "title": "Civitai prompt 153578494",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. Only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. Painterly digital illustration built like a screen-print poster: one hard light source, so the lit area reads as a bright box and everything outside it falls to deep blue-grey; a broad dry-brush texture in the shadows with visible bristle streaks; every surface matte and dry and clean unless the content names it otherwise, and only the named objects catching a sharp highlight; a restrained palette of cold sodium orange against deep blue-grey and near-black, with exactly one warm ochre note in the whole frame; high value contrast, edges crisp and cut, interior masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere.\n\nA convenience store at two in the morning. An adult anthro raccoon man in his forties, grey-furred with the black mask across his eyes and a ringed tail, kneels on the aisle floor restocking a low shelf, one paw pushing cartons forward into a straight row, the other holding a box cutter closed against his palm. He wears a short-sleeved store polo buttoned to the collar and a canvas apron over it, name tag pinned on the apron. The shelf above him is faced and even, every label turned out. His crate sits beside his knee. One thing is out of place: a single carton has tipped onto its side and rolled a handspan out of the row.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578494",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/43b4fe52-e976-44d2-a93d-c8acf97d52bd/original=true/43b4fe52-e976-44d2-a93d-c8acf97d52bd.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1090001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435022+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "06147e9869a0260433adff5cb3e76d4de3d059585ea3a520482b749364d48771",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153578494 architecture ai-image-prompts camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. painterly digital illustration built like a screen-print poster: one hard light source, so the lit area reads as a bright box and everything outside it falls to deep blue-grey; a broad dry-brush texture in the shadows with visible bristle streaks; every surface matte and dry and clean unless the content names it otherwise, and only the named objects catching a sharp highlight; a restrained palette of cold sodium orange against deep blue-grey and near-black, with exactly one warm ochre note in the whole frame; high value contrast, edges crisp and cut, interior masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere. a convenience store at two in the morning. an adult anthro raccoon man in his forties, grey-furred with the black mask across his eyes and a ringed tail, kneels on the aisle floor restocking a low shelf, one paw pushing cartons forward into a straight row, the other holding a box cutter closed against his palm. he wears a short-sleeved store polo buttoned to the collar and a canvas apron over it, name tag pinned on the apron. the shelf above him is faced and even, every label turned out. his crate sits beside his knee. one thing is out of place: a single carton has tipped onto its side and rolled a handspan out of the row. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578494",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/43b4fe52-e976-44d2-a93d-c8acf97d52bd/original=true/43b4fe52-e976-44d2-a93d-c8acf97d52bd.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578489",
+      "title": "Civitai prompt 153578489",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. Only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. Painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, with the subject and the wall behind him evenly bright; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere.\n\nA post office counter in the hour before closing. An adult anthro otter man in his forties, long low body, broad flat muzzle, small round ears, stands behind the counter weighing a parcel on a flat scale, both paws steadying it, eyes on the dial. He wears a grey clerical shirt buttoned to the wrist, a dark tie, and a lanyard with his badge clipped square. Behind him the pigeonholes are filled level and the stamp booklets are stacked in order. A hand-held scanner rests in its cradle. One thing is out of place: the tape dispenser sits with its loose end already pulled out and stuck to the counter.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578489",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9503978e-fd4b-407a-bcc1-cf4fcd64103a/original=true/9503978e-fd4b-407a-bcc1-cf4fcd64103a.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1100001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435036+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "21ebc5da2be0341fdefe4b666e40feb8c4c34ff8608ecab5e69c1a456f5da66b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578489 fashion ai-image-prompts camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. painterly digital illustration built like a clean editorial print: flat overhead utility light, neutral white, with the subject and the wall behind him evenly bright; a broad dry-brush texture with visible bristle streaks, never airbrushed; every surface matte and dry, clean and in order, with only the objects named in the content catching a highlight; a restrained palette of clean white, warm grey and worn wood, with exactly one note of colour coming from the content; high value contrast, edges crisp and cut, masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere. a post office counter in the hour before closing. an adult anthro otter man in his forties, long low body, broad flat muzzle, small round ears, stands behind the counter weighing a parcel on a flat scale, both paws steadying it, eyes on the dial. he wears a grey clerical shirt buttoned to the wrist, a dark tie, and a lanyard with his badge clipped square. behind him the pigeonholes are filled level and the stamp booklets are stacked in order. a hand-held scanner rests in its cradle. one thing is out of place: the tape dispenser sits with its loose end already pulled out and stuck to the counter. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578489",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9503978e-fd4b-407a-bcc1-cf4fcd64103a/original=true/9503978e-fd4b-407a-bcc1-cf4fcd64103a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578455",
+      "title": "Civitai prompt 153578455",
+      "category": "architecture",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. Only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. The figure stands to one side of the frame and is turned three-quarters away from the camera, working toward the far edge of the picture, leaving the near half calm and open. Painterly digital illustration built like a screen-print poster: one hard light source, so the lit area reads as a bright box and everything outside it falls to deep blue-grey; a broad dry-brush texture in the shadows with visible bristle streaks; every surface matte and dry and clean unless the content names it otherwise, and only the named objects catching a sharp highlight; a restrained palette of cold sodium orange against deep blue-grey and near-black, with exactly one warm ochre note in the whole frame; high value contrast, edges crisp and cut, interior masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere.\n\nA taxi waiting at the kerb after midnight. An adult anthro fox man in his forties, narrow muzzle, tall ears, amber eyes, sits in the driver seat with the door open and one boot on the road, a folded newspaper on the wheel, looking at his phone held low. He wears a dark zip jacket over a collared shirt and the cab company badge on a cord. The cab is swept and the meter is dark and off. The street beyond is empty and dry. One thing is out of place: a paper coffee cup sits on the roof of the cab where he put it down.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578455",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0c170ba5-1d73-4336-bd90-ad3502ade5eb/original=true/0c170ba5-1d73-4336-bd90-ad3502ade5eb.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1150001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435053+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "879e4386e636497d9a8a9b72f44d2f9a99e6926770a092e96ec42e3b81aca33b",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "architecture",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153578455 architecture ai-image-prompts camera at standing eye height, level with the subject, the horizon crossing the frame near the middle; absolutely no high angle, no bird eye view, no looking down at the floor. only one person appears in the whole frame; no second figure, no person in the background, no mirror or reflection of him. the figure stands to one side of the frame and is turned three-quarters away from the camera, working toward the far edge of the picture, leaving the near half calm and open. painterly digital illustration built like a screen-print poster: one hard light source, so the lit area reads as a bright box and everything outside it falls to deep blue-grey; a broad dry-brush texture in the shadows with visible bristle streaks; every surface matte and dry and clean unless the content names it otherwise, and only the named objects catching a sharp highlight; a restrained palette of cold sodium orange against deep blue-grey and near-black, with exactly one warm ochre note in the whole frame; high value contrast, edges crisp and cut, interior masses simplified into flat planes; visible paper grain over the whole image; collectible art print quality, no soft focus anywhere. a taxi waiting at the kerb after midnight. an adult anthro fox man in his forties, narrow muzzle, tall ears, amber eyes, sits in the driver seat with the door open and one boot on the road, a folded newspaper on the wheel, looking at his phone held low. he wears a dark zip jacket over a collared shirt and the cab company badge on a cord. the cab is swept and the meter is dark and off. the street beyond is empty and dry. one thing is out of place: a paper coffee cup sits on the roof of the cab where he put it down. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578455",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0c170ba5-1d73-4336-bd90-ad3502ade5eb/original=true/0c170ba5-1d73-4336-bd90-ad3502ade5eb.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578391",
+      "title": "Civitai prompt 153578391",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Cinematic still from a hand painted animated film. Camera close on a wide lens, the room bending away behind the subject; the frame closes on him at the chest, so the picture is about his face and his hands and not about the room. A near object is cropped dark and out of focus across the bottom of the frame, standing between the lens and him. One directional source outside the frame rakes across him from behind the left shoulder, so one side of his face is bright and the other falls away into shadow. Only one figure is in the picture. Painterly brushwork with visible grain, deep saturated shadows, high value contrast, edges cut hard, no soft focus on the face. The floor is one flat tone and the walls are one flat tone.\n\nA tailor shop in the last of the afternoon. An adult anthro marten man in his forties, slender, long neck, small rounded ears, holds a tape against the shoulder seam of a jacket on a dummy, chin lifted, one eye narrowed, measuring by eye before he writes the number down. His tie is loosened and the collar of his shirt is open at the throat. A hanging length of cloth crosses the near left corner of the frame, out of focus. The light comes in low from a window off to the right and cuts across the dummy and his forearm.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578391",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8b2236bb-a3c7-4550-ae4b-63b1360b853a/original=true/8b2236bb-a3c7-4550-ae4b-63b1360b853a.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1260001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435067+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "a5877b16ea0239ef158d4591fe6e29fe4b340b9b09e9ebf4a113f01f78de22c9",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153578391 image ai-image-prompts cinematic still from a hand painted animated film. camera close on a wide lens, the room bending away behind the subject; the frame closes on him at the chest, so the picture is about his face and his hands and not about the room. a near object is cropped dark and out of focus across the bottom of the frame, standing between the lens and him. one directional source outside the frame rakes across him from behind the left shoulder, so one side of his face is bright and the other falls away into shadow. only one figure is in the picture. painterly brushwork with visible grain, deep saturated shadows, high value contrast, edges cut hard, no soft focus on the face. the floor is one flat tone and the walls are one flat tone. a tailor shop in the last of the afternoon. an adult anthro marten man in his forties, slender, long neck, small rounded ears, holds a tape against the shoulder seam of a jacket on a dummy, chin lifted, one eye narrowed, measuring by eye before he writes the number down. his tie is loosened and the collar of his shirt is open at the throat. a hanging length of cloth crosses the near left corner of the frame, out of focus. the light comes in low from a window off to the right and cuts across the dummy and his forearm. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578391",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8b2236bb-a3c7-4550-ae4b-63b1360b853a/original=true/8b2236bb-a3c7-4550-ae4b-63b1360b853a.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578389",
+      "title": "Civitai prompt 153578389",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Cinematic still from a hand painted animated film. Camera close on a wide lens, the room bending away behind the subject; the frame closes on him at the chest, so the picture is about his face and his hands and not about the room. A near object is cropped dark and out of focus across the bottom of the frame, standing between the lens and him. One directional source outside the frame rakes across him from behind the left shoulder, so one side of his face is bright and the other falls away into shadow. Only one figure is in the picture. Painterly brushwork with visible grain, deep saturated shadows, high value contrast, edges cut hard, no soft focus on the face. The floor is one flat tone and the walls are one flat tone.\n\nAn optician workbench at dusk. An adult anthro owl man in his forties, round facial disc, large forward eyes, short beak, holds one lens up between his eye and the bare bulb behind him, turning it slowly, watching the light bend through it. His brow is pulled down in concentration and his beak is slightly open. The near edge of the bench is cropped dark across the bottom of the frame with two frames lying on it out of focus. The bulb is the only light and it is behind the lens.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578389",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b9493edc-e0c3-4cdf-ba82-7619b5f628ff/original=true/b9493edc-e0c3-4cdf-ba82-7619b5f628ff.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1270001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435080+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6c67647dc1b4fbd814c7c810dbc8e266f83a7d3d10262249b13e56f1b3bde974",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153578389 image ai-image-prompts cinematic still from a hand painted animated film. camera close on a wide lens, the room bending away behind the subject; the frame closes on him at the chest, so the picture is about his face and his hands and not about the room. a near object is cropped dark and out of focus across the bottom of the frame, standing between the lens and him. one directional source outside the frame rakes across him from behind the left shoulder, so one side of his face is bright and the other falls away into shadow. only one figure is in the picture. painterly brushwork with visible grain, deep saturated shadows, high value contrast, edges cut hard, no soft focus on the face. the floor is one flat tone and the walls are one flat tone. an optician workbench at dusk. an adult anthro owl man in his forties, round facial disc, large forward eyes, short beak, holds one lens up between his eye and the bare bulb behind him, turning it slowly, watching the light bend through it. his brow is pulled down in concentration and his beak is slightly open. the near edge of the bench is cropped dark across the bottom of the frame with two frames lying on it out of focus. the bulb is the only light and it is behind the lens. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578389",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b9493edc-e0c3-4cdf-ba82-7619b5f628ff/original=true/b9493edc-e0c3-4cdf-ba82-7619b5f628ff.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578282",
+      "title": "Civitai prompt 153578282",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "Camera very close over a watchmaker bench at night, so close that only his paws, his chest and three-quarters of his face are inside the picture, and the top of his head runs off the upper edge. An adult anthro hedgehog man in his fifties, narrow snout, short spines swept back, holds a loupe to one eye with one paw and steadies a watch movement with the other, breath held, mouth slightly open. He wears a work vest over a shirt. He looks down and off toward the lower left at the movement, and the left side of the frame stays emptier than the right. Two thirds of the frame sits in one quiet cold shadow mass where the clutter is swallowed whole, and a single warm light picks out only what he is working on. The lit part is only the brass movement and the tip of his tools; the trays of parts and the shelves behind him go into the dark. Painterly digital illustration, dry brush texture with visible grain, edges cut hard, deep saturated shadow, screen-print poster quality. Only one figure is in the picture, and he never looks at the camera.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578282",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a558c1ea-919d-479c-99ea-4512df778856/original=true/a558c1ea-919d-479c-99ea-4512df778856.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1430001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435095+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "fd9c4fc2db6ef7d87b0def4581afe56e36c4f1265b19c17987932651809648c6",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153578282 image ai-image-prompts camera very close over a watchmaker bench at night, so close that only his paws, his chest and three-quarters of his face are inside the picture, and the top of his head runs off the upper edge. an adult anthro hedgehog man in his fifties, narrow snout, short spines swept back, holds a loupe to one eye with one paw and steadies a watch movement with the other, breath held, mouth slightly open. he wears a work vest over a shirt. he looks down and off toward the lower left at the movement, and the left side of the frame stays emptier than the right. two thirds of the frame sits in one quiet cold shadow mass where the clutter is swallowed whole, and a single warm light picks out only what he is working on. the lit part is only the brass movement and the tip of his tools; the trays of parts and the shelves behind him go into the dark. painterly digital illustration, dry brush texture with visible grain, edges cut hard, deep saturated shadow, screen-print poster quality. only one figure is in the picture, and he never looks at the camera. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578282",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a558c1ea-919d-479c-99ea-4512df778856/original=true/a558c1ea-919d-479c-99ea-4512df778856.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578253",
+      "title": "Civitai prompt 153578253",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "A bakery front at closing time, seen through the glass of the display case. Foreground: the near edge of the case and a row of empty trays sit at the very bottom of the picture, soft and dark, out of focus. Behind them, an adult anthro hare man in his thirties, long ears folded back, wipes the inside of the glass with one paw in slow circles, the other paw braced on the frame. He wears an apron over a rolled-sleeve shirt. He looks off toward the far right at the street outside, and the right side of the frame stays emptier than the left. Two thirds of the frame sits in one quiet cold shadow mass where the clutter is swallowed whole, and a single warm light picks out only what he is working on. The lit part is only the circle his paw has just cleared on the glass; the racks and the ovens behind him go into the dark. Painterly digital illustration, dry brush texture with visible grain, edges cut hard, deep saturated shadow, screen-print poster quality. Only one figure is in the picture, and he never looks at the camera.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578253",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d5e59480-1d82-4987-ab7d-27eb9f370848/original=true/d5e59480-1d82-4987-ab7d-27eb9f370848.jpeg",
+      "model": "wulverKrea2_v05_fp8",
+      "model_version_ids": [],
+      "width": 2688,
+      "height": 1512,
+      "seed": 1440001,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435107+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "f98a40caf68b6fffabbbcd54afa1c5ea475a6cd0c6a034ed8ec3246790f9db6d",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153578253 image ai-image-prompts a bakery front at closing time, seen through the glass of the display case. foreground: the near edge of the case and a row of empty trays sit at the very bottom of the picture, soft and dark, out of focus. behind them, an adult anthro hare man in his thirties, long ears folded back, wipes the inside of the glass with one paw in slow circles, the other paw braced on the frame. he wears an apron over a rolled-sleeve shirt. he looks off toward the far right at the street outside, and the right side of the frame stays emptier than the left. two thirds of the frame sits in one quiet cold shadow mass where the clutter is swallowed whole, and a single warm light picks out only what he is working on. the lit part is only the circle his paw has just cleared on the glass; the racks and the ovens behind him go into the dark. painterly digital illustration, dry brush texture with visible grain, edges cut hard, deep saturated shadow, screen-print poster quality. only one figure is in the picture, and he never looks at the camera. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578253",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d5e59480-1d82-4987-ab7d-27eb9f370848/original=true/d5e59480-1d82-4987-ab7d-27eb9f370848.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153578865",
+      "title": "Civitai prompt 153578865",
+      "category": "fashion",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "style : semi realistic, league of legends art, simple geometric shapes, 96yottea, @96yottea\nA gothic student walks in a otherwise colorful school ambient\nImage features a young woman with taned skin and purple hair, styled in a short, wavy bob. Her makeup is dramatic, with dark, smoky eyes and black lipstick. She has a small  choker. Her right hand is positioned near her face, while her left hand rests on her chest over her heart. \nShe wears a chain jumper outfit, white bishop-sleeve shirt, lace cuffs, black lace-trim bodice, double chain drapes, black belt, lace peplum, grey pleated skirt, striped knee socks, combat boots, all contrasting with her really tanned skin\nBehind her a trail of shadows over the way's concrete pavement that turns to a a trail of dead plants and flowers behind her\nShe is surrounded by a pink and purple flowers garden, with white and pink petals scattered around her. \nThe background is a soft pink, which contrasts with the darker elements of her outfit and makeup.\n The image has a sensual and Gothic aesthetic, with a focus on purple and pink hues. The overall composition is both provocative and artistic, emphasizing the model's alternative and stylish appearance.\nmasterpiece, best quality, amazing quality, very aesthetic, absurdres, depth of field, perfect hands\nenglish shcool outdoors in teal and orange tones background\nTall vertical 2:3 poster composition.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153578865",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2dba952d-2e60-45dd-936f-63ce83fb3a84/original=true/2dba952d-2e60-45dd-936f-63ce83fb3a84.jpeg",
+      "model_version_ids": [
+        3072332,
+        3139440
+      ],
+      "width": 832,
+      "height": 1248,
+      "seed": 1656491649,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-27T19:48:03.435123+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "6c743406e60fbacef81ff94279df75e9b2fb3a7bc0e2ad0a697944a20f0934c5",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "other",
+      "modality": "text",
+      "models": [],
+      "search_text": "civitai prompt 153578865 fashion ai-image-prompts style : semi realistic, league of legends art, simple geometric shapes, 96yottea, @96yottea a gothic student walks in a otherwise colorful school ambient image features a young woman with taned skin and purple hair, styled in a short, wavy bob. her makeup is dramatic, with dark, smoky eyes and black lipstick. she has a small choker. her right hand is positioned near her face, while her left hand rests on her chest over her heart. she wears a chain jumper outfit, white bishop-sleeve shirt, lace cuffs, black lace-trim bodice, double chain drapes, black belt, lace peplum, grey pleated skirt, striped knee socks, combat boots, all contrasting with her really tanned skin behind her a trail of shadows over the way's concrete pavement that turns to a a trail of dead plants and flowers behind her she is surrounded by a pink and purple flowers garden, with white and pink petals scattered around her. the background is a soft pink, which contrasts with the darker elements of her outfit and makeup. the image has a sensual and gothic aesthetic, with a focus on purple and pink hues. the overall composition is both provocative and artistic, emphasizing the model's alternative and stylish appearance. masterpiece, best quality, amazing quality, very aesthetic, absurdres, depth of field, perfect hands english shcool outdoors in teal and orange tones background tall vertical 2:3 poster composition. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153578865",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2dba952d-2e60-45dd-936f-63ce83fb3a84/original=true/2dba952d-2e60-45dd-936f-63ce83fb3a84.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-27T10:29:51.193218+00:00",
-  "prompt_count": 4861,
+  "generated_at": "2026-12-27T19:48:09.608107+00:00",
+  "prompt_count": 4890,
   "translation": {
     "language": "ar",
     "translated_count": 0,
     "skipped_count": 4823,
-    "failed_count": 38,
-    "updated_at": "2026-12-27T10:29:49Z"
+    "failed_count": 67,
+    "updated_at": "2026-12-27T19:48:08Z"
   }
 }
