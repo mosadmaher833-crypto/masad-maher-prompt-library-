@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T00:14:54.868368+00:00",
+  "generated_at": "2026-12-29T11:17:33.127424+00:00",
   "sources": {
-    "openai": 9,
+    "openai": 5,
     "gemini": 0,
     "prompt-engineering-guide": 0,
     "microsoft": 14
@@ -9,7 +9,7 @@
   "candidates": [
     {
       "id": "openai-1",
-      "title": "OpenAI — gpt-oss-safeguard-guide.md",
+      "title": "OpenAI — README.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
       "tags": [
@@ -23,14 +23,14 @@
       "source": "OpenAI",
       "source_id": "openai",
       "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide.md",
+      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:46.899793+00:00"
+      "discovered_at": "2026-12-29T11:17:25.970096+00:00"
     },
     {
       "id": "openai-2",
-      "title": "OpenAI — run-transformers.md",
+      "title": "OpenAI — README.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
       "tags": [
@@ -44,14 +44,14 @@
       "source": "OpenAI",
       "source_id": "openai",
       "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
+      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:47.872086+00:00"
+      "discovered_at": "2026-12-29T11:17:27.330433+00:00"
     },
     {
       "id": "openai-3",
-      "title": "OpenAI — run-transformers.md",
+      "title": "OpenAI — README.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
       "tags": [
@@ -65,14 +65,14 @@
       "source": "OpenAI",
       "source_id": "openai",
       "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
+      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:47.872147+00:00"
+      "discovered_at": "2026-12-29T11:17:27.330498+00:00"
     },
     {
       "id": "openai-4",
-      "title": "OpenAI — run-transformers.md",
+      "title": "OpenAI — README.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
       "tags": [
@@ -86,14 +86,14 @@
       "source": "OpenAI",
       "source_id": "openai",
       "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
+      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:47.872218+00:00"
+      "discovered_at": "2026-12-29T11:17:27.330575+00:00"
     },
     {
       "id": "openai-5",
-      "title": "OpenAI — run-transformers.md",
+      "title": "OpenAI — README.md",
       "category": "prompt-engineering",
       "subcategory": "official-github-prompts",
       "tags": [
@@ -107,97 +107,13 @@
       "source": "OpenAI",
       "source_id": "openai",
       "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md",
+      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:47.872285+00:00"
+      "discovered_at": "2026-12-29T11:17:27.330648+00:00"
     },
     {
-      "id": "openai-6",
-      "title": "OpenAI — openai-harmony.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.\nKnowledge cutoff: 2024-06\nCurrent date: 2025-06-28\n\nReasoning: high\n\n# Valid channels: analysis, commentary, final. Channel must be included for every message.\nCalls to these tools must go to the commentary channel: 'functions'.<|end|><|start|>developer<|message|># Instructions\n\nUse a friendly tone.\n\n# Tools\n\n## functions\n\nnamespace functions {\n\n// Gets the location of the user.\ntype get_location = () => any;\n\n// Gets the current weather in the provided location.\ntype get_current_weather = (_: {\n// The city and state, e.g. San Francisco, CA\nlocation: string,\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n// Gets the current weather in the provided list of locations.\ntype get_multiple_weathers = (_: {\n// List of city and state, e.g. [\"San Francisco, CA\", \"New York, NY\"]\nlocations: string[],\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n} // namespace functions<|end|><|start|>user<|message|>What is the weather like in SF?<|end|><|start|>assistant",
-      "quality_score": 8.7,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:48.293861+00:00"
-    },
-    {
-      "id": "openai-7",
-      "title": "OpenAI — openai-harmony.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.\nKnowledge cutoff: 2024-06\nCurrent date: 2025-06-28\n\nReasoning: high\n\n# Valid channels: analysis, commentary, final. Channel must be included for every message.\nCalls to these tools must go to the commentary channel: 'functions'.<|end|><|start|>developer<|message|># Instructions\n\nUse a friendly tone.\n\n# Tools\n\n## functions\n\nnamespace functions {\n\n// Gets the location of the user.\ntype get_location = () => any;\n\n// Gets the current weather in the provided location.\ntype get_current_weather = (_: {\n// The city and state, e.g. San Francisco, CA\nlocation: string,\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n// Gets the current weather in the provided list of locations.\ntype get_multiple_weathers = (_: {\n// List of city and state, e.g. [\"San Francisco, CA\", \"New York, NY\"]\nlocations: string[],\nformat?: \"celsius\" | \"fahrenheit\", // default: celsius\n}) => any;\n\n} // namespace functions<|end|><|start|>user<|message|>What is the weather like in SF?<|end|><|start|>assistant<|channel|>analysis<|message|>Need to use function get_current_weather.<|end|><|start|>assistant<|channel|>commentary to=functions.get_current_weather <|constrain|>json<|message|>{\"location\":\"San Francisco\"}<|call|><|start|>functions.get_current_weather to=assistant<|channel|>commentary<|message|>{\"sunny\": true, \"temperature\": 20}<|end|><|start|>assistant",
-      "quality_score": 8.7,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:48.293948+00:00"
-    },
-    {
-      "id": "openai-8",
-      "title": "OpenAI — openai-harmony.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.\nKnowledge cutoff: 2024-06\nCurrent date: 2025-06-28\n\nReasoning: high\n\n# Tools\n\n## browser\n\n// Tool for browsing.\n// The `cursor` appears in brackets before each browsing display: `[{cursor}]`.\n// Cite information from the tool using the following format:\n// `【{cursor}†L{line_start}(-L{line_end})?】`, for example: `【6†L9-L11】` or `【8†L3】`.\n// Do not quote more than 10 words directly from the tool output.\n// sources=web (default: web)\nnamespace browser {\n\n// Searches for information related to `query` and displays `topn` results.\ntype search = (_: {\nquery: string,\ntopn?: number, // default: 10\nsource?: string,\n}) => any;\n\n// Opens the link `id` from the page indicated by `cursor` starting at line number `loc`, showing `num_lines` lines.\n// Valid link ids are displayed with the formatting: `【{id}†.*】`.\n// If `cursor` is not provided, the most recent page is implied.\n// If `id` is a string, it is treated as a fully qualified URL associated with `source`.\n// If `loc` is not provided, the viewport will be positioned at the beginning of the document or centered on the most relevant passage, if available.\n// Use this function without `id` to scroll to a new location of an opened page.\ntype open = (_: {\nid?: number | string, // default: -1\ncursor?: number, // default: -1\nloc?: number, // default: -1\nnum_lines?: number, // default: -1\nview_source?: boolean, // default: false\nsource?: string,\n}) => any;\n\n// Finds exact matches of `pattern` in the current page, or the page given by `cursor`.\ntype find = (_: {\npattern: string,\ncursor?: number, // default: -1\n}) => any;\n\n} // namespace browser\n\n# Valid channels: analysis, commentary, final. Channel must be included for every message.<|end|>",
-      "quality_score": 8.7,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:48.294160+00:00"
-    },
-    {
-      "id": "openai-9",
-      "title": "OpenAI — openai-harmony.md",
-      "category": "prompt-engineering",
-      "subcategory": "official-github-prompts",
-      "tags": [
-        "openai",
-        "github",
-        "imported",
-        "licensed"
-      ],
-      "prompt": "<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.\nKnowledge cutoff: 2024-06\nCurrent date: 2025-06-28\n\nReasoning: high\n\n# Tools\n\n## python\n\nUse this tool to execute Python code in your chain of thought. The code will not be shown to the user. This tool should be used for internal reasoning, but not for code that is intended to be visible to the user (e.g. when creating plots, tables, or files).\n\nWhen you send a message containing Python code to python, it will be executed in a stateful Jupyter notebook environment. python will respond with the output of the execution or time out after 120.0 seconds. The drive at '/mnt/data' can be used to save and persist user files. Internet access for this session is UNKNOWN. Depends on the cluster.\n\n# Valid channels: analysis, commentary, final. Channel must be included for every message.<|end|>",
-      "quality_score": 8.0,
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_repository": "openai/openai-cookbook",
-      "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md",
-      "license": "MIT",
-      "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:48.294234+00:00"
-    },
-    {
-      "id": "microsoft-10",
+      "id": "microsoft-6",
       "title": "Microsoft — Devils Advocate.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -215,10 +131,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Devils Advocate.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:51.716950+00:00"
+      "discovered_at": "2026-12-29T11:17:30.397465+00:00"
     },
     {
-      "id": "microsoft-11",
+      "id": "microsoft-7",
       "title": "Microsoft — Peer Teaching.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -236,10 +152,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Peer Teaching.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:51.946383+00:00"
+      "discovered_at": "2026-12-29T11:17:30.622694+00:00"
     },
     {
-      "id": "microsoft-12",
+      "id": "microsoft-8",
       "title": "Microsoft — Simulator.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -257,10 +173,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:52.320818+00:00"
+      "discovered_at": "2026-12-29T11:17:30.966411+00:00"
     },
     {
-      "id": "microsoft-13",
+      "id": "microsoft-9",
       "title": "Microsoft — Team Member.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -278,10 +194,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Member.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:52.494166+00:00"
+      "discovered_at": "2026-12-29T11:17:31.144023+00:00"
     },
     {
-      "id": "microsoft-14",
+      "id": "microsoft-10",
       "title": "Microsoft — Team Pre-mortem Coach.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -299,10 +215,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Pre-mortem Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:52.669518+00:00"
+      "discovered_at": "2026-12-29T11:17:31.329802+00:00"
     },
     {
-      "id": "microsoft-15",
+      "id": "microsoft-11",
       "title": "Microsoft — Team Reflection Coach.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -320,10 +236,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Reflection Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:52.857853+00:00"
+      "discovered_at": "2026-12-29T11:17:31.498321+00:00"
     },
     {
-      "id": "microsoft-16",
+      "id": "microsoft-12",
       "title": "Microsoft — Tutor.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -341,10 +257,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Tutor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:53.041457+00:00"
+      "discovered_at": "2026-12-29T11:17:31.678635+00:00"
     },
     {
-      "id": "microsoft-17",
+      "id": "microsoft-13",
       "title": "Microsoft — Writing Mentor.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -362,10 +278,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Writing Mentor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:53.412250+00:00"
+      "discovered_at": "2026-12-29T11:17:31.867087+00:00"
     },
     {
-      "id": "microsoft-18",
+      "id": "microsoft-14",
       "title": "Microsoft — Diagnostic Quiz Generator.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -383,10 +299,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Diagnostic Quiz Generator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:53.889451+00:00"
+      "discovered_at": "2026-12-29T11:17:32.251947+00:00"
     },
     {
-      "id": "microsoft-19",
+      "id": "microsoft-15",
       "title": "Microsoft — Explainer.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -404,10 +320,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Explainer.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:54.080618+00:00"
+      "discovered_at": "2026-12-29T11:17:32.445340+00:00"
     },
     {
-      "id": "microsoft-20",
+      "id": "microsoft-16",
       "title": "Microsoft — Individualized Student Assistance.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -425,10 +341,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Individualized Student Assistance.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:54.265543+00:00"
+      "discovered_at": "2026-12-29T11:17:32.604037+00:00"
     },
     {
-      "id": "microsoft-21",
+      "id": "microsoft-17",
       "title": "Microsoft — Interactive Lecture.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -446,10 +362,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Interactive Lecture.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:54.500224+00:00"
+      "discovered_at": "2026-12-29T11:17:32.769497+00:00"
     },
     {
-      "id": "microsoft-22",
+      "id": "microsoft-18",
       "title": "Microsoft — Lesson Planner.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -467,10 +383,10 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Lesson Planner.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:54.684722+00:00"
+      "discovered_at": "2026-12-29T11:17:32.949085+00:00"
     },
     {
-      "id": "microsoft-23",
+      "id": "microsoft-19",
       "title": "Microsoft — Meeting Summary.MD",
       "category": "education",
       "subcategory": "official-github-prompts",
@@ -488,7 +404,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Administration/Prompts/Meeting Summary.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-29T00:14:54.868261+00:00"
+      "discovered_at": "2026-12-29T11:17:33.127330+00:00"
     }
   ]
 }

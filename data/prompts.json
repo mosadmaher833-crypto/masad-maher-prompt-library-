@@ -35968,7 +35968,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "ddfff786fd91d2d6a8982429ac426073afb89e55245b5ca55fd725a25f07a793",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -36040,7 +36040,7 @@
       "import_method": "enabled_connector_auto_publish",
       "prompt_hash": "bfb834083faeec12feba08615c09b8c924f96a52ef91cbd206caf76ab8ee2410",
       "translation_status": "failed",
-      "translation_error": "HTTP Error 400: Bad Request",
+      "translation_error": "HTTP Error 429: Too Many Requests",
       "task_type": "prompt-engineering",
       "modality": "text",
       "models": [
@@ -226457,15 +226457,201 @@
           "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/84b558ef-fef4-4bda-b448-4ce49394c3ba/original=true/84b558ef-fef4-4bda-b448-4ce49394c3ba.jpeg"
         }
       ]
+    },
+    {
+      "id": "civitai-151115472",
+      "title": "Civitai prompt 151115472",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "anime style, high quality, 1girl, solo, japanese girl, long brown hair with bangs, smiling expression, peace sign gesture, black cardigan over a white collared shirt, grey plaid pleated miniskirt, white cable-knit leg warmers, black loafers, small black shoulder bag. She stands on a bustling Tokyo sidewalk at night, positioned in the center of the frame with a confident pose and wide stance. To her left, a glowing blue vending machine illuminates her side with cool light, while vibrant neon signs and a Starbucks storefront create a colorful, bokeh-filled urban backdrop. The scene is captured from a slightly low angle to emphasize her stature, using a wide-angle perspective that pulls in the surrounding city atmosphere. Cinematic night lighting features a mix of harsh artificial street lamps and soft neon glows, creating deep shadows and bright highlights on her hair and clothing.",
+      "quality_score": 8.7,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/151115472",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b3534628-035b-4020-ab06-2a3aa6b02b26/original=true/b3534628-035b-4020-ab06-2a3aa6b02b26.jpeg",
+      "model": "fnMomentAnimaTurbo_v40NoTurbo",
+      "model_version_ids": [
+        3274802
+      ],
+      "width": 1280,
+      "height": 1920,
+      "seed": 258760431317698,
+      "negative_prompt": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia,",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-29T11:17:34.907046+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "c57ea503f67c492c119a656bfd8631e1f875ce07d2c5eec2b94fa5b8955748ef",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 151115472 image ai-image-prompts anime style, high quality, 1girl, solo, japanese girl, long brown hair with bangs, smiling expression, peace sign gesture, black cardigan over a white collared shirt, grey plaid pleated miniskirt, white cable-knit leg warmers, black loafers, small black shoulder bag. she stands on a bustling tokyo sidewalk at night, positioned in the center of the frame with a confident pose and wide stance. to her left, a glowing blue vending machine illuminates her side with cool light, while vibrant neon signs and a starbucks storefront create a colorful, bokeh-filled urban backdrop. the scene is captured from a slightly low angle to emphasize her stature, using a wide-angle perspective that pulls in the surrounding city atmosphere. cinematic night lighting features a mix of harsh artificial street lamps and soft neon glows, creating deep shadows and bright highlights on her hair and clothing. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/151115472",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b3534628-035b-4020-ab06-2a3aa6b02b26/original=true/b3534628-035b-4020-ab06-2a3aa6b02b26.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153772087",
+      "title": "Civitai prompt 153772087",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api",
+        "Kling"
+      ],
+      "prompt": "Medium shot, adult female character with animal ears and tail, rendered in a smooth, luminous digital illustration style resembling \"Monsters Take ID Photos\".\nShe has short, wavy peach-pink hair with blunt bangs, adorned with multiple rhinestone hair clips and two curved white horns. Her face features pale skin with heavy rosy blush, large glossy pinkish-purple eyes with long lashes glancing slightly upward, a small button nose, and a pouting mouth. She wears a pastel pink blazer covered in sparkling crystal brooches, accented by a fluffy white faux-fur collar, a ruffled cream blouse with a pink ribbon tie, a pleated cream mini-skirt, and white tights. A peach-pink pointed devil tail extends behind her.\nShe sits on a metallic stool inside a photo booth with adorable pose, holding a grumpy expression. In the foreground on the bench are a peach satin drawstring pouch and a pearl bracelet, framed against blue-purple pleated photo booth curtains under an overhead pink ring light.\nseductive expression, beautiful body, beautiful breasts, alluring jewelry set, realistic physical body structure, light sweat skin, (beautiful detailed eyes:1.2), (detailed pupils:1.1), realistic skin texture, centered subject, emotional expression, cinematic lighting, photorealistic bokeh, natural blur transition, masterpiece, best quality, intricate details, realistic lighting effects, warm tones, shot on 85mm f/1.4 lens, shallow depth of field, sharp focus.",
+      "quality_score": 9.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153772087",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/16ef2d12-0b7f-43b2-acae-716e8698c873/original=true/16ef2d12-0b7f-43b2-acae-716e8698c873.jpeg",
+      "model_version_ids": [
+        3515035
+      ],
+      "width": 768,
+      "height": 1344,
+      "seed": 1674003768,
+      "negative_prompt": "worst quality, bad quality, poorly detailed, worst detail, bad detail, displeasing, low quality,, blurry, (deformed:1.3), extra fingers, cartoon, 3d, anime, bad anatomy, 2d, ugly, old, fat,  bad proportions, bad perspective, error, censored, watermark, bad eyes, deformed eyes",
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-29T11:17:34.907087+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "52fec7a0b8b13c256c4dc8b45f03f34e138183953ccc8e25151671c01c59a0d8",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [
+        "Kling"
+      ],
+      "search_text": "civitai prompt 153772087 image ai-image-prompts medium shot, adult female character with animal ears and tail, rendered in a smooth, luminous digital illustration style resembling \"monsters take id photos\". she has short, wavy peach-pink hair with blunt bangs, adorned with multiple rhinestone hair clips and two curved white horns. her face features pale skin with heavy rosy blush, large glossy pinkish-purple eyes with long lashes glancing slightly upward, a small button nose, and a pouting mouth. she wears a pastel pink blazer covered in sparkling crystal brooches, accented by a fluffy white faux-fur collar, a ruffled cream blouse with a pink ribbon tie, a pleated cream mini-skirt, and white tights. a peach-pink pointed devil tail extends behind her. she sits on a metallic stool inside a photo booth with adorable pose, holding a grumpy expression. in the foreground on the bench are a peach satin drawstring pouch and a pearl bracelet, framed against blue-purple pleated photo booth curtains under an overhead pink ring light. seductive expression, beautiful body, beautiful breasts, alluring jewelry set, realistic physical body structure, light sweat skin, (beautiful detailed eyes:1.2), (detailed pupils:1.1), realistic skin texture, centered subject, emotional expression, cinematic lighting, photorealistic bokeh, natural blur transition, masterpiece, best quality, intricate details, realistic lighting effects, warm tones, shot on 85mm f/1.4 lens, shallow depth of field, sharp focus. civitai ai-image imported api kling kling",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153772087",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/16ef2d12-0b7f-43b2-acae-716e8698c873/original=true/16ef2d12-0b7f-43b2-acae-716e8698c873.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153772001",
+      "title": "Civitai prompt 153772001",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "1s14nd, an adult 18-year-old Caucasian/Slavic woman with youthful unblemished flawless skin. Close portrait, camera at eye level and close, framing from the crown to the shoulders, vertical. Eyes open, amber with gold flecks, soft blushing cheeks, soft smile with a sultry gaze. Long golden brown glossy hair in a thick braid falling over one shoulder. A large deep blue sun hat with a wide brim. A blue and red checkered dress, only the shoulders and upper chest in frame. Camera at 85mm and f/1.4, shallow depth of field. Bright midday sun from the upper left, warm highlights along the hat brim and hair, soft fill on the near cheek, clear blue sky with scattered white clouds behind. Shot on Kodak Portra 400, daylight balance, grain, sharp focus on the near eye.",
+      "quality_score": 8.9,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153772001",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/185dbc6d-758e-47f3-9f35-e03b42026ec6/original=true/185dbc6d-758e-47f3-9f35-e03b42026ec6.jpeg",
+      "model_version_ids": [
+        3113770,
+        3126819,
+        3509033,
+        3536683
+      ],
+      "width": 2688,
+      "height": 4032,
+      "seed": 7379616193220746,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-29T11:17:34.907105+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "41944cf1a2ef6a9752d3c21eb9d886ca786274975c1b75c1a0b9ac3b718bf80e",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153772001 image ai-image-prompts 1s14nd, an adult 18-year-old caucasian/slavic woman with youthful unblemished flawless skin. close portrait, camera at eye level and close, framing from the crown to the shoulders, vertical. eyes open, amber with gold flecks, soft blushing cheeks, soft smile with a sultry gaze. long golden brown glossy hair in a thick braid falling over one shoulder. a large deep blue sun hat with a wide brim. a blue and red checkered dress, only the shoulders and upper chest in frame. camera at 85mm and f/1.4, shallow depth of field. bright midday sun from the upper left, warm highlights along the hat brim and hair, soft fill on the near cheek, clear blue sky with scattered white clouds behind. shot on kodak portra 400, daylight balance, grain, sharp focus on the near eye. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153772001",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/185dbc6d-758e-47f3-9f35-e03b42026ec6/original=true/185dbc6d-758e-47f3-9f35-e03b42026ec6.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "civitai-153771929",
+      "title": "Civitai prompt 153771929",
+      "category": "image",
+      "subcategory": "ai-image-prompts",
+      "tags": [
+        "civitai",
+        "ai-image",
+        "imported",
+        "api"
+      ],
+      "prompt": "g10b3, an 18-year-old Caucasian woman with youthful unblemished skin. Long red hair in a thick braid draped over one shoulder. She walks forward into a Nordic village, one hand slightly extended, wearing a large white fur cloak over white and brown leather armor with a metal chest piece, white fur-trimmed boots, a sword at her hip. Camera at mid-body height, 35mm at f/2.8, full vertical framing from the top of her head to her boots. Bright daylight with soft shadows on the snow-covered ground. Wooden Nordic houses with snow on the roofs, villagers standing nearby looking at her in awe. Shot on Kodak Portra 400, daylight balance, visible grain, sharp focus on her face and the fur cloak.",
+      "quality_score": 8.3,
+      "source": "Civitai",
+      "source_id": "civitai",
+      "source_url": "https://civitai.com/images/153771929",
+      "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cdc31f88-c139-4a6d-a3e2-e9579a193de6/original=true/cdc31f88-c139-4a6d-a3e2-e9579a193de6.jpeg",
+      "model_version_ids": [
+        3107943,
+        3281617,
+        3372604,
+        3396757,
+        3507404,
+        3525446
+      ],
+      "width": 2688,
+      "height": 4032,
+      "seed": 1060797106632267,
+      "license": "See original Civitai item and creator/model license",
+      "imported_at": "2026-12-29T11:17:34.907119+00:00",
+      "import_method": "enabled_connector_auto_publish",
+      "prompt_hash": "8c0edc4f253b5ac176e7db781261d0740631d8c0255656481484809a6285b339",
+      "translation_status": "failed",
+      "translation_error": "HTTP Error 429: Too Many Requests",
+      "task_type": "image",
+      "modality": "image",
+      "models": [],
+      "search_text": "civitai prompt 153771929 image ai-image-prompts g10b3, an 18-year-old caucasian woman with youthful unblemished skin. long red hair in a thick braid draped over one shoulder. she walks forward into a nordic village, one hand slightly extended, wearing a large white fur cloak over white and brown leather armor with a metal chest piece, white fur-trimmed boots, a sword at her hip. camera at mid-body height, 35mm at f/2.8, full vertical framing from the top of her head to her boots. bright daylight with soft shadows on the snow-covered ground. wooden nordic houses with snow on the roofs, villagers standing nearby looking at her in awe. shot on kodak portra 400, daylight balance, visible grain, sharp focus on her face and the fur cloak. civitai ai-image imported api",
+      "sources": [
+        {
+          "source": "Civitai",
+          "source_id": "civitai",
+          "source_url": "https://civitai.com/images/153771929",
+          "license": "See original Civitai item and creator/model license",
+          "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cdc31f88-c139-4a6d-a3e2-e9579a193de6/original=true/cdc31f88-c139-4a6d-a3e2-e9579a193de6.jpeg"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-29T00:15:01.026166+00:00",
-  "prompt_count": 4921,
+  "generated_at": "2026-12-29T11:17:39.285731+00:00",
+  "prompt_count": 4925,
   "translation": {
     "language": "ar",
     "translated_count": 0,
     "skipped_count": 4898,
-    "failed_count": 23,
-    "updated_at": "2026-12-29T00:14:59Z"
+    "failed_count": 27,
+    "updated_at": "2026-12-29T11:17:38Z"
   }
 }
