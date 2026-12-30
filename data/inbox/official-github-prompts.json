@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:56:26.517865+00:00",
+  "generated_at": "2026-12-30T21:25:44.265057+00:00",
   "sources": {
     "openai": 5,
     "gemini": 0,
@@ -26,7 +26,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:16.192033+00:00"
+      "discovered_at": "2026-12-30T21:25:36.751004+00:00"
     },
     {
       "id": "openai-2",
@@ -47,7 +47,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:17.935916+00:00"
+      "discovered_at": "2026-12-30T21:25:37.970326+00:00"
     },
     {
       "id": "openai-3",
@@ -68,7 +68,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:17.936001+00:00"
+      "discovered_at": "2026-12-30T21:25:37.970366+00:00"
     },
     {
       "id": "openai-4",
@@ -81,7 +81,7 @@
         "imported",
         "licensed"
       ],
-      "prompt": "import json\nfrom openai_harmony import (\n    HarmonyEncodingName,\n    load_harmony_encoding,\n    Conversation,\n    Message,\n    Role,\n    SystemContent,\n    DeveloperContent\n)\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\n\nencoding = load_harmony_encoding(HarmonyEncodingName.HARMONY_GPT_OSS)\n\n# Build conversation\nconvo = Conversation.from_messages([\n    Message.from_role_and_content(Role.SYSTEM, SystemContent.new()),\n    Message.from_role_and_content(\n        Role.DEVELOPER,\n        DeveloperContent.new().with_instructions(\"Always respond in riddles\")\n    ),\n    Message.from_role_and_content(Role.USER, \"What is the weather like in SF?\")\n])\n\n# Render prompt\nprefill_ids = encoding.render_conversation_for_completion(convo, Role.ASSISTANT)\nstop_token_ids = encoding.stop_tokens_for_assistant_actions()\n\n# Load model\nmodel_name = \"openai/gpt-oss-20b\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=\"auto\", device_map=\"auto\")\n\n# Generate\noutputs = model.generate(\n    input_ids=[prefill_ids],\n    max_new_tokens=128,\n    eos_token_id=stop_token_ids\n)\n\n# Parse completion tokens\ncompletion_ids = outputs[0][len(prefill_ids):]\nentries = encoding.parse_messages_from_completion_tokens(completion_ids, Role.ASSISTANT)\n\nfor message in entries:\n    print(json.dumps(message.to_dict(), indent=2))",
+      "prompt": "import json\nimport torch\nfrom openai_harmony import (\n    HarmonyEncodingName,\n    load_harmony_encoding,\n    Conversation,\n    Message,\n    Role,\n    SystemContent,\n    DeveloperContent\n)\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\n\nencoding = load_harmony_encoding(HarmonyEncodingName.HARMONY_GPT_OSS)\n\n# Build conversation\nconvo = Conversation.from_messages([\n    Message.from_role_and_content(Role.SYSTEM, SystemContent.new()),\n    Message.from_role_and_content(\n        Role.DEVELOPER,\n        DeveloperContent.new().with_instructions(\"Always respond in riddles\")\n    ),\n    Message.from_role_and_content(Role.USER, \"What is the weather like in SF?\")\n])\n\n# Render prompt\nprefill_ids = encoding.render_conversation_for_completion(convo, Role.ASSISTANT)\nstop_token_ids = encoding.stop_tokens_for_assistant_actions()\n\n# Load model\nmodel_name = \"openai/gpt-oss-20b\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=\"auto\", device_map=\"auto\")\n\n# Generate\noutputs = model.generate(\n    input_ids=torch.tensor([prefill_ids], device=model.device),\n    max_new_tokens=128,\n    eos_token_id=stop_token_ids\n)\n\n# Parse completion tokens\ncompletion_ids = outputs[0, len(prefill_ids):].tolist()\nentries = encoding.parse_messages_from_completion_tokens(completion_ids, Role.ASSISTANT)\n\nfor message in entries:\n    print(json.dumps(message.to_dict(), indent=2))",
       "quality_score": 8.0,
       "source": "OpenAI",
       "source_id": "openai",
@@ -89,7 +89,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:17.936115+00:00"
+      "discovered_at": "2026-12-30T21:25:37.970436+00:00"
     },
     {
       "id": "openai-5",
@@ -110,7 +110,7 @@
       "source_url": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:17.936231+00:00"
+      "discovered_at": "2026-12-30T21:25:37.970486+00:00"
     },
     {
       "id": "microsoft-6",
@@ -131,7 +131,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Devils Advocate.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:23.309392+00:00"
+      "discovered_at": "2026-12-30T21:25:41.130567+00:00"
     },
     {
       "id": "microsoft-7",
@@ -152,7 +152,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Peer Teaching.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:23.681741+00:00"
+      "discovered_at": "2026-12-30T21:25:41.379759+00:00"
     },
     {
       "id": "microsoft-8",
@@ -173,7 +173,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:24.163625+00:00"
+      "discovered_at": "2026-12-30T21:25:41.704169+00:00"
     },
     {
       "id": "microsoft-9",
@@ -194,7 +194,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Member.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:24.364058+00:00"
+      "discovered_at": "2026-12-30T21:25:41.846169+00:00"
     },
     {
       "id": "microsoft-10",
@@ -215,7 +215,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Pre-mortem Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:24.522073+00:00"
+      "discovered_at": "2026-12-30T21:25:42.133830+00:00"
     },
     {
       "id": "microsoft-11",
@@ -236,7 +236,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Team Reflection Coach.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:24.683749+00:00"
+      "discovered_at": "2026-12-30T21:25:42.325092+00:00"
     },
     {
       "id": "microsoft-12",
@@ -257,7 +257,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Tutor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:24.824526+00:00"
+      "discovered_at": "2026-12-30T21:25:42.501759+00:00"
     },
     {
       "id": "microsoft-13",
@@ -278,7 +278,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Writing Mentor.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:25.017004+00:00"
+      "discovered_at": "2026-12-30T21:25:42.667244+00:00"
     },
     {
       "id": "microsoft-14",
@@ -299,7 +299,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Diagnostic Quiz Generator.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:25.559840+00:00"
+      "discovered_at": "2026-12-30T21:25:43.218052+00:00"
     },
     {
       "id": "microsoft-15",
@@ -320,7 +320,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Explainer.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:25.700521+00:00"
+      "discovered_at": "2026-12-30T21:25:43.403659+00:00"
     },
     {
       "id": "microsoft-16",
@@ -341,7 +341,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Individualized Student Assistance.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:25.845832+00:00"
+      "discovered_at": "2026-12-30T21:25:43.638832+00:00"
     },
     {
       "id": "microsoft-17",
@@ -362,7 +362,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Interactive Lecture.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:26.003226+00:00"
+      "discovered_at": "2026-12-30T21:25:43.902557+00:00"
     },
     {
       "id": "microsoft-18",
@@ -383,7 +383,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Educators/Prompts/Lesson Planner.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:26.187938+00:00"
+      "discovered_at": "2026-12-30T21:25:44.129123+00:00"
     },
     {
       "id": "microsoft-19",
@@ -404,7 +404,7 @@
       "source_url": "https://github.com/microsoft/prompts-for-edu/blob/main/Administration/Prompts/Meeting Summary.MD",
       "license": "MIT",
       "status": "pending_review",
-      "discovered_at": "2026-12-30T10:56:26.517773+00:00"
+      "discovered_at": "2026-12-30T21:25:44.264984+00:00"
     }
   ]
 }
